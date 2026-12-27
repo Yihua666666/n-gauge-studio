@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>N轨绘 · N比例沙盘设计器</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 图标库 -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></symbol>
+    <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5.5 3.5 19 12l-6.3 1.3L9.6 20z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><path d="m9 6 3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 3.5v17M14.5 3.5v17"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.5 13.3 13 20.8a2 2 0 0 1-2.8 0L3.5 14V3.5H14l6.5 6.5a2.3 2.3 0 0 1 0 3.3Z"/><circle cx="8" cy="8" r="1.2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.2a2.8 2.8 0 1 1 4.6 2.1c-1 .8-1.7 1.4-1.7 2.7"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/><rect x="7.5" y="7.5" width="9" height="9" rx="1"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 6.2"/><path d="M20 4v7h-7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l.9 13h9.2l.9-13M10 11v5.5M14 11v5.5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 0 0-5.7-5.7l-1.2 1.2"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.8 2.8a4 4 0 0 0 5.7 5.7l1.2-1.2"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9" r="1.6"/><path d="m4 17 5-5 4.5 4.5L17 13l3 3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V9z"/><path d="M13 3v6h6"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h4l2 2h7a2 2 0 0 1 2 2V10"/><path d="M4 20h14.2a1.8 1.8 0 0 0 1.7-1.3L21.5 11H7.2a1.8 1.8 0 0 0-1.7 1.3L3.5 19"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3.5h11l3.5 3.5v12A1.5 1.5 0 0 1 18 20.5H6A1.5 1.5 0 0 1 4.5 19V5A1.5 1.5 0 0 1 6 3.5Z"/><path d="M8 3.5v6h8v-6M8 20.5V14h8v6.5"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8M7 17H4.5A1.5 1.5 0 0 1 3 15.5v-5A2.5 2.5 0 0 1 5.5 8h13A2.5 2.5 0 0 1 21 10.5v5a1.5 1.5 0 0 1-1.5 1.5H17"/><rect x="7" y="13" width="10" height="7.5" rx="1"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5c.6 4.8 2.7 6.9 7.5 7.5-4.8.6-6.9 2.7-7.5 7.5-.6-4.8-2.7-6.9-7.5-7.5 4.8-.6 6.9-2.7 7.5-7.5Z"/><path d="M19 16.5c.2 1.7 1 2.5 2.7 2.7-1.7.2-2.5 1-2.7 2.7-.2-1.7-1-2.5-2.7-2.7 1.7-.2 2.5-1 2.7-2.7Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 6.5"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.8 21.5 20h-19L12 3.8Z"/><path d="M12 9.5v5"/><circle cx="12" cy="17.2" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-train" viewBox="0 0 24 24"><rect x="5.5" y="3.5" width="13" height="14" rx="3"/><path d="M8 21v-3.5M16 21v-3.5M5.5 10h13M8.5 14h.01M15.5 14h.01M8.5 6.8h7"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3.5 12 8.5 4.8 8.5-4.8M3.5 16.2 12 21l8.5-4.8"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 5.5v5h5"/><path d="M5.2 14.5a7.5 7.5 0 1 0 .8-7.2L4 10.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.5 2.5 4.5 13.5h7L10 21.5l9.5-11.5h-7z"/></symbol>
+  </svg>
+
+  <div class="app" id="app">
+    <!-- 顶栏 -->
+    <header class="topbar">
+      <button class="brand" id="brandHome" title="回到开始页">
+        <img src="assets/icon.png" alt="" class="brand-mark">
+        <span class="brand-text">
+          <span class="brand-name">N轨绘</span>
+          <span class="brand-sub">N-GAUGE LAYOUT STUDIO</span>
+        </span>
+      </button>
+
+      <div class="project">
+        <div class="project-line">
+          <input id="projectName" class="project-name" value="未命名方案" maxlength="40" spellcheck="false" aria-label="方案名称" autocomplete="off">
+          <span class="save-state" id="saveState"><i></i><span>已自动保存</span></span>
+        </div>
+        <div class="project-meta" id="projectMeta">N 比例 · 1:160 · 轨距 9mm</div>
+      </div>
+
+      <div class="top-center">
+        <button class="icon-btn" id="btnUndo" title="撤销 (Ctrl+Z)" aria-label="撤销"><svg><use href="#i-undo"/></svg></button>
+        <button class="icon-btn" id="btnRedo" title="重做 (Ctrl+Shift+Z)" aria-label="重做"><svg><use href="#i-redo"/></svg></button>
+        <span class="top-divider"></span>
+        <div class="segmented" role="group" aria-label="画布工具">
+          <button class="tool-btn active" id="toolSelect" title="选择与移动 (V)"><svg><use href="#i-cursor"/></svg><span>选择</span></button>
+          <button class="tool-btn" id="toolPan" title="平移画布 (H / 按住空格)"><svg><use href="#i-hand"/></svg><span>平移</span></button>
+        </div>
+        <span class="top-divider"></span>
+        <button class="icon-btn toggle-btn active" id="btnGrid" title="显示/隐藏网格 (G)" aria-label="网格"><svg><use href="#i-grid"/></svg></button>
+        <button class="icon-btn toggle-btn" id="btnLabels" title="显示/隐藏型号标签 (L)" aria-label="型号标签"><svg><use href="#i-tag"/></svg></button>
+      </div>
+
+      <div class="top-right">
+        <button class="ghost-btn" id="btnSamples"><svg><use href="#i-spark"/></svg><span>示例方案</span></button>
+        <div class="menu-wrap">
+          <button class="ghost-btn" id="btnFileMenu" aria-haspopup="true"><span>方案</span><svg class="mini-chev"><use href="#i-chevron"/></svg></button>
+          <div class="menu" id="fileMenu" hidden>
+            <button data-action="new"><svg><use href="#i-file"/></svg><span>新建空白方案</span><kbd>Ctrl N</kbd></button>
+            <button data-action="open"><svg><use href="#i-open"/></svg><span>打开方案文件…</span><kbd>Ctrl O</kbd></button>
+            <button data-action="save"><svg><use href="#i-save"/></svg><span>保存方案</span><kbd>Ctrl S</kbd></button>
+            <button data-action="saveAs"><span class="menu-icon-space"></span><span>另存为…</span><kbd>Ctrl Shift S</kbd></button>
+            <div class="menu-sep"></div>
+            <button data-action="samples"><svg><use href="#i-layers"/></svg><span>示例方案…</span></button>
+            <button data-action="help"><svg><use href="#i-help"/></svg><span>快捷键与帮助</span><kbd>?</kbd></button>
+          </div>
+        </div>
+        <div class="menu-wrap">
+          <button class="primary-btn" id="btnExportMenu" aria-haspopup="true"><svg><use href="#i-image"/></svg><span>导出</span><svg class="mini-chev"><use href="#i-chevron"/></svg></button>
+          <div class="menu menu-right" id="exportMenu" hidden>
+            <button data-action="exportPng"><svg><use href="#i-image"/></svg><span>方案图纸 PNG</span></button>
+            <button data-action="exportPdf"><svg><use href="#i-print"/></svg><span>打印 / PDF 图纸</span></button>
+            <div class="menu-sep"></div>
+            <button data-action="exportCsv"><svg><use href="#i-file"/></svg><span>物料清单 CSV</span></button>
+            <button data-action="exportJson"><svg><use href="#i-save"/></svg><span>方案文件 JSON</span></button>
+          </div>
+        </div>
+        <button class="icon-btn help-btn" id="btnHelp" title="帮助与快捷键 (?)" aria-label="帮助"><svg><use href="#i-help"/></svg></button>
+      </div>
+    </header>
+
+    <!-- 主工作区 -->
+    <main class="workspace">
+      <!-- 左侧轨道库 -->
+      <aside class="library" id="library" aria-label="轨道库">
+        <div class="lib-head">
+          <div>
+            <h2>轨道库</h2>
+            <p id="libStats">四品牌 · 0 件轨道</p>
+          </div>
+          <span class="lib-tip" title="点击轨道，再点击画布放置；靠近轨道端点会自动吸附。">?</span>
+        </div>
+        <div class="brand-tabs" id="brandTabs" role="tablist" aria-label="品牌"></div>
+        <label class="lib-search" for="searchInput">
+          <svg><use href="#i-search"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索型号、名称或规格…" autocomplete="off" spellcheck="false">
+          <button type="button" id="clearSearch" class="clear-btn" hidden aria-label="清空搜索"><svg><use href="#i-close"/></svg></button>
+        </label>
+        <div class="chips" id="categoryChips" role="group" aria-label="轨道类别"></div>
+        <div class="piece-list" id="pieceList"></div>
+        <div class="lib-foot" id="libFoot"></div>
+      </aside>
+
+      <!-- 画布 -->
+      <section class="stage" id="stage" aria-label="设计画布">
+        <canvas id="canvas" tabindex="0" aria-label="沙盘设计画布"></canvas>
+
+        <div class="stage-banner" id="placeBanner" hidden>
+          <span class="banner-dot" id="placeDot"></span>
+          <span class="banner-text"><strong id="placeName">轨道</strong><span id="placeHint">点击画布放置 · 靠近端点自动吸附</span></span>
+          <span class="banner-keys"><kbd>R</kbd> 切换 / 旋转 <kbd>Esc</kbd> 取消</span>
+        </div>
+        <div class="stage-hint" id="stageHint">
+          <span class="hint-mouse"><svg><use href="#i-cursor"/></svg> 拖动轨道 · 双击选连通组</span>
+          <span class="hint-sep"></span>
+          <span>滚轮缩放 · 空格拖动平移</span>
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-art" aria-hidden="true">
+            <svg viewBox="0 0 240 120">
+              <path d="M20 88h56c22 0 34-12 34-32S122 24 146 24h58c22 0 34 12 34 32s-12 32-34 32h-30" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" opacity=".14"/>
+              <path d="M20 88h56c22 0 34-12 34-32S122 24 146 24h58c22 0 34 12 34 32s-12 32-34 32h-30" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".6"/>
+              <g fill="none" stroke="currentColor" stroke-width="1.4" opacity=".5">
+                <path d="M36 74l14-14M52 82l14-14M68 82l14-14M84 74l14-14M106 58l14-14M128 44l14-14M152 34l14-14M176 34l14-14M200 42l14-14M220 58l14-14"/>
+              </g>
+            </svg>
+          </div>
+          <h3>从一节轨道开始</h3>
+          <p>在左侧选择品牌与轨道，点击画布放置。<br>靠近已有轨道的端点时，会自动对齐并吸附。</p>
+          <div class="empty-actions">
+            <button class="primary-btn small" id="emptySampleBtn"><svg><use href="#i-spark"/></svg><span>看看示例方案</span></button>
+            <button class="ghost-btn small" id="emptyHelpBtn"><svg><use href="#i-help"/></svg><span>上手说明</span></button>
+          </div>
+        </div>
+
+        <div class="stage-tools">
+          <div class="zoom-controls" role="group" aria-label="缩放">
+            <button id="zoomOut" title="缩小 (−)" aria-label="缩小"><svg><use href="#i-minus"/></svg></button>
+            <button id="zoomPct" title="恢复 100%">100%</button>
+            <button id="zoomIn" title="放大 (+)" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
+            <span class="zoom-sep"></span>
+            <button id="zoomFit" title="适应底板 (F)" aria-label="适应底板"><svg><use href="#i-fit"/></svg></button>
+          </div>
+        </div>
+
+        <div class="minimap-wrap" id="minimapWrap" title="点击总览图可快速跳转">
+          <canvas id="minimap" width="168" height="104"></canvas>
+          <span class="minimap-label">总览</span>
+        </div>
+
+        <div class="hover-tip" id="hoverTip" hidden></div>
+        <div class="toast-stack" id="toasts" aria-live="polite"></div>
+      </section>
+
+      <!-- 右侧属性 / 物料 -->
+      <aside class="sidebar" id="sidebar" aria-label="方案与物料">
+        <div class="sel-card" id="selCard">
+          <div class="sel-empty" id="selEmpty">
+            <span class="sel-empty-icon"><svg><use href="#i-cursor"/></svg></span>
+            <div>
+              <strong>未选中轨道</strong>
+              <p>点击画布上的轨道查看属性；按住 Shift 可多选。</p>
+            </div>
+          </div>
+          <div class="sel-body" id="selBody" hidden>
+            <div class="sel-preview" id="selPreview"></div>
+            <div class="sel-main">
+              <div class="sel-title-row">
+                <span class="brand-pill" id="selBrand">KATO</span>
+                <span class="sel-code" id="selCode">20-000</span>
+              </div>
+              <h3 id="selName">直轨 248mm</h3>
+              <p class="sel-spec" id="selSpec">长 248mm · 单件</p>
+              <p class="sel-pos" id="selPos">X 452 · Y 85 · 0°</p>
+            </div>
+          </div>
+          <div class="flex-editor" id="flexEditor" hidden>
+            <div class="flex-head">
+              <span class="flex-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c7 0 5-10 11-10h6"/><path d="M17 4l3 3-3 3"/></svg>
+                可弯曲轨
+              </span>
+              <span class="flex-radius" id="flexRadius">直轨</span>
+            </div>
+            <div class="flex-tabs" id="flexTabs" role="tablist" aria-label="可弯曲轨编辑方式">
+              <button type="button" data-flex-tab="arc" role="tab" class="active" aria-selected="true">圆弧</button>
+              <button type="button" data-flex-tab="node" role="tab" aria-selected="false">节点</button>
+              <button type="button" data-flex-tab="cut" role="tab" aria-selected="false">截断</button>
+            </div>
+            <div class="flex-panel" id="flexPanelArc">
+              <div class="flex-fields">
+                <label class="flex-field"><span>展开长度</span><span class="fin"><input id="flexLength" type="number" inputmode="decimal" min="20" step="5" aria-label="展开长度（毫米）"><i>mm</i></span></label>
+                <label class="flex-field"><span>弯曲角度</span><span class="fin"><input id="flexAngle" type="number" inputmode="decimal" min="-180" max="180" step="5" aria-label="弯曲角度（度）"><i>°</i></span></label>
+              </div>
+              <input type="range" id="flexAngleRange" class="flex-range" min="-180" max="180" step="5" value="0" aria-label="拖动弯曲角度">
+              <div class="flex-scale"><span>左弯 −</span><span>直</span><span>右弯 +</span></div>
+              <div class="flex-presets" id="flexPresets">
+                <button type="button" data-flex="straight">拉直</button>
+                <button type="button" data-flex="angle" data-a="30">右 30°</button>
+                <button type="button" data-flex="angle" data-a="-30">左 30°</button>
+                <button type="button" data-flex="angle" data-a="45">右 45°</button>
+                <button type="button" data-flex="radius" data-r="315" data-a="45">R315·45°</button>
+                <button type="button" data-flex="radius" data-r="282" data-a="45">R282·45°</button>
+              </div>
+              <p class="flex-note" id="flexFreeNote" hidden>当前为自由曲线；修改角度或点击预设会按圆弧重设形状（可撤销恢复）。</p>
+            </div>
+            <div class="flex-panel" id="flexPanelNode" hidden>
+              <div class="flex-node-info"><span id="flexNodeCount">5 个节点</span><span>起点固定 · 总长不变</span></div>
+              <p class="flex-hint">拖动<b>内部节点</b>推动弯曲——像推一根有弹性的轨道，长度保持不变、出口随之移动；<b>点击轨道空白处</b>（避开圆点）添加节点；<b>双击节点</b>（或选中后按 Delete）删除；起点与终点不可拖。</p>
+              <p class="flex-hint">需要更自由的形状？用「截断」裁短后继续推，或回到「圆弧」用预设重设。</p>
+            </div>
+            <div class="flex-panel" id="flexPanelCut" hidden>
+              <div class="flex-cut-modes" id="flexCutModes" role="group" aria-label="截断方式">
+                <button type="button" data-cut-mode="split" class="active">切成两段</button>
+                <button type="button" data-cut-mode="left">只留起点侧</button>
+                <button type="button" data-cut-mode="right">只留终点侧</button>
+              </div>
+              <p class="flex-hint">在轨道上<b>点击截断位置</b>即可截断（任意弧长处）。切成两段后，可选中不需要的一段按 Delete 删除；也可在「圆弧」页用「展开长度」数值裁剪。</p>
+            </div>
+            <p class="flex-hint" id="flexHint">以起点为锚点弯折；右弯为正、左弯为负，半径 R = 长度 ÷ 弧度。展开长度可在 20mm 到原长之间裁剪。</p>
+          </div>
+          <div class="sel-actions" id="selActions" hidden>
+            <button class="sel-btn" id="selRotateL" title="逆时针旋转 15° (Shift+R)"><svg><use href="#i-rotate"/></svg><span>−15°</span></button>
+            <button class="sel-btn" id="selRotateR" title="顺时针旋转 15° (R)"><svg class="flip-x"><use href="#i-rotate"/></svg><span>+15°</span></button>
+            <button class="sel-btn" id="selGroup" title="选中整条连通线路"><svg><use href="#i-link"/></svg><span>连通组</span></button>
+            <button class="sel-btn" id="selDuplicate" title="复制 (Ctrl+D)"><svg><use href="#i-copy"/></svg><span>复制</span></button>
+            <button class="sel-btn danger" id="selDelete" title="删除 (Delete)"><svg><use href="#i-trash"/></svg><span>删除</span></button>
+          </div>
+        </div>
+
+        <div class="side-tabs" role="tablist">
+          <button class="side-tab active" data-tab="plan" role="tab" aria-selected="true"><svg><use href="#i-layers"/></svg><span>方案</span></button>
+          <button class="side-tab" data-tab="bom" role="tab" aria-selected="false"><svg><use href="#i-file"/></svg><span>物料清单</span><em id="bomCount">0</em></button>
+        </div>
+
+        <div class="side-scroll" id="sideScroll">
+          <!-- 方案面板 -->
+          <div class="side-panel" id="panelPlan" role="tabpanel">
+            <section class="side-section">
+              <div class="section-head">
+                <h4>底板</h4>
+                <button class="link-btn" id="btnFitBoard" title="适应窗口 (F)">适应窗口</button>
+              </div>
+              <div class="board-inputs">
+                <label class="field">
+                  <span>宽 W</span>
+                  <span class="input-wrap"><input id="boardW" type="number" min="200" max="6000" step="10" value="1400"><i>mm</i></span>
+                </label>
+                <span class="times">×</span>
+                <label class="field">
+                  <span>高 H</span>
+                  <span class="input-wrap"><input id="boardH" type="number" min="200" max="4000" step="10" value="800"><i>mm</i></span>
+                </label>
+              </div>
+              <div class="preset-row" id="boardPresets">
+                <button data-w="900" data-h="600">900×600</button>
+                <button data-w="1200" data-h="600">1200×600</button>
+                <button data-w="1400" data-h="800" class="active">1400×800</button>
+                <button data-w="1800" data-h="900">1800×900</button>
+                <button data-w="2400" data-h="1200">2400×1200</button>
+              </div>
+            </section>
+
+            <section class="side-section">
+              <div class="section-head"><h4>方案概览</h4><span class="section-kicker" id="overviewState">空白</span></div>
+              <div class="stat-grid">
+                <div class="stat"><span class="stat-label">轨道件数</span><strong id="statPieces">0</strong><span class="stat-unit">件</span></div>
+                <div class="stat"><span class="stat-label">轨道总长</span><strong id="statLength">0.0</strong><span class="stat-unit">m</span></div>
+                <div class="stat"><span class="stat-label">闭合环线</span><strong id="statLoops">0</strong><span class="stat-unit">条</span></div>
+                <div class="stat"><span class="stat-label">最小半径</span><strong id="statMinR">—</strong><span class="stat-unit" id="statMinRUnit"></span></div>
+              </div>
+              <div class="brand-bars" id="brandBars"></div>
+            </section>
+
+            <section class="side-section">
+              <div class="section-head">
+                <h4>连接与检查</h4>
+                <button class="icon-btn tiny" id="btnRecheck" title="重新检查"><svg><use href="#i-reset"/></svg></button>
+              </div>
+              <div class="check-summary" id="checkSummary"></div>
+              <div class="issue-list" id="issueList"></div>
+              <label class="switch-row" for="allowCrossBrand" title="关闭时只吸附同品牌与已知兼容品牌（长鸣 ↔ TOMIX）；开启后不同品牌也按几何对齐。">
+                <span class="switch-copy"><strong>允许不同品牌直接吸附</strong><small>关闭时仅吸附同品牌与兼容品牌；开启后按几何对齐</small></span>
+                <input type="checkbox" id="allowCrossBrand">
+                <i class="switch-ui" aria-hidden="true"></i>
+              </label>
+              <div class="radius-setting">
+                <label for="minRadiusInput">建议最小半径</label>
+                <div class="rs-right">
+                  <span class="rs-input"><input id="minRadiusInput" type="number" min="100" max="1200" step="10" value="250"><i>mm</i></span>
+                  <button class="link-btn" id="btnRadiusReset" title="恢复为 250mm">默认</button>
+                </div>
+              </div>
+            </section>
+
+            <section class="side-section">
+              <div class="section-head"><h4>设计提示</h4></div>
+              <div class="tips-card" id="tipsCard">
+                <div class="tip-row"><span class="tip-idx">01</span><p>靠近自由端点放置时，会自动旋转对齐并吸附；<kbd>R</kbd> 可切换接入端。</p></div>
+                <div class="tip-row"><span class="tip-idx">02</span><p>双击轨道可选中整条连通线路；<kbd>Shift</kbd> + 点击可多选，再整体移动。</p></div>
+                <div class="tip-row"><span class="tip-idx">03</span><p>不同品牌直连会给出提示；长鸣与 TOMIX 接口兼容，其余请以实物为准。</p></div>
+              </div>
+            </section>
+          </div>
+
+          <!-- 物料面板 -->
+          <div class="side-panel" id="panelBom" role="tabpanel" hidden>
+            <div class="bom-summary" id="bomSummary"></div>
+            <div class="bom-groups" id="bomGroups"></div>
+            <div class="bom-foot">
+              <p><svg><use href="#i-info"/></svg> 单价为公开渠道调研参考价，按单节折算、不含运费；实际以商家售价为准。</p>
+              <div class="bom-actions">
+                <button class="ghost-btn small" id="btnBomCsv"><svg><use href="#i-file"/></svg><span>导出 CSV</span></button>
+                <button class="ghost-btn small" id="btnBomPdf"><svg><use href="#i-print"/></svg><span>打印 / PDF</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- 状态栏 -->
+    <footer class="statusbar">
+      <div class="status-left">
+        <span class="status-item"><span class="status-dot"></span><span id="statusCoords">X 0 · Y 0 mm</span></span>
+        <span class="status-sep"></span>
+        <span class="status-item" id="statusZoom">缩放 60%</span>
+        <span class="status-sep"></span>
+        <span class="status-item" id="statusBoard">底板 1400 × 800 mm</span>
+      </div>
+      <div class="status-center" id="statusHint">选择工具：拖动轨道移动，双击选中连通线路</div>
+      <div class="status-right">
+        <span class="status-item" id="statusCount">0 件</span>
+        <span class="status-sep"></span>
+        <span class="status-item" id="statusLength">总长 0.0 m</span>
+        <span class="status-sep"></span>
+        <span class="status-item" id="statusLoop">尚未成环</span>
+        <span class="status-sep"></span>
+        <span class="status-item cost" id="statusCost">参考 ¥0</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 开始 / 示例方案 -->
+  <div class="welcome-layer" id="welcomeLayer" hidden>
+    <button class="welcome-close" id="welcomeClose" aria-label="关闭开始页"><svg><use href="#i-close"/></svg></button>
+    <div class="welcome">
+      <div class="welcome-copy">
+        <div class="welcome-brand">
+          <img src="assets/icon.png" alt="">
+          <div><strong>N轨绘</strong><span>N-GAUGE LAYOUT STUDIO</span></div>
+        </div>
+        <p class="eyebrow"><span></span> N 比例 · 1:160 · 轨距 9mm</p>
+        <h1>在书桌上，<br>铺开你的铁路。</h1>
+        <p class="welcome-lead">为 N 比例玩家打造的沙盘轨道设计工具。内置 KATO、TOMIX、长鸣、奶霸轨道库，按真实尺寸吸附拼接，边画边算物料与预算。</p>
+        <div class="welcome-actions">
+          <button class="primary-btn big" id="welcomeNew"><svg><use href="#i-plus"/></svg><span>从空白底板开始</span></button>
+          <button class="ghost-btn big on-dark" id="welcomeOpen"><svg><use href="#i-open"/></svg><span>打开已有方案</span></button>
+        </div>
+        <div class="welcome-recent" id="welcomeRecent" hidden>
+          <button class="recent-link" id="welcomeContinue">
+            <span class="recent-ic"><svg><use href="#i-reset"/></svg></span>
+            <span><em>继续上次编辑</em><strong id="welcomeRecentName">未命名方案</strong></span>
+            <svg class="recent-arrow"><use href="#i-chevron"/></svg>
+          </button>
+        </div>
+        <ul class="welcome-features">
+          <li><span><svg><use href="#i-link"/></svg></span><div><strong>真实几何吸附</strong><p>按轨道实际长度、半径与道岔角度对齐，端点自动咬合。</p></div></li>
+          <li><span><svg><use href="#i-layers"/></svg></span><div><strong>四品牌轨道库</strong><p>KATO、TOMIX、长鸣、奶霸常用轨道与道岔，含型号和参考价。</p></div></li>
+          <li><span><svg><use href="#i-file"/></svg></span><div><strong>自动物料清单</strong><p>边设计边汇总件数、总长与预算，可导出 CSV 与图纸。</p></div></li>
+        </ul>
+        <div class="welcome-foot">
+          <span>离线可用</span><span>·</span><span>数据保存在本机</span><span>·</span>
+          <button class="link-btn on-dark" id="welcomeData">数据来源与精度说明</button>
+          <span class="welcome-copy">© 2026 Yih亦华 · 版权所有：Yih亦华</span>
+        </div>
+      </div>
+      <div class="welcome-gallery">
+        <div class="gallery-head">
+          <div>
+            <p class="eyebrow dark"><span></span> 示例方案</p>
+            <h2>从一个好方案开始</h2>
+            <p>四套可以直接把玩的入门环线，对应四个品牌。载入后可随意拆改、延长或重新配色。</p>
+          </div>
+          <span class="gallery-count"><b>04</b> 套</span>
+        </div>
+        <div class="template-grid" id="templateGrid"></div>
+        <div class="gallery-foot">
+          <p><svg><use href="#i-info"/></svg> 轨道几何来自公开参数与厂商目录，部分小众品牌规格为近似值；价格仅为参考。非官方工具，与各厂商无关联。</p>
+          <button class="link-btn" id="welcomeData2">查看数据说明</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 帮助 -->
+  <div class="modal-layer" id="helpModal" hidden>
+    <div class="modal help-modal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow dark"><span></span> 使用说明</p>
+          <h2 id="helpTitle">把轨道拼起来，比想象中简单</h2>
+        </div>
+        <button class="modal-close" data-close="helpModal" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal-body help-body">
+        <div class="help-col">
+          <h3><span class="step-no">1</span> 选轨道，放上画布</h3>
+          <p>在左侧选择品牌与轨道（可搜索“R315”“道岔”“248”等），然后<strong>点击画布</strong>放置。鼠标靠近已有轨道的自由端点时，轨道会自动旋转对齐并吸附；<kbd>R</kbd> 可切换接入端或按 15° 旋转。</p>
+          <h3><span class="step-no">2</span> 移动、旋转、复制</h3>
+          <p>用<strong>选择工具</strong>点击或框选轨道，拖动即可移动。靠近其他自由端点松手会自动吸附并旋转对齐；按住 <kbd>Shift</kbd> 多选可整体移动。双击轨道会选中整条连通线路。</p>
+          <h3><span class="step-no">3</span> 检查与导出</h3>
+          <p>右侧“方案”面板实时检查闭环、开放端、跨品牌连接、越界与建议最小半径；“物料清单”自动统计件数与参考预算。可导出图纸 PNG、打印/PDF、物料 CSV 和方案 JSON，随时继续编辑。</p>
+          <h3><span class="step-no">4</span> 可弯曲轨：圆弧、节点与截断</h3>
+          <p>选中可弯曲轨（KATO 21-000/001、奶霸 FLEX1000/1500）后，右侧有 <strong>圆弧 / 节点 / 截断</strong> 三个页签：<strong>圆弧</strong>拖角度或输长度，R = 长度 ÷ 弧度，预设可一键弯成 R315·45° 等；<strong>节点</strong>拖动内部节点把轨道推弯（长度保持不变、出口随之移动），点击轨道空白处加节点，双击节点或按 Delete 删点；<strong>截断</strong>在轨道任意位置点击，可切成两段或只留起点/终点侧。物料清单按整根计价，同型号裁成多段不重复计费。</p>
+          <div class="help-note">
+            <svg><use href="#i-info"/></svg>
+            <div><strong>关于“闭环”</strong><p>系统把轨道中心线视为图：当一组连通轨道形成回路时计为闭环。带车挡的尽头线、带侧线的环线也会被正确区分。</p></div>
+          </div>
+        </div>
+        <div class="help-col">
+          <h3 class="plain">快捷键</h3>
+          <div class="shortcut-grid">
+            <span>选择工具</span><span class="sc-keys"><kbd>V</kbd></span>
+            <span>平移画布</span><span class="sc-keys"><kbd>H</kbd><i>/</i><kbd>空格</kbd><i>+ 拖动</i></span>
+            <span>缩放画布</span><span class="sc-keys"><i>滚轮</i><i>/</i><kbd>+</kbd><kbd>−</kbd></span>
+            <span>适应底板</span><span class="sc-keys"><kbd>F</kbd></span>
+            <span>放置时切换接入端 / 旋转</span><span class="sc-keys"><kbd>R</kbd></span>
+            <span>逆时针旋转选中轨道</span><span class="sc-keys"><kbd>Shift</kbd><i>+</i><kbd>R</kbd></span>
+            <span>删除选中轨道</span><span class="sc-keys"><kbd>Delete</kbd><i>/</i><kbd>Backspace</kbd></span>
+            <span>复制选中轨道</span><span class="sc-keys"><kbd>Ctrl</kbd><i>+</i><kbd>D</kbd></span>
+            <span>撤销 / 重做</span><span class="sc-keys"><kbd>Ctrl</kbd><i>+</i><kbd>Z</kbd><i>/</i><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>Z</kbd></span>
+            <span>保存 / 打开</span><span class="sc-keys"><kbd>Ctrl</kbd><i>+</i><kbd>S</kbd><i>/</i><kbd>Ctrl</kbd><i>+</i><kbd>O</kbd></span>
+            <span>显示网格 / 型号标签</span><span class="sc-keys"><kbd>G</kbd><i>/</i><kbd>L</kbd></span>
+            <span>取消放置 / 取消选择</span><span class="sc-keys"><kbd>Esc</kbd></span>
+            <span>帮助</span><span class="sc-keys"><kbd>?</kbd></span>
+          </div>
+          <div class="help-legend">
+            <h4>吸附与连接</h4>
+            <p><span class="legend-ring"></span> 自由端点：可以继续接轨，也可以加车挡。</p>
+            <p><span class="legend-ring green"></span> 绿色提示环：松手后将吸附到这个端点。</p>
+            <p><span class="legend-warn"><svg><use href="#i-warn"/></svg></span> 跨品牌直连会在检查中提示，现实中请确认接口或使用转接轨。</p>
+          </div>
+          <button class="link-btn" id="helpDataLink">查看轨道数据来源与精度说明 →</button>
+          <div class="help-copy">© 2026 Yih亦华 · 版权所有：Yih亦华</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 数据来源 -->
+  <div class="modal-layer" id="dataModal" hidden>
+    <div class="modal data-modal" role="dialog" aria-modal="true" aria-labelledby="dataTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow dark"><span></span> 透明与可信</p>
+          <h2 id="dataTitle">轨道数据来源与精度说明</h2>
+        </div>
+        <button class="modal-close" data-close="dataModal" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal-body" id="dataBody"></div>
+    </div>
+  </div>
+
+  <!-- 确认 -->
+  <div class="modal-layer confirm-layer" id="confirmModal" hidden>
+    <div class="modal confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <div class="confirm-icon" id="confirmIcon"><svg><use href="#i-warn"/></svg></div>
+      <h2 id="confirmTitle">确认操作</h2>
+      <p id="confirmText"></p>
+      <div class="confirm-actions">
+        <button class="ghost-btn" id="confirmCancel">取消</button>
+        <button class="primary-btn" id="confirmOk">确认</button>
+      </div>
+    </div>
+  </div>
+
+  <input type="file" id="fileInput" accept=".json,.nglayout,application/json" hidden>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/samples.js"></script>
+  <script src="js/geometry.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
