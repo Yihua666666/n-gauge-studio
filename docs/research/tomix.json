@@ -1,0 +1,5177 @@
+{
+  "brand": "TOMIX",
+  "brandZh": "TOMIX（多美 / Tomytec）",
+  "brandEn": "TOMIX",
+  "series": "Fine Track",
+  "scale": "N",
+  "gaugeMm": 9,
+  "researchDate": "2026-12-27",
+  "summary": "TOMIX Fine Track（N 比例，轨距 9mm，标准道床宽 18.5mm，复线间距 37mm）以 S/C 长度-半径编号 + 4 位商品编号组织。现行单线直轨/弯轨以 4 本装为主（木枕 1801-1806/1851-1870、PC 枕 1011-1016/1190-1199），旧 2 本装 1021-1026、1121-1128 等已停产；道岔以 1240（Y）、1245/1246（双滑轨）、1247（双渡线）、1261/1262（三向）、1271-1274（标准电 541-15 / 280-30）、1278/1279（曲线道岔）、1231/1232（迷你）、1281/1282（合成枕木）为主，旧 1241-1244 已被 1271-1274 取代。本库 119 件：20 直轨、36 弯轨、17 道岔、5 交叉/渡线、4 车挡、13 特殊轨（含 4 根宽道床超高过渡轨）、10 高架、6 桥梁、2 馈电配件、6 旧款道岔。直轨/弯轨尺寸与官方含税日元价取自 TOMIX 官方产品清单 CSV（2026-12-27 抓取）；道岔/交叉平面端点取自 XTrackCAD N-Tomix Track.xtp（开源参数库，非厂商 CAD），个别按官方规格修正并标注；1278/1279 采用 R317/R280-45° 名义规划近似，未采用旧 XTP 的 44°/46° 出口。人民币价为参考：有明确电商快照者用快照价，其余按 2026-12-27 汇率（1 元≈24.22 日元）由官方含税价折算，均非实时报价。TOMIX 没有专用取电轨，供电靠 5534/5538 D.C. 馈电夹；常规弯轨没有 R243-R391 的 30° 单件，30° 仅见于迷你弯轨 R103/R140/R177 与 280-30 道岔分支。",
+  "sources": [
+    {
+      "title": "TOMIX 官方产品清单 CSV（品番/商品名/税込価格/在庫/発売月）",
+      "url": "https://www.tomytec.co.jp/tomix/common/csv/products_list.csv",
+      "usedFor": "商品编号、官方日文名、含税日元价、库存标记、发售月、现行/停产判定",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX 官方产品页（例：1271 / 1278 / 1247 / 1261 / 1801 / 1529 / 1781）",
+      "url": "https://www.tomytec.co.jp/tomix/products/n/1271.html",
+      "usedFor": "尺寸/分支半径/角度、包装内容、旧款替代关系、1261/1262 三向道岔说明",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX 官方 レールラインナップ（Fine Track 分类与规格表）",
+      "url": "https://www.tomytec.co.jp/tomix/nyumon/tomixrail/raillineup.cgi",
+      "usedFor": "产品线分类、现行型号范围交叉核对（页面价格为旧价，未用于现价）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX 官方产品页 1781（宽道床超高过渡轨）",
+      "url": "https://www.tomytec.co.jp/tomix/products/n/1781.html",
+      "usedFor": "R280-22.5°、超高 0→约 4°、CR/CL 包装",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX 官方产品页 1529（转接直轨 S35-J）",
+      "url": "https://www.tomytec.co.jp/tomix/products/n/1529.html",
+      "usedFor": "S35-J 可换接头接他社轨道、包装含接头与工具",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "XTrackCAD N-Tomix Track.xtp（Dwyane Ward 等，GPL-2.0）",
+      "url": "https://sourceforge.net/projects/xtrkcad-fork/",
+      "usedFor": "1240/1245/1246/1247/1261/1262/1271-1274/1231/1232/1321-1324 等端点；旧编号 1021-1026/1121-1128 对照",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "RailStudio 本地采集 catalog.json 与 CATALOGUE.md（2026-10-28 补丁说明）",
+      "url": "https://www.tomytec.co.jp/tomix/products/n/1278.html",
+      "usedFor": "1278/1279 旧 XTP 44°/46° 误差与 R317/R280-45° 名义规划说明；高架/桥梁/宽道床交叉核对",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "Kakaku.com TOMIX 1421 商品信息",
+      "url": "https://kakaku.com/item/S0000097191/",
+      "usedFor": "1421 车挡总长约 112mm",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "HLJ TOMIX 1781 商品说明",
+      "url": "https://www.hlj.co.jp/product/TMT1781",
+      "usedFor": "1781 包装为 CR 右 2 本 + CL 左 2 本（4 本 2 组）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝『N比例火車模型工作室』店铺快照",
+      "url": "https://world.taobao.com/dianpu/269586551.htm",
+      "usedFor": "直轨/道岔/路阻等国内参考价（搜索快照，仅作估算）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝“单木枕”列表页快照",
+      "url": "https://www.taobao.com/list/product/%E5%8D%95%E6%9C%A8%E6%9E%95.htm",
+      "usedFor": "木枕弯轨 C243–C605 拆卖单条约 ¥14.8（搜索快照，仅作估算）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝『西南創業』店铺快照",
+      "url": "https://world.taobao.com/dianpu/wap/150752909.htm",
+      "usedFor": "1271 PR541-15 右开现货约 ¥108（搜索快照，仅作估算）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝 TOMIX 轨道/道岔列表页快照",
+      "url": "https://www.taobao.com/list/product/tomix_2.htm",
+      "usedFor": "路阻 1421 约 ¥20、道岔类 ¥66–98 的价格区间参考（型号未逐一对应）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "亚马逊海外购 TOMIX 1826 商品页（HS158.5-PC 4 本装）",
+      "url": "https://www.amazon.cn/dp/B018TJS9LU",
+      "usedFor": "1826 4 本装约 ¥85.72（搜索快照）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "亚马逊海外购搜索快照（TOMIX 1015 / 1247）",
+      "url": "https://www.amazon.cn/s?k=TOMIX+1015",
+      "usedFor": "1015 4 本装 ¥48.00、1247 ¥244.37（搜索快照，仅作估算）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "实时汇率网（2026-12-27 查询，日元兑人民币约 0.04126）",
+      "url": "https://www.shishihuilv.com/",
+      "usedFor": "2026-12-27 折算汇率取 1 CNY≈24.22 JPY（1 JPY≈0.0413 CNY）",
+      "accessed": "2026-12-27"
+    }
+  ],
+  "notes": {
+    "connectorConvention": "connectors 为 XTrackCAD 归一化坐标：单位 mm，y 向上，角度逆时针为正；首端点固定在 (0,0,180)，heading 指向件外（与 simple-track kato-n-unitrack.json 一致）；右开道岔分支 y 为负、左开为正。直轨/弯轨同样附 2 个 connectors（末端按长度/半径计算），便于统一吸附；复线件按两条轨道中心 ±18.5mm 居中（XTP 1061/1066 约定）；1247 双渡线沿用 XTP 的 y=0 与 y=+37 两轨。",
+    "pricePolicy": "priceJpy 为该 SKU 官方含税包装价（非单节）；priceCny 为单节人民币参考价：13 个条目使用有明确出处的国内/海外购搜索快照（priceBasis=taobao / amazon-cn），其余为官方含税价按 2026-12-27 汇率折算（jpy-converted）；停产旧款 priceCny=null。均非实时报价。",
+    "stockPolicy": "TOMIX 官方清单“在庫”图例：△=在庫あり、▲=在庫品薄、无标=在庫なし、NEW=新製品。无标仅表示厂商当前无库存，不代表停产；是否在官方清单内才用于判定现行/旧款。",
+    "splitSkus": "1098（S18.5×4 + S33×4，共 8 节）与 1111/1112/1113（30°×2 + 60°×2，共 4 节）按几何拆成同一 code 的多个条目，用 variant 区分，并给出 skuPack；priceCny 按整 SKU 总节数均摊。",
+    "curvedTurnouts": "1278/1279（及旧款 1248/1249）按官方 R317/R280-45° 两条同心 45° 弧从同一起点建模，XTP 旧出口 44°/46° 不采用；这是规划近似（approx=true），不是厂家 CAD；真实岔心与过渡段更复杂。1278/1279 的 connectors 为名义计算值，confidence=medium；1248/1249 为 low。",
+    "no30DegreeStandardCurves": "TOMIX 常规单线弯轨没有 R243/R280/R317/R354/R391 的 30° 单件（只有 45°/15°/10°/7.5°）；30° 仅出现在迷你弯轨 R103/R140/R177（SKU 1111/1112/1113）和 280-30 道岔分支。请勿为 R280-30 等编造 SKU。",
+    "noFeederTrack": "Fine Track 没有 KATO 式专用取电轨；供电使用 D.C. 馈电线 N（5534 标准单线，5538 宽道床/板式道床）。本库将二者列为 accessory（非轨道件，不占轨道长度）。",
+    "legacyMapping": "旧 2 本装直轨 1021-1026 → 现行 4 本装 1801-1806；旧 2 本装弯轨 1121-1128 → 1851-1858/1197/1863-1865 等，1143-1145/1150 → 1863-1865/1870；旧 1099 → 1098；旧道岔 1241-1244 → 1271-1274，1248/1249 → 1278/1279。详见 tomix-report.md 3.2。",
+    "notIncluded": "未收录：1633 转盘（官方清单仍列、在庫空白，几何复杂）、1297/1298 安全侧线轨（小众）、1209/1210 旧手动道岔、1422/1427 旧 LED 车挡、1071-1076/1171-1174 老高架轨（已被 1821-1876 取代）、5559/5568 传感器轨、5560-5565 信号机、5558 传感器等控制配件，以及全部 910xx 轨道套装。"
+  },
+  "pieces": [
+    {
+      "code": "1801",
+      "nameZh": "直轨 140mm（木枕）",
+      "nameEn": "Straight S140 (wood sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1021",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1100,
+      "priceCny": 11.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,100（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥11.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1801.html",
+      "confidence": "high",
+      "specNote": "木制枕木外观；长 140mm；与旧款 1021（2 本装）同规格，现行改为 4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1802",
+      "nameZh": "直轨 280mm（木枕）",
+      "nameEn": "Straight S280 (wood sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1022",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1802.html",
+      "confidence": "high",
+      "specNote": "木制枕木外观；长 280mm；旧款 1022（2 本装）。另有 10 本装 1092（¥2,948，未单列）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1803",
+      "nameZh": "直轨 72.5mm（木枕）",
+      "nameEn": "Straight S72.5 (wood sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 72.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1023",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 924,
+      "priceCny": 9.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥924（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥9.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1803.html",
+      "confidence": "high",
+      "specNote": "木制枕木外观；长 72.5mm；旧款 1023（2 本装）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1804",
+      "nameZh": "直轨 70mm（木枕）",
+      "nameEn": "Straight S70 (wood sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1024",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 924,
+      "priceCny": 9.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥924（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥9.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1804.html",
+      "confidence": "high",
+      "specNote": "木制枕木外观；长 70mm；旧款 1024（2 本装）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1805",
+      "nameZh": "直轨 99mm（木枕）",
+      "nameEn": "Straight S99 (wood sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 99,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            99.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1025",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 924,
+      "priceCny": 9.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥924（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥9.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1805.html",
+      "confidence": "high",
+      "specNote": "木制枕木外观；长 99mm；旧款 1025（2 本装）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1806",
+      "nameZh": "直轨 158.5mm（木枕）",
+      "nameEn": "Straight S158.5 (wood sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 158.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            158.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1026",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1806.html",
+      "confidence": "high",
+      "specNote": "木制枕木外观；长 158.5mm；旧款 1026（2 本装）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1011",
+      "nameZh": "直轨 140mm（PC 枕）",
+      "nameEn": "Straight S140-PC (concrete sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2014-04",
+      "priceJpy": 1100,
+      "priceCny": 11.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,100（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥11.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1011.html",
+      "confidence": "high",
+      "specNote": "PC（混凝土）枕木外观；长 140mm；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1012",
+      "nameZh": "直轨 280mm（PC 枕）",
+      "nameEn": "Straight S280-PC (concrete sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2014-04",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1012.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 280mm；4 本装。另有 12 本装 1093（官方价 ¥3,300，未单列）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1013",
+      "nameZh": "直轨 72.5mm（PC 枕）",
+      "nameEn": "Straight S72.5-PC (concrete sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 72.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-01",
+      "priceJpy": 924,
+      "priceCny": 9.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥924（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥9.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1013.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 72.5mm；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1014",
+      "nameZh": "直轨 70mm（PC 枕）",
+      "nameEn": "Straight S70-PC (concrete sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 924,
+      "priceCny": 9.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥924（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥9.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1014.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 70mm；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1015",
+      "nameZh": "直轨 99mm（PC 枕）",
+      "nameEn": "Straight S99-PC (concrete sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 99,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            99.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 924,
+      "priceCny": 12.0,
+      "priceBasis": "amazon-cn",
+      "priceNote": "国内电商参考：亚马逊海外购 4 本装 ¥48.00（2026-12 搜索快照），折合 ¥12.0/节；官方含税价 ¥924 折算单节约 ¥9.5。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1015.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 99mm；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1016",
+      "nameZh": "直轨 158.5mm（PC 枕）",
+      "nameEn": "Straight S158.5-PC (concrete sleepers)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 158.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            158.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1016.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 158.5mm；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1098",
+      "nameZh": "直轨 18.5mm（PC 枕）",
+      "nameEn": "Straight S18.5-PC",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 18.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            18.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "variant": "18.5mm",
+      "skuPack": 8,
+      "status": "current",
+      "legacyCode": "1099",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2025-05",
+      "priceJpy": 2200,
+      "priceCny": 11.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,200（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 8 节，本条目为其中 4 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥11.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1098.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 18.5mm；SKU 1098 含 S18.5-PC×4 + S33-PC×4（共 8 节）；旧编号 1099（各 2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1098",
+      "nameZh": "直轨 33mm（PC 枕）",
+      "nameEn": "Straight S33-PC",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            33.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "variant": "33mm",
+      "skuPack": 8,
+      "status": "current",
+      "legacyCode": "1099",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2025-05",
+      "priceJpy": 2200,
+      "priceCny": 11.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,200（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 8 节，本条目为其中 4 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥11.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1098.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；长 33mm；SKU 1098 含 S18.5-PC×4 + S33-PC×4（共 8 节）；旧编号 1099 已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1047",
+      "nameZh": "直轨 140mm（板式道床）",
+      "nameEn": "Straight S140-SL (slab track)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1100,
+      "priceCny": 11.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,100（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥11.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1047.html",
+      "confidence": "high",
+      "specNote": "板式道床（SL）；长 140mm；用于新干线/混凝土道床；可配高架桥墩；旧数据 1046/1047 合并，现行 1047 为 4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1048",
+      "nameZh": "直轨 280mm（板式道床）",
+      "nameEn": "Straight S280-SL (slab track)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2017-05",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1048.html",
+      "confidence": "high",
+      "specNote": "板式道床（SL）；长 280mm；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1811",
+      "nameZh": "复线直轨 140mm",
+      "nameEn": "Double Straight DS140",
+      "category": "straight",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线直轨 DS140：长 140mm，2 条平行轨道，标准线间距 37mm",
+        "length": 140,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            140.0,
+            18.5,
+            0.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            140.0,
+            -18.5,
+            0.0
+          ]
+        ],
+        "note": "复线；两条轨道中心按 ±18.5mm 居中（与 XTP 1061/1062 复线坐标一致）；可整件旋转/翻转；可作地面轨或配桥墩作高架轨。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2018-09",
+      "priceJpy": 1694,
+      "priceCny": 35.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,694（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥35.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1811.html",
+      "confidence": "medium",
+      "specNote": "复线直轨；长 140mm；PC 枕木；线间距 37mm；2 本装；可配专用桥脚作高架。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1812",
+      "nameZh": "复线直轨 280mm",
+      "nameEn": "Double Straight DS280",
+      "category": "straight",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线直轨 DS280：长 280mm，2 条平行轨道，标准线间距 37mm",
+        "length": 280,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            280.0,
+            18.5,
+            0.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            280.0,
+            -18.5,
+            0.0
+          ]
+        ],
+        "note": "复线；两条轨道中心按 ±18.5mm 居中；可整件旋转/翻转；可作地面轨或配桥墩作高架轨。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2018-09",
+      "priceJpy": 2244,
+      "priceCny": 46.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,244（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥46.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1812.html",
+      "confidence": "medium",
+      "specNote": "复线直轨；长 280mm；PC 枕木；线间距 37mm；2 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1066",
+      "nameZh": "复线直轨 140mm（板式道床）",
+      "nameEn": "Double Straight DS140-SL (slab track)",
+      "category": "straight",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线板式道床直轨 DS140-SL：长 140mm，2 条平行轨道，线间距 37mm（XTP:1066）",
+        "length": 140,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            140.0,
+            18.5,
+            0.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            140.0,
+            -18.5,
+            0.0
+          ]
+        ],
+        "note": "复线；两条轨道中心 ±18.5mm（XTP:1066）；可配桥墩作高架；板式道床。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2006-02",
+      "priceJpy": 1430,
+      "priceCny": 29.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,430（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥29.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1066.html",
+      "confidence": "medium",
+      "specNote": "复线板式道床直轨；长 140mm；线间距 37mm；2 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1067",
+      "nameZh": "复线直轨 280mm（板式道床）",
+      "nameEn": "Double Straight DS280-SL (slab track)",
+      "category": "straight",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线板式道床直轨 DS280-SL：长 280mm，2 条平行轨道，线间距 37mm（XTP:1067）",
+        "length": 280,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            280.0,
+            18.5,
+            0.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            280.0,
+            -18.5,
+            0.0
+          ]
+        ],
+        "note": "复线；两条轨道中心 ±18.5mm（XTP:1067）；可配桥墩作高架；板式道床。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2006-02",
+      "priceJpy": 1694,
+      "priceCny": 35.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,694（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥35.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1067.html",
+      "confidence": "medium",
+      "specNote": "复线板式道床直轨；长 280mm；线间距 37mm；2 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1851",
+      "nameZh": "弯轨 R280-45°（木枕）",
+      "nameEn": "Curve C280-45 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            197.99,
+            -82.01,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1121",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 1298,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,298 折算单节约 ¥13.4。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1851.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R280-45°；4 本装；旧款 1121（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1852",
+      "nameZh": "弯轨 R317-45°（木枕）",
+      "nameEn": "Curve C317-45 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            -92.85,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1122",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1298,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,298 折算单节约 ¥13.4。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1852.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R317-45°；4 本装；旧款 1122（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1853",
+      "nameZh": "弯轨 R541-15°（木枕）",
+      "nameEn": "Curve C541-15 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 541,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1123",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1188,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,188 折算单节约 ¥12.3。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1853.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R541-15°；4 本装；旧款 1123（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1854",
+      "nameZh": "弯轨 R280-15°（木枕）",
+      "nameEn": "Curve C280-15 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.47,
+            -9.54,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1124",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-09",
+      "priceJpy": 1188,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,188 折算单节约 ¥12.3。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1854.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R280-15°；4 本装；旧款 1124（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1855",
+      "nameZh": "弯轨 R243-45°（木枕）",
+      "nameEn": "Curve C243-45 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 243,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            171.83,
+            -71.17,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1125",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 1298,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,298 折算单节约 ¥13.4。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1855.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R243-45°；4 本装；旧款 1125（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1856",
+      "nameZh": "弯轨 R354-45°（木枕）",
+      "nameEn": "Curve C354-45 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 354,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            250.32,
+            -103.68,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1126",
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2016-02",
+      "priceJpy": 1430,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,430 折算单节约 ¥14.8。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1856.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R354-45°；4 本装；旧款 1126（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1858",
+      "nameZh": "弯轨 R391-45°（木枕）",
+      "nameEn": "Curve C391-45 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 391,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            276.48,
+            -114.52,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1128",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-12",
+      "priceJpy": 1562,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,562 折算单节约 ¥16.1。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1858.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R391-45°；4 本装；旧款 1128（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1870",
+      "nameZh": "弯轨 R605-10°（木枕）",
+      "nameEn": "Curve C605-10 (wood sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 605,
+        "angle": 10,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            105.06,
+            -9.19,
+            350.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1150",
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-12",
+      "priceJpy": 1298,
+      "priceCny": 14.8,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝木枕弯轨拆卖单条 ¥14.8 起（C243–C605，2026-12 搜索快照）；官方含税价 ¥1,298 折算单节约 ¥13.4。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1870.html",
+      "confidence": "high",
+      "specNote": "木制枕木；R605-10°；4 本装；旧款 1150（2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1191",
+      "nameZh": "弯轨 R280-45°（PC 枕）",
+      "nameEn": "Curve C280-45-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            197.99,
+            -82.01,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2014-04",
+      "priceJpy": 1298,
+      "priceCny": 13.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,298（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1191.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R280-45°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1192",
+      "nameZh": "弯轨 R317-45°（PC 枕）",
+      "nameEn": "Curve C317-45-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            -92.85,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2014-04",
+      "priceJpy": 1320,
+      "priceCny": 13.6,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,320（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.6；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1192.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R317-45°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1193",
+      "nameZh": "弯轨 R541-15°（PC 枕）",
+      "nameEn": "Curve C541-15-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 541,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2014-11",
+      "priceJpy": 1188,
+      "priceCny": 12.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,188（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1193.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R541-15°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1194",
+      "nameZh": "弯轨 R280-15°（PC 枕）",
+      "nameEn": "Curve C280-15-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.47,
+            -9.54,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-01",
+      "priceJpy": 1188,
+      "priceCny": 12.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,188（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1194.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R280-15°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1195",
+      "nameZh": "弯轨 R243-45°（PC 枕）",
+      "nameEn": "Curve C243-45-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 243,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            171.83,
+            -71.17,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1298,
+      "priceCny": 13.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,298（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1195.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R243-45°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1196",
+      "nameZh": "弯轨 R354-45°（PC 枕）",
+      "nameEn": "Curve C354-45-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 354,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            250.32,
+            -103.68,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2015-11",
+      "priceJpy": 1452,
+      "priceCny": 15.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,452（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥15.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1196.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R354-45°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1197",
+      "nameZh": "弯轨 R317-15°（PC 枕）",
+      "nameEn": "Curve C317-15-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            82.05,
+            -10.8,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1127（旧木枕 2 本装，已停产）",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-04",
+      "priceJpy": 1298,
+      "priceCny": 13.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,298（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1197.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R317-15°；4 本装；旧款 1127（木枕 2 本装）已停产，现行仅 PC 版。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1198",
+      "nameZh": "弯轨 R391-45°（PC 枕）",
+      "nameEn": "Curve C391-45-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 391,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            276.48,
+            -114.52,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2015-12",
+      "priceJpy": 1584,
+      "priceCny": 16.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,584（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥16.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1198.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R391-45°；4 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1863",
+      "nameZh": "弯轨 R243-15°（PC 枕）",
+      "nameEn": "Curve C243-15-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 243,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.89,
+            -8.28,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1143（旧木枕 2 本装，已停产）",
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-06",
+      "priceJpy": 1188,
+      "priceCny": 12.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,188（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1863.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R243-15°；4 本装；旧款 1143（木枕 2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1864",
+      "nameZh": "弯轨 R354-15°（PC 枕）",
+      "nameEn": "Curve C354-15-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 354,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            91.62,
+            -12.06,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1144（旧木枕 2 本装，已停产）",
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2016-06",
+      "priceJpy": 1298,
+      "priceCny": 13.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,298（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1864.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R354-15°；4 本装；旧款 1144（木枕 2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1865",
+      "nameZh": "弯轨 R391-15°（PC 枕）",
+      "nameEn": "Curve C391-15-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 391,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            101.2,
+            -13.32,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": "1145（旧木枕 2 本装，已停产）",
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2016-06",
+      "priceJpy": 1298,
+      "priceCny": 13.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,298（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1865.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R391-15°；4 本装；旧款 1145（木枕 2 本装）已停产。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1190",
+      "nameZh": "弯轨 R605-10°（PC 枕）",
+      "nameEn": "Curve C605-10-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 605,
+        "angle": 10,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            105.06,
+            -9.19,
+            350.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-01",
+      "priceJpy": 1298,
+      "priceCny": 13.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,298（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥13.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1190.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R605-10°；4 本装；与 1870 同规格的 PC 版。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1199",
+      "nameZh": "弯轨 R541-7.5°（PC 枕）",
+      "nameEn": "Curve C541-7.5-PC (concrete sleepers)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 541,
+        "angle": 7.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.61,
+            -4.63,
+            352.5
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2025-07",
+      "priceJpy": 1760,
+      "priceCny": 18.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,760（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥18.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1199.html",
+      "confidence": "high",
+      "specNote": "PC 枕木；R541-7.5°；2025-07 新品；4 本装；大半径缓弯/超高过渡用。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1111",
+      "nameZh": "超迷你弯轨 R103-30°",
+      "nameEn": "Super Mini Curve C103-30",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 103,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            51.5,
+            -13.8,
+            330.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "variant": "30°",
+      "skuPack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-09",
+      "priceJpy": 1254,
+      "priceCny": 12.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,254（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 4 节，本条目为其中 2 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1111.html",
+      "confidence": "high",
+      "specNote": "超迷你弯轨；R103-30°；SKU 1111 含 30°×2 + 60°×2（共 4 节）；本条目仅 30° 变体（2 节）；旧 30°/60° 分号已并入本 SKU。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1111",
+      "nameZh": "超迷你弯轨 R103-60°",
+      "nameEn": "Super Mini Curve C103-60",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 103,
+        "angle": 60,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            89.2,
+            -51.5,
+            300.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "variant": "60°",
+      "skuPack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-09",
+      "priceJpy": 1254,
+      "priceCny": 12.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,254（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 4 节，本条目为其中 2 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1111.html",
+      "confidence": "high",
+      "specNote": "超迷你弯轨；R103-60°；SKU 1111 含 30°×2 + 60°×2（共 4 节）；本条目仅 60° 变体（2 节）；旧 30°/60° 分号已并入本 SKU。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1112",
+      "nameZh": "迷你弯轨 R140-30°",
+      "nameEn": "Mini Curve C140-30",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 140,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            -18.76,
+            330.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "variant": "30°",
+      "skuPack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-09",
+      "priceJpy": 1254,
+      "priceCny": 12.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,254（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 4 节，本条目为其中 2 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1112.html",
+      "confidence": "high",
+      "specNote": "迷你弯轨；R140-30°；SKU 1112 含 30°×2 + 60°×2（共 4 节）；本条目仅 30° 变体（2 节）；旧 30°/60° 分号已并入本 SKU。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1112",
+      "nameZh": "迷你弯轨 R140-60°",
+      "nameEn": "Mini Curve C140-60",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 140,
+        "angle": 60,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            121.24,
+            -70.0,
+            300.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "variant": "60°",
+      "skuPack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-09",
+      "priceJpy": 1254,
+      "priceCny": 12.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,254（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 4 节，本条目为其中 2 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1112.html",
+      "confidence": "high",
+      "specNote": "迷你弯轨；R140-60°；SKU 1112 含 30°×2 + 60°×2（共 4 节）；本条目仅 60° 变体（2 节）；旧 30°/60° 分号已并入本 SKU。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1113",
+      "nameZh": "迷你弯轨 R177-30°",
+      "nameEn": "Mini Curve C177-30",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 177,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            88.5,
+            -23.71,
+            330.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "variant": "30°",
+      "skuPack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-09",
+      "priceJpy": 1254,
+      "priceCny": 12.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,254（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 4 节，本条目为其中 2 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1113.html",
+      "confidence": "high",
+      "specNote": "迷你弯轨；R177-30°；SKU 1113 含 30°×2 + 60°×2（共 4 节）；本条目仅 30° 变体（2 节）；旧 30°/60° 分号已并入本 SKU。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1113",
+      "nameZh": "迷你弯轨 R177-60°",
+      "nameEn": "Mini Curve C177-60",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 177,
+        "angle": 60,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            153.29,
+            -88.5,
+            300.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "variant": "60°",
+      "skuPack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-09",
+      "priceJpy": 1254,
+      "priceCny": 12.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,254（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；SKU 共 4 节，本条目为其中 2 节；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1113.html",
+      "confidence": "high",
+      "specNote": "迷你弯轨；R177-60°；SKU 1113 含 30°×2 + 60°×2（共 4 节）；本条目仅 60° 变体（2 节）；旧 30°/60° 分号已并入本 SKU。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1771",
+      "nameZh": "宽道床弯轨 R280-45°（WP）",
+      "nameEn": "Wide PC Curve C280-45-WP",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 45,
+        "wide": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            197.99,
+            -82.01,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-03",
+      "priceJpy": 1650,
+      "priceCny": 17.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,650（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥17.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1771.html",
+      "confidence": "high",
+      "specNote": "宽道床（WP）PC 弯轨；R280-45°；4 本装；道床宽约 37mm；需与 WP 直轨/超高过渡轨配套；普通单线宽 18.5mm 不可混接。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1772",
+      "nameZh": "宽道床弯轨 R317-45°（WP）",
+      "nameEn": "Wide PC Curve C317-45-WP",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 45,
+        "wide": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            -92.85,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-02",
+      "priceJpy": 1650,
+      "priceCny": 17.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,650（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥17.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1772.html",
+      "confidence": "high",
+      "specNote": "宽道床（WP）PC 弯轨；R317-45°；4 本装；道床宽约 37mm；需与 WP 直轨/超高过渡轨配套；普通单线宽 18.5mm 不可混接。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1773",
+      "nameZh": "宽道床弯轨 R354-45°（WP）",
+      "nameEn": "Wide PC Curve C354-45-WP",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 354,
+        "angle": 45,
+        "wide": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            250.32,
+            -103.68,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-09",
+      "priceJpy": 1804,
+      "priceCny": 18.6,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,804（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥18.6；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1773.html",
+      "confidence": "high",
+      "specNote": "宽道床（WP）PC 弯轨；R354-45°；4 本装；道床宽约 37mm；需与 WP 直轨/超高过渡轨配套；普通单线宽 18.5mm 不可混接。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1774",
+      "nameZh": "宽道床弯轨 R391-45°（WP）",
+      "nameEn": "Wide PC Curve C391-45-WP",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 391,
+        "angle": 45,
+        "wide": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            276.48,
+            -114.52,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-03",
+      "priceJpy": 1958,
+      "priceCny": 20.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,958（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥20.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1774.html",
+      "confidence": "high",
+      "specNote": "宽道床（WP）PC 弯轨；R391-45°；4 本装；道床宽约 37mm；需与 WP 直轨/超高过渡轨配套；普通单线宽 18.5mm 不可混接。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1770",
+      "nameZh": "宽道床弯轨 R541-15°（WP）",
+      "nameEn": "Wide PC Curve C541-15-WP",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 541,
+        "angle": 15,
+        "wide": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2017-08",
+      "priceJpy": 1650,
+      "priceCny": 17.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,650（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥17.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1770.html",
+      "confidence": "high",
+      "specNote": "宽道床（WP）PC 弯轨；R541-15°；4 本装；道床宽约 37mm；需与 WP 直轨/超高过渡轨配套；普通单线宽 18.5mm 不可混接。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1781",
+      "nameZh": "宽道床超高过渡轨 R280-22.5°",
+      "nameEn": "Wide PC Approach Curve CR(L)280-22.5-WP",
+      "category": "special",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 22.5,
+        "wide": true,
+        "cant": "0–4°",
+        "note": "平面几何按 R-22.5° 表示；实际为 0→约 4° 超高过渡，未模拟横向超高。",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            107.15,
+            -21.31,
+            337.5
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-08",
+      "priceJpy": 1452,
+      "priceCny": 15.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,452（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥15.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1781.html",
+      "confidence": "medium",
+      "specNote": "宽道床超高过渡轨；R280-22.5°；SKU 含 CR（右弯）2 本 + CL（左弯）2 本（4 本 2 组）；超高 0→约 4°；平面几何按 R280-22.5° 表示，左右用翻转；未模拟横向超高。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方产品页（R-22.5°、超高 0→约 4°）；平面端点按半径/角度计算；超高未建模"
+    },
+    {
+      "code": "1782",
+      "nameZh": "宽道床超高过渡轨 R317-22.5°",
+      "nameEn": "Wide PC Approach Curve CR(L)317-22.5-WP",
+      "category": "special",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 22.5,
+        "wide": true,
+        "cant": "0–4°",
+        "note": "平面几何按 R-22.5° 表示；实际为 0→约 4° 超高过渡，未模拟横向超高。",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            121.31,
+            -24.13,
+            337.5
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-06",
+      "priceJpy": 1452,
+      "priceCny": 15.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,452（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥15.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1782.html",
+      "confidence": "medium",
+      "specNote": "宽道床超高过渡轨；R317-22.5°；SKU 含 CR（右弯）2 本 + CL（左弯）2 本（4 本 2 组）；超高 0→约 4°；平面几何按 R317-22.5° 表示，左右用翻转；未模拟横向超高。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方产品页（R-22.5°、超高 0→约 4°）；平面端点按半径/角度计算；超高未建模"
+    },
+    {
+      "code": "1783",
+      "nameZh": "宽道床超高过渡轨 R354-22.5°",
+      "nameEn": "Wide PC Approach Curve CR(L)354-22.5-WP",
+      "category": "special",
+      "geometry": {
+        "type": "curve",
+        "radius": 354,
+        "angle": 22.5,
+        "wide": true,
+        "cant": "0–4°",
+        "note": "平面几何按 R-22.5° 表示；实际为 0→约 4° 超高过渡，未模拟横向超高。",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            135.47,
+            -26.95,
+            337.5
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2016-04",
+      "priceJpy": 1452,
+      "priceCny": 15.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,452（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥15.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1783.html",
+      "confidence": "medium",
+      "specNote": "宽道床超高过渡轨；R354-22.5°；SKU 含 CR（右弯）2 本 + CL（左弯）2 本（4 本 2 组）；超高 0→约 4°；平面几何按 R354-22.5° 表示，左右用翻转；未模拟横向超高。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方产品页（R-22.5°、超高 0→约 4°）；平面端点按半径/角度计算；超高未建模"
+    },
+    {
+      "code": "1784",
+      "nameZh": "宽道床超高过渡轨 R391-22.5°",
+      "nameEn": "Wide PC Approach Curve CR(L)391-22.5-WP",
+      "category": "special",
+      "geometry": {
+        "type": "curve",
+        "radius": 391,
+        "angle": 22.5,
+        "wide": true,
+        "cant": "0–4°",
+        "note": "平面几何按 R-22.5° 表示；实际为 0→约 4° 超高过渡，未模拟横向超高。",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            149.63,
+            -29.76,
+            337.5
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-03",
+      "priceJpy": 1452,
+      "priceCny": 15.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,452（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥15.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（WP 宽道床，道床宽约 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1784.html",
+      "confidence": "medium",
+      "specNote": "宽道床超高过渡轨；R391-22.5°；SKU 含 CR（右弯）2 本 + CL（左弯）2 本（4 本 2 组）；超高 0→约 4°；平面几何按 R391-22.5° 表示，左右用翻转；未模拟横向超高。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方产品页（R-22.5°、超高 0→约 4°）；平面端点按半径/角度计算；超高未建模"
+    },
+    {
+      "code": "1881",
+      "nameZh": "复线弯轨 R317/280-45°",
+      "nameEn": "Double Curve DC317/280-45",
+      "category": "curve",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线弯轨 DC317/280-45：外轨 R317、内轨 R280，45°，线间距 37mm",
+        "radius": 317,
+        "innerRadius": 280,
+        "angle": 45,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            224.15,
+            -74.35,
+            315
+          ],
+          [
+            197.99,
+            -100.51,
+            315
+          ]
+        ],
+        "note": "复线；两条同心弧，中心统一，轨道中心 ±18.5mm；可翻转作左弯；可作地面或配桥墩作高架。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2018-09",
+      "priceJpy": 2244,
+      "priceCny": 46.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,244（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥46.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1881.html",
+      "confidence": "medium",
+      "specNote": "复线弯轨；外轨 R317、内轨 R280；45°；线间距 37mm；2 本装；PC 枕木。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1882",
+      "nameZh": "复线弯轨 R391/354-45°",
+      "nameEn": "Double Curve DC391/354-45",
+      "category": "curve",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线弯轨 DC391/354-45：外轨 R391、内轨 R354，45°，线间距 37mm",
+        "radius": 391,
+        "innerRadius": 354,
+        "angle": 45,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            276.48,
+            -96.02,
+            315
+          ],
+          [
+            250.32,
+            -122.18,
+            315
+          ]
+        ],
+        "note": "复线；两条同心弧，中心统一，轨道中心 ±18.5mm；可翻转作左弯。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2018-09",
+      "priceJpy": 2530,
+      "priceCny": 52.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,530（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥52.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1882.html",
+      "confidence": "medium",
+      "specNote": "复线弯轨；外轨 R391、内轨 R354；45°；线间距 37mm；2 本装；PC 枕木。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1883",
+      "nameZh": "复线弯轨 R465/428-45°",
+      "nameEn": "Double Curve DC465/428-45",
+      "category": "curve",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线弯轨 DC465/428-45：外轨 R465、内轨 R428，45°，线间距 37mm",
+        "radius": 465,
+        "innerRadius": 428,
+        "angle": 45,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            328.8,
+            -117.7,
+            315
+          ],
+          [
+            302.64,
+            -143.86,
+            315
+          ]
+        ],
+        "note": "复线；两条同心弧，中心统一，轨道中心 ±18.5mm；可翻转作左弯。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "out",
+      "releaseMonth": "2018-09",
+      "priceJpy": 3080,
+      "priceCny": 63.6,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,080（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥63.6；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1883.html",
+      "confidence": "medium",
+      "specNote": "复线弯轨；外轨 R465、内轨 R428；45°；线间距 37mm；2 本装；PC 枕木。 现行在售；TOMIX 官方清单 2026-12-27，官网当前库存空白（月度更新，可能补货）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1168",
+      "nameZh": "复线弯轨 R465/428-45°（板式道床）",
+      "nameEn": "Double Curve DC465/428-45-SL (slab track)",
+      "category": "curve",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线板式道床弯轨 DC465/428-45-SL：外轨 R465、内轨 R428，45°，线间距 37mm（XTP:1168）",
+        "radius": 465,
+        "innerRadius": 428,
+        "angle": 45,
+        "spacing": 37,
+        "doubleTrack": true,
+        "connectors": [
+          [
+            0.0,
+            18.5,
+            180.0
+          ],
+          [
+            0.0,
+            -18.5,
+            180.0
+          ],
+          [
+            328.8,
+            -117.7,
+            315
+          ],
+          [
+            302.64,
+            -143.86,
+            315
+          ]
+        ],
+        "note": "复线；两条同心弧，中心统一，轨道中心 ±18.5mm（XTP:1168）；板式道床；可翻转作左弯。"
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2006-02",
+      "priceJpy": 2244,
+      "priceCny": 46.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,244（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥46.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1168.html",
+      "confidence": "medium",
+      "specNote": "复线板式道床弯轨；外轨 R465、内轨 R428；45°；线间距 37mm；2 本装。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方 37mm 线间距 + XTrackCAD 复线坐标约定（1061/1066/1161-1163/1168）；端点按长度/半径计算"
+    },
+    {
+      "code": "1240",
+      "nameZh": "Y 形道岔 R280-15°",
+      "nameEn": "Electric Y Turnout PY280-15",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1240",
+        "raw": "Y 形道岔 PY280-15：两支各 R280-15°；XTP 端到端约 73.3mm；官方未列全长",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.47,
+            9.54,
+            15.0
+          ],
+          [
+            72.47,
+            -9.54,
+            345.0
+          ]
+        ],
+        "note": "XTP:1240；两分支对称 ±9.54mm；官方规格只给 R280-15°；平面端点来自 XTP。",
+        "hand": null,
+        "radius": 280,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2004-04",
+      "priceJpy": 3850,
+      "priceCny": 159.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,850（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1240.html",
+      "confidence": "medium",
+      "specNote": "Y 形电动道岔；两支各 R280-15°；XTP 端到端约 73.3mm；官方未列全长；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1245",
+      "nameZh": "右开双滑轨 140-15°",
+      "nameEn": "Electric Double Slip PXR140-15 (right)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1245",
+        "raw": "双滑轨/双转辙 140mm-15°（右型）：长 140mm；斜向端点 x=0/140、y=∓18.76；交角 15°；XTP:1245",
+        "connectors": [
+          [
+            -0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            -0.0,
+            0.0
+          ],
+          [
+            140.0,
+            -18.76,
+            345.0
+          ],
+          [
+            0.0,
+            18.76,
+            165.0
+          ]
+        ],
+        "note": "XTP:1245；4 个可连接端；直行/斜跨由道岔控制；双滑轨含两组转辙。",
+        "hand": "right",
+        "length": 140,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2003-08",
+      "priceJpy": 7370,
+      "priceCny": 304.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥7,370（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥304.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1245.html",
+      "confidence": "medium",
+      "specNote": "右型双滑轨（双转辙）道岔；长 140mm；交角 15°；4 个可连接端；单件；XTP 端点。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1246",
+      "nameZh": "左开双滑轨 140-15°",
+      "nameEn": "Electric Double Slip PXL140-15 (left)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1246",
+        "raw": "双滑轨/双转辙 140mm-15°（左型）：长 140mm；斜向端点 x=0/140、y=±18.76；交角 15°；XTP:1246",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -18.76,
+            195.0
+          ],
+          [
+            140.0,
+            18.76,
+            15.0
+          ]
+        ],
+        "note": "XTP:1246；4 个可连接端；直行/斜跨由道岔控制；双滑轨含两组转辙。",
+        "hand": "left",
+        "length": 140,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2003-08",
+      "priceJpy": 7370,
+      "priceCny": 304.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥7,370（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥304.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1246.html",
+      "confidence": "medium",
+      "specNote": "左型双滑轨（双转辙）道岔；长 140mm；交角 15°；4 个可连接端；单件；XTP 端点。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1261",
+      "nameZh": "三向道岔 541/280-15°（先右后左）",
+      "nameEn": "Electric 3-Way Turnout PRL541/280-15",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1261",
+        "raw": "三向道岔 PRL541/280-15：长 140mm；直行 + 左右各 15°；官方：先右 R541、后左 R280；XTP 对称端点 ±18.4mm",
+        "connectors": [
+          [
+            -0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            -0.0,
+            0.0
+          ],
+          [
+            140.0,
+            18.43,
+            15.0
+          ],
+          [
+            140.0,
+            -18.43,
+            345.0
+          ]
+        ],
+        "note": "XTP:1261；官方分支为复合曲线（R541/R280），XTP 仅给对称端点，不能表达两分支半径差；需按官方说明接 C541-15 组合。",
+        "hand": null,
+        "length": 140,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2008-02",
+      "priceJpy": 7876,
+      "priceCny": 325.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥7,876（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥325.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1261.html",
+      "confidence": "medium",
+      "specNote": "三向电动道岔；长 140mm；直行 + 左右各 15°；官方：先右 R541、后左 R280；XTP 端点为对称近似；需接 C541-15 作 S 弯以在 280mm 处形成 37mm 间距；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1262",
+      "nameZh": "三向道岔 541/280-15°（先左后右）",
+      "nameEn": "Electric 3-Way Turnout PLR541/280-15",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1262",
+        "raw": "三向道岔 PLR541/280-15：长 140mm；直行 + 左右各 15°；官方：先左 R541、后右 R280；XTP 对称端点 ±18.4mm",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ],
+          [
+            140.02,
+            18.43,
+            15.0
+          ]
+        ],
+        "note": "XTP:1262；官方分支为复合曲线（R541/R280），XTP 仅给对称端点；需按官方说明接 C541-15 组合。",
+        "hand": null,
+        "length": 140,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2008-02",
+      "priceJpy": 7876,
+      "priceCny": 325.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥7,876（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥325.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1262.html",
+      "confidence": "medium",
+      "specNote": "三向电动道岔；长 140mm；直行 + 左右各 15°；官方：先左 R541、后右 R280；XTP 端点为对称近似；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1271",
+      "nameZh": "右开道岔 541-15°",
+      "nameEn": "Electric Turnout PR541-15 (right)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1241/81",
+        "raw": "右开道岔 PR541-15：长 140mm；分支 R541-15°；完全选择式；XTP:1241/81",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ],
+        "note": "XTP:1241/81；几何与旧款 1241 相同；2 本可组成 280mm 处线间距 37mm 的单渡线（官方说明）。",
+        "hand": "right",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2008-08",
+      "priceJpy": 3762,
+      "priceCny": 108.0,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝『西南創業』现货 PR541-15 右开 ¥108（2026-12 搜索快照）；官方含税价 ¥3,762 折算单节约 ¥155.4。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1271.html",
+      "confidence": "medium",
+      "specNote": "右开电动道岔；长 140mm；分支 R541-15°；完全选择式；2 本可组成 280mm 处 37mm 间距单渡线；XTP:1241/81。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1272",
+      "nameZh": "左开道岔 541-15°",
+      "nameEn": "Electric Turnout PL541-15 (left)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1242/82",
+        "raw": "左开道岔 PL541-15：长 140mm；分支 R541-15°；完全选择式；XTP:1242/82",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            18.43,
+            15.0
+          ]
+        ],
+        "note": "XTP:1242/82；几何与旧款 1242 相同；2 本可组成 280mm 处线间距 37mm 的单渡线。",
+        "hand": "left",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2008-08",
+      "priceJpy": 3762,
+      "priceCny": 155.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,762（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥155.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1272.html",
+      "confidence": "medium",
+      "specNote": "左开电动道岔；长 140mm；分支 R541-15°；完全选择式；2 本可组成 280mm 处 37mm 间距单渡线；XTP:1242/82。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1273",
+      "nameZh": "右开道岔 280-30°",
+      "nameEn": "Electric Turnout PR280-30 (right)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1243",
+        "raw": "右开道岔 PR280-30：长 140mm；分支 R280-30°；完全选择式；XTP:1243（与 1273 同几何）",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.0,
+            -37.51,
+            330.0
+          ]
+        ],
+        "note": "XTP:1243（与现行 1273 同几何）；2 本可组成 280mm 处线间距 74mm 的单渡线；配 C280-15 两本可分行 74mm。",
+        "hand": "right",
+        "length": 140,
+        "radius": 280,
+        "angle": 30
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2008-12",
+      "priceJpy": 3872,
+      "priceCny": 159.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,872（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1273.html",
+      "confidence": "medium",
+      "specNote": "右开电动道岔；长 140mm；分支 R280-30°；完全选择式；2 本可组成 280mm 处 74mm 间距单渡线；XTP:1243（与 1273 同几何）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1274",
+      "nameZh": "左开道岔 280-30°",
+      "nameEn": "Electric Turnout PL280-30 (left)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1244",
+        "raw": "左开道岔 PL280-30：长 140mm；分支 R280-30°；完全选择式；XTP:1244（与 1274 同几何）",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.0,
+            37.51,
+            30.0
+          ]
+        ],
+        "note": "XTP:1244（与现行 1274 同几何）；2 本可组成 280mm 处线间距 74mm 的单渡线。",
+        "hand": "left",
+        "length": 140,
+        "radius": 280,
+        "angle": 30
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2008-12",
+      "priceJpy": 3872,
+      "priceCny": 159.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,872（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1274.html",
+      "confidence": "medium",
+      "specNote": "左开电动道岔；长 140mm；分支 R280-30°；完全选择式；2 本可组成 280mm 处 74mm 间距单渡线；XTP:1244（与 1274 同几何）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1278",
+      "nameZh": "右开曲线道岔 R317/280-45°",
+      "nameEn": "Electric Curved Turnout CPR317/280-45 (right)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "曲线道岔 R317/280-45°：外轨 R317-45°、内支 R280-45°；官方说明配 C317-45×2 或 C280-45×2，在 90° 弯段形成 37mm 复线间距；XTP 旧数据出口 44°/46°，未采用",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            -92.85,
+            315.0
+          ],
+          [
+            197.99,
+            -82.01,
+            315.0
+          ]
+        ],
+        "note": "规划近似（approx）：按两条同心 45° 弧从同一起点建模；实际岔心/过渡段并非两条纯圆弧，也不是厂家 CAD。XTP 旧数据 44°/46° 出口误差已按官方名义 R317/R280-45° 替代。",
+        "hand": "right",
+        "approx": true,
+        "radius": 317,
+        "innerRadius": 280,
+        "angle": -45,
+        "sourceCode": "official-nominal:1278"
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2009-01",
+      "priceJpy": 5698,
+      "priceCny": 235.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥5,698（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥235.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1278.html",
+      "confidence": "medium",
+      "specNote": "右开曲线道岔；外轨 R317-45°、内支 R280-45°；官方：配 C317-45×2 或 C280-45×2 在 90° 弯段形成 37mm 复线间距；XTP 旧数据出口 44°/46° 有误，未采用；几何为两条同心 45° 弧的规划近似（approx），非厂家 CAD。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "官方 R317/R280-45° 名义规格 + 两条同心 45° 弧规划近似（approx）；旧 XTP 44°/46° 未采用；非厂商 CAD"
+    },
+    {
+      "code": "1279",
+      "nameZh": "左开曲线道岔 R317/280-45°",
+      "nameEn": "Electric Curved Turnout CPL317/280-45 (left)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "曲线道岔 R317/280-45°：外轨 R317-45°、内支 R280-45°；官方说明配 C317-45×2 或 C280-45×2，在 90° 弯段形成 37mm 复线间距；XTP 旧数据出口 44°/46°，未采用",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            92.85,
+            45.0
+          ],
+          [
+            197.99,
+            82.01,
+            45.0
+          ]
+        ],
+        "note": "规划近似（approx）：按两条同心 45° 弧从同一起点建模；实际岔心/过渡段并非两条纯圆弧，也不是厂家 CAD。XTP 旧数据 44°/46° 出口误差已按官方名义 R317/R280-45° 替代。",
+        "hand": "left",
+        "approx": true,
+        "radius": 317,
+        "innerRadius": 280,
+        "angle": 45,
+        "sourceCode": "official-nominal:1279"
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2009-01",
+      "priceJpy": 5698,
+      "priceCny": 235.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥5,698（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥235.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1279.html",
+      "confidence": "medium",
+      "specNote": "左开曲线道岔；外轨 R317-45°、内支 R280-45°；官方：配 C317-45×2 或 C280-45×2 在 90° 弯段形成 37mm 复线间距；XTP 旧数据出口 44°/46° 有误，未采用；几何为两条同心 45° 弧的规划近似（approx）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "官方 R317/R280-45° 名义规格 + 两条同心 45° 弧规划近似（approx）；旧 XTP 44°/46° 未采用；非厂商 CAD"
+    },
+    {
+      "code": "1281",
+      "nameZh": "右开道岔 541-15°（合成枕木）",
+      "nameEn": "Electric Turnout PR541-15-SY (right, synthetic sleepers)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1241/81",
+        "raw": "右开道岔 PR541-15-SY：长 140mm；分支 R541-15°；合成枕木外观；完全选择式；几何同 1271；XTP:1241/81",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ],
+        "note": "XTP:1241/81；合成树脂枕木外观；几何与 1271 相同。",
+        "hand": "right",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-10",
+      "priceJpy": 3872,
+      "priceCny": 159.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,872（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1281.html",
+      "confidence": "medium",
+      "specNote": "右开电动道岔；长 140mm；分支 R541-15°；合成枕木外观；完全选择式；几何同 1271。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1282",
+      "nameZh": "左开道岔 541-15°（合成枕木）",
+      "nameEn": "Electric Turnout PL541-15-SY (left, synthetic sleepers)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1242/82",
+        "raw": "左开道岔 PL541-15-SY：长 140mm；分支 R541-15°；合成枕木外观；完全选择式；几何同 1272；XTP:1242/82",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            18.43,
+            15.0
+          ]
+        ],
+        "note": "XTP:1242/82；合成树脂枕木外观；几何与 1272 相同。",
+        "hand": "left",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2016-10",
+      "priceJpy": 3872,
+      "priceCny": 159.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,872（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1282.html",
+      "confidence": "medium",
+      "specNote": "左开电动道岔；长 140mm；分支 R541-15°；合成枕木外观；完全选择式；几何同 1272。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1231",
+      "nameZh": "迷你右开道岔 140-30°",
+      "nameEn": "Mini Electric Turnout PR140-30 (right)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1231",
+        "raw": "迷你右开道岔 PR140-30：长 70mm；分支 R140-30°；XTP:1231",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ],
+          [
+            70.0,
+            -18.76,
+            330.0
+          ]
+        ],
+        "note": "XTP:1231；官方：半径 140mm、长 70mm；与迷你弯轨 C140/C177 配套。",
+        "hand": "right",
+        "length": 70,
+        "radius": 140,
+        "angle": 30
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-10",
+      "priceJpy": 3850,
+      "priceCny": 159.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,850（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1231.html",
+      "confidence": "medium",
+      "specNote": "迷你右开电动道岔；长 70mm；分支 R140-30°；与迷你弯轨系统配套。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1232",
+      "nameZh": "迷你左开道岔 140-30°",
+      "nameEn": "Mini Electric Turnout PL140-30 (left)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1232",
+        "raw": "迷你左开道岔 PL140-30：长 70mm；分支 R140-30°；XTP:1232",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ],
+          [
+            70.0,
+            18.76,
+            30.0
+          ]
+        ],
+        "note": "XTP:1232；官方：半径 140mm、长 70mm；与迷你弯轨 C140/C177 配套。",
+        "hand": "left",
+        "length": 70,
+        "radius": 140,
+        "angle": 30
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-10",
+      "priceJpy": 3850,
+      "priceCny": 159.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,850（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥159.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1232.html",
+      "confidence": "medium",
+      "specNote": "迷你左开电动道岔；长 70mm；分支 R140-30°；与迷你弯轨系统配套。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1225",
+      "nameZh": "手动右开道岔 541-15°（合成枕木）",
+      "nameEn": "Manual Turnout PR541-15-SY (right, synthetic sleepers)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1241/81",
+        "raw": "手动右开道岔 PR541-15-SY：长 140mm；分支 R541-15°；合成枕木；XTP:1241/81",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ],
+        "note": "XTP:1241/81；手动，无电机；几何同 1271。",
+        "hand": "right",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2017-11",
+      "priceJpy": 2904,
+      "priceCny": 119.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,904（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥119.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1225.html",
+      "confidence": "medium",
+      "specNote": "手动右开道岔；长 140mm；分支 R541-15°；合成枕木；无需电机；几何同 1271。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1226",
+      "nameZh": "手动左开道岔 541-15°（合成枕木）",
+      "nameEn": "Manual Turnout PL541-15-SY (left, synthetic sleepers)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1242/82",
+        "raw": "手动左开道岔 PL541-15-SY：长 140mm；分支 R541-15°；合成枕木；XTP:1242/82",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            18.43,
+            15.0
+          ]
+        ],
+        "note": "XTP:1242/82；手动，无电机；几何同 1272。",
+        "hand": "left",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2017-11",
+      "priceJpy": 2904,
+      "priceCny": 119.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,904（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥119.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1226.html",
+      "confidence": "medium",
+      "specNote": "手动左开道岔；长 140mm；分支 R541-15°；合成枕木；无需电机；几何同 1272。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1321",
+      "nameZh": "交叉轨 72.5mm-30°",
+      "nameEn": "Crossing X72.5-30",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "xtp:1321",
+        "raw": "30° 交叉轨 X72.5-30：长 72.5mm；斜线 30°；XTP:1321",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.5,
+            0.0,
+            0.0
+          ],
+          [
+            4.86,
+            -18.12,
+            210.0
+          ],
+          [
+            67.64,
+            18.12,
+            30.0
+          ]
+        ],
+        "note": "XTP:1321；4 个可连接端；斜线端点在 x=4.86/67.64、y=∓18.12；平面为 30° 交叉。",
+        "hand": null,
+        "length": 72.5,
+        "angle": 30,
+        "offset": 18.12
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2004-10",
+      "priceJpy": 1628,
+      "priceCny": 67.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,628（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥67.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1321.html",
+      "confidence": "medium",
+      "specNote": "30° 交叉轨；长 72.5mm；交叉角 30°；单件；XTP 端点。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1322",
+      "nameZh": "右向交叉轨 140mm-15°",
+      "nameEn": "Crossing XR140-15 (right)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "xtp:1322",
+        "raw": "15° 右向交叉轨 XR140-15：长 140mm；斜线端点 x=0/140、y=±18.76；XTP:1322",
+        "connectors": [
+          [
+            -0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            -0.0,
+            0.0
+          ],
+          [
+            140.0,
+            -18.76,
+            345.0
+          ],
+          [
+            0.0,
+            18.76,
+            165.0
+          ]
+        ],
+        "note": "XTP:1322；4 个可连接端；斜线端点在 x=0/140、y=±18.76；右向。",
+        "hand": "right",
+        "length": 140,
+        "angle": 15,
+        "offset": 18.76
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2004-10",
+      "priceJpy": 1936,
+      "priceCny": 80.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,936（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥80.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1322.html",
+      "confidence": "medium",
+      "specNote": "15° 右向交叉轨；长 140mm；交叉角 15°；单件；XTP 端点。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1323",
+      "nameZh": "左向交叉轨 140mm-15°",
+      "nameEn": "Crossing XL140-15 (left)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "xtp:1333",
+        "raw": "15° 左向交叉轨 XL140-15：长 140mm；斜线端点 x=0/140、y=∓18.76；XTP:1333（旧库编号）",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -18.76,
+            195.0
+          ],
+          [
+            140.0,
+            18.76,
+            15.0
+          ]
+        ],
+        "note": "XTP:1333（XTP 旧库把 1323 记作 1333，几何与现行 1323 相同）；4 个可连接端；斜线端点在 x=0/140、y=∓18.76；左向。",
+        "hand": "left",
+        "length": 140,
+        "angle": 15,
+        "offset": 18.76
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2004-10",
+      "priceJpy": 1936,
+      "priceCny": 80.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,936（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥80.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1323.html",
+      "confidence": "medium",
+      "specNote": "15° 左向交叉轨；长 140mm；交叉角 15°；单件；XTP 端点（XTP 旧库编号 1333，对应现行 1323）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1324",
+      "nameZh": "十字交叉轨 37mm-90°",
+      "nameEn": "Crossing X37-90",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "xtp:1324",
+        "raw": "90° 十字交叉轨 X37-90：37×37mm；含辅助轨；XTP:1324",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            37.0,
+            0.0,
+            0.0
+          ],
+          [
+            18.5,
+            18.5,
+            90.0
+          ],
+          [
+            18.5,
+            -18.5,
+            270.0
+          ]
+        ],
+        "note": "XTP:1324；4 个可连接端；直线与垂直线正交；90° 交叉。",
+        "hand": null,
+        "length": 37,
+        "angle": 90
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2004-11",
+      "priceJpy": 2420,
+      "priceCny": 99.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,420（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥99.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1324.html",
+      "confidence": "medium",
+      "specNote": "90° 十字交叉轨；37×37mm；含辅助轨；单件；XTP 端点。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1247",
+      "nameZh": "双渡线 280mm",
+      "nameEn": "Electric Double Crossover PX280",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "xtp:1247",
+        "raw": "双渡线 PX280：长 280mm；两条平行轨道线间距 37mm；双向渡线；XTP:1247",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            37.0,
+            180.0
+          ],
+          [
+            280.0,
+            37.0,
+            0.0
+          ]
+        ],
+        "note": "XTP:1247；4 个可连接端：主轨 y=0 与第二轨 y=+37；双渡线（两个方向均可渡）。",
+        "hand": "both",
+        "length": 280,
+        "spacing": 37
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2002-11",
+      "priceJpy": 7744,
+      "priceCny": 244.4,
+      "priceBasis": "amazon-cn",
+      "priceNote": "国内电商参考：亚马逊海外购 ¥244.37（2026-12 搜索快照）；官方含税价 ¥7,744 折算单节约 ¥319.8。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track（复线，线间距 37mm）",
+      "hand": "both",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1247.html",
+      "confidence": "medium",
+      "specNote": "双渡线（double crossover）；长 280mm；两条平行轨道线间距 37mm；4 个可连接端；单件；XTP 端点（第二轨 y=+37）。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化；非厂商 CAD）+ TOMIX 官方规格核对"
+    },
+    {
+      "code": "1421",
+      "nameZh": "车挡 钢架式（E）",
+      "nameEn": "End Rail E (steel buffer stop)",
+      "category": "buffer",
+      "geometry": {
+        "type": "buffer",
+        "length": 112,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "note": "总长约 112mm（Kakaku 商品信息）；可连接轨段 72.5mm（XTP:1421）；只有一个可连接端。",
+        "trackLength": 72.5
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2002-12",
+      "priceJpy": 528,
+      "priceCny": 20.0,
+      "priceBasis": "taobao",
+      "priceNote": "国内电商参考：淘宝路阻类 ¥20（1421/1422/1425 搜索快照，型号未逐一对应）；官方含税价 ¥528 折算单节约 ¥21.8。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1421.html",
+      "confidence": "medium",
+      "specNote": "钢架式车挡；总长约 112mm，可连接轨段 72.5mm；单件；只有 1 个可连接端。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "Kakaku 商品信息（总长约 112mm）+ XTrackCAD 1421（可连接轨段 72.5mm）"
+    },
+    {
+      "code": "1423",
+      "nameZh": "车挡 LED 缓冲式（E LED2）",
+      "nameEn": "End Rail E LED Type 2 (buffer stop)",
+      "category": "buffer",
+      "geometry": {
+        "type": "buffer",
+        "length": 49,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "note": "XTP 命名 49mm，可连接轨段 33mm；带阻尼器/噪声抑制；只有一个可连接端。",
+        "trackLength": 33
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2005-07",
+      "priceJpy": 1650,
+      "priceCny": 68.1,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,650（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥68.1；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1423.html",
+      "confidence": "medium",
+      "specNote": "LED 缓冲式车挡；总长约 49mm，可连接轨段 33mm；带阻尼器与噪声抑制；单件；只有 1 个可连接端。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "XTrackCAD 1423 命名（Buffer Trk(LED2) 49mm）+ XTP 轨段约 33mm"
+    },
+    {
+      "code": "1425",
+      "nameZh": "宽道床车挡 40mm（E-WI）",
+      "nameEn": "Wide End Rail E-WI (2-pack)",
+      "category": "buffer",
+      "geometry": {
+        "type": "buffer",
+        "length": 40,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "note": "官方：长 40mm、宽 37mm；2 本装；单件只有 1 个可连接端。",
+        "width": 37
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-08",
+      "priceJpy": 1078,
+      "priceCny": 22.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,078（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥22.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1425.html",
+      "confidence": "high",
+      "specNote": "宽道床车挡；长 40mm、宽 37mm（官方）；2 本装；只有 1 个可连接端。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方产品页（长 40mm、宽 37mm）"
+    },
+    {
+      "code": "1428",
+      "nameZh": "PC 枕 LED 车挡（E-PC）",
+      "nameEn": "End PC Rail E-PC (LED buffer stop)",
+      "category": "buffer",
+      "geometry": {
+        "type": "buffer",
+        "length": 50,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "note": "官方未列长度；规划按 50mm 近似（RailStudio catalog 同），待实测；单件；只有 1 个可连接端。",
+        "approx": true
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2021-06",
+      "priceJpy": 2024,
+      "priceCny": 83.6,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,024（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥83.6；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1428.html",
+      "confidence": "low",
+      "specNote": "PC 枕 LED 车挡；官方未列长度，规划按 50mm 近似（approx，待实测）；单件；只有 1 个可连接端。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "官方产品页未列长度；沿用 RailStudio catalog 的 50mm 规划近似（approx，待实测）"
+    },
+    {
+      "code": "1521",
+      "nameZh": "脱钩轨 70mm（M70）",
+      "nameEn": "Uncoupler Rail M70",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2002-11",
+      "priceJpy": 616,
+      "priceCny": 25.4,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥616（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥25.4；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1521.html",
+      "confidence": "high",
+      "specNote": "解放ランプ付（脱钩轨）；长 70mm；内藏磁铁，可自动解放 M 卡口；平面同 S70；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1523",
+      "nameZh": "复轨轨 140mm（S140-RE）",
+      "nameEn": "Rerailer Rail S140-RE (wood sleepers)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2003-09",
+      "priceJpy": 814,
+      "priceCny": 33.6,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥814（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥33.6；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1523.html",
+      "confidence": "high",
+      "specNote": "复轨轨（上轨器）；长 140mm；木枕；含坡道与复轨板；平面同 S140；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1524",
+      "nameZh": "复轨轨 140mm（S140-RE-PC）",
+      "nameEn": "Rerailer PC Rail S140-RE-PC",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2014-04",
+      "priceJpy": 814,
+      "priceCny": 33.6,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥814（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥33.6；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1524.html",
+      "confidence": "high",
+      "specNote": "复轨轨（上轨器）；长 140mm；PC 枕；含坡道与复轨板；平面同 S140；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1525",
+      "nameZh": "可变直轨 70–90mm（V70）",
+      "nameEn": "Variable Rail V70 (70–90mm)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "minLength": 70,
+        "maxLength": 90,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-07",
+      "priceJpy": 1144,
+      "priceCny": 47.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,144（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥47.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1525.html",
+      "confidence": "high",
+      "specNote": "可变直轨；长 70–90mm 可调；木枕；用于特殊长度调整/固定布局接合；平面长度可在 70–90mm 间设置。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1526",
+      "nameZh": "可变直轨 70–90mm（V70-PC）",
+      "nameEn": "Variable PC Rail V70-PC (70–90mm)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "minLength": 70,
+        "maxLength": 90,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-09",
+      "priceJpy": 1144,
+      "priceCny": 47.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,144（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥47.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1526.html",
+      "confidence": "high",
+      "specNote": "可变直轨；长 70–90mm 可调；PC 枕；用于特殊长度调整/固定布局接合。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1528",
+      "nameZh": "可变直轨 70–90mm（宽道床 V70-WP）",
+      "nameEn": "Wide PC Variable Rail V70-WP (2-pack)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "minLength": 70,
+        "maxLength": 90,
+        "wide": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-11",
+      "priceJpy": 2530,
+      "priceCny": 52.2,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,530（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；2 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥52.2；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1528.html",
+      "confidence": "high",
+      "specNote": "宽道床可变直轨；长 70–90mm 可调；2 本装；WP；用于特殊长度调整/固定布局接合。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1529",
+      "nameZh": "转接直轨 35mm（木枕 S35-J）",
+      "nameEn": "Joint Rail S35-J (4-pack, wood sleepers)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 35,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            35.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2017-02",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track；更换接头后可接他社轨道（官方未指名 KATO）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1529.html",
+      "confidence": "high",
+      "specNote": "转接直轨；长 35mm；4 本装；木枕；含接头更换零件与工具，可接他社轨道（官方仅称“他社製レール”，未指名 KATO）；不是免改装直连。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1530",
+      "nameZh": "转接直轨 35mm（PC 枕 S35-J-PC）",
+      "nameEn": "Joint PC Rail S35-J-PC (4-pack)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 35,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            35.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2017-02",
+      "priceJpy": 1210,
+      "priceCny": 12.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,210（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥12.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track；更换接头后可接他社轨道（官方未指名 KATO）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1530.html",
+      "confidence": "high",
+      "specNote": "转接直轨；长 35mm；4 本装；PC 枕；含接头更换零件与工具，可接他社轨道；不是免改装直连。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1671",
+      "nameZh": "绝缘间隙轨 70mm（G70-W）",
+      "nameEn": "Double Gap Rail G70-W",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 70,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            70.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2002-12",
+      "priceJpy": 528,
+      "priceCny": 21.8,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥528（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥21.8；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1671.html",
+      "confidence": "high",
+      "specNote": "绝缘间隙轨；长 70mm；中央绝缘；用于反向区段/电气分区；平面同 S70；单件。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1871",
+      "nameZh": "高架弯轨 R280-45°（HC-PC）",
+      "nameEn": "Viaduct PC Curve HC280-45-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 280,
+        "angle": 45,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            197.99,
+            -82.01,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 2420,
+      "priceCny": 25.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,420（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥25.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1871.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 弯轨；R280-45°；4 本装；桥墩另购；平面同 C280-45；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1872",
+      "nameZh": "高架弯轨 R317-45°（HC-PC）",
+      "nameEn": "Viaduct PC Curve HC317-45-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 45,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            -92.85,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-10",
+      "priceJpy": 2420,
+      "priceCny": 25.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,420（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥25.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1872.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 弯轨；R317-45°；4 本装；桥墩另购；平面同 C317-45；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1873",
+      "nameZh": "高架弯轨 R243-45°（HC-PC）",
+      "nameEn": "Viaduct PC Curve HC243-45-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 243,
+        "angle": 45,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            171.83,
+            -71.17,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-12",
+      "priceJpy": 2420,
+      "priceCny": 25.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,420（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥25.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1873.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 弯轨；R243-45°；4 本装；桥墩另购；平面同 C243-45；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1874",
+      "nameZh": "高架弯轨 R354-45°（HC-PC）",
+      "nameEn": "Viaduct PC Curve HC354-45-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 354,
+        "angle": 45,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            250.32,
+            -103.68,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2015-12",
+      "priceJpy": 2552,
+      "priceCny": 26.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,552（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥26.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1874.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 弯轨；R354-45°；4 本装；桥墩另购；平面同 C354-45；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1875",
+      "nameZh": "高架弯轨 R391-45°（HC-PC）",
+      "nameEn": "Viaduct PC Curve HC391-45-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 391,
+        "angle": 45,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            276.48,
+            -114.52,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2022-07",
+      "priceJpy": 3388,
+      "priceCny": 35.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,388（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥35.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1875.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 弯轨；R391-45°；4 本装；桥墩另购；平面同 C391-45；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1876",
+      "nameZh": "高架弯轨 R541-15°（HC-PC）",
+      "nameEn": "Viaduct PC Curve HC541-15-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 541,
+        "angle": 15,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2021-11",
+      "priceJpy": 2662,
+      "priceCny": 27.5,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,662（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥27.5；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1876.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 弯轨；R541-15°；4 本装；桥墩另购；平面同 C541-15；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1821",
+      "nameZh": "高架直轨 140mm（HS-PC）",
+      "nameEn": "Viaduct PC Straight HS140-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 1936,
+      "priceCny": 20.0,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥1,936（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥20.0；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1821.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 直轨；长 140mm；4 本装；桥墩另购；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1822",
+      "nameZh": "高架直轨 280mm（HS-PC）",
+      "nameEn": "Viaduct PC Straight HS280-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-10",
+      "priceJpy": 3124,
+      "priceCny": 32.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥3,124（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥32.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1822.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 直轨；长 280mm；4 本装；桥墩另购；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1825",
+      "nameZh": "高架直轨 99mm（HS-PC）",
+      "nameEn": "Viaduct PC Straight HS99-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 99,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            99.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-12",
+      "priceJpy": 2046,
+      "priceCny": 21.1,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,046（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；4 本装；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥21.1；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1825.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 直轨；长 99mm；4 本装；桥墩另购；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "1826",
+      "nameZh": "高架直轨 158.5mm（HS-PC）",
+      "nameEn": "Viaduct PC Straight HS158.5-PC",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 158.5,
+        "elevated": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            158.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2015-12",
+      "priceJpy": 2134,
+      "priceCny": 21.4,
+      "priceBasis": "amazon-cn",
+      "priceNote": "国内电商参考：亚马逊海外购 4 本装 ¥85.72（2026-12 搜索快照），折合 ¥21.4/节；官方含税价 ¥2,134 折算单节约 ¥22.0。2026-12 搜索快照，仅作估算。",
+      "compat": "TOMIX Fine Track（高架，桥墩另购）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1826.html",
+      "confidence": "high",
+      "specNote": "高架桥一体型 PC 直轨；长 158.5mm；4 本装；桥墩另购；高架高度/桥墩高度未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "3266",
+      "nameZh": "上承式单线桁架铁桥 280mm（红）",
+      "nameEn": "Deck Truss Bridge S280 (red, with brick piers)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "bridge": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2021-06",
+      "priceJpy": 2904,
+      "priceCny": 119.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,904（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥119.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（桥梁）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/3266.html",
+      "confidence": "high",
+      "specNote": "上承式单线桁架铁桥；长 280mm；红色；含砖砌桥脚 2 本；单件；桥面标高/桥下净空未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "3267",
+      "nameZh": "上承式单线桁架铁桥 280mm（深绿）",
+      "nameEn": "Deck Truss Bridge S280 (dark green, with PC piers)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "bridge": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            280.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2021-06",
+      "priceJpy": 2904,
+      "priceCny": 119.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,904（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥119.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（桥梁）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/3267.html",
+      "confidence": "high",
+      "specNote": "上承式单线桁架铁桥；长 280mm；深绿；含 PC 桥脚 2 本；单件；桥面标高/桥下净空未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "3278",
+      "nameZh": "单线曲弦桁架铁桥 420mm（红）",
+      "nameEn": "Single-Track Bowstring Truss Bridge S420 (red)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 420,
+        "bridge": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            420.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2024-12",
+      "priceJpy": 4356,
+      "priceCny": 179.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥4,356（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥179.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（桥梁）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/3278.html",
+      "confidence": "high",
+      "specNote": "单线曲弦桁架铁桥（直桥）；长 420mm；红色；单件；官方品名未列桥脚；“曲弦”指桁架下弦弧形，不是弯轨。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "3279",
+      "nameZh": "单线曲弦桁架铁桥 420mm（深绿）",
+      "nameEn": "Single-Track Bowstring Truss Bridge S420 (dark green)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 420,
+        "bridge": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            420.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2024-12",
+      "priceJpy": 4356,
+      "priceCny": 179.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥4,356（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥179.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（桥梁）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/3279.html",
+      "confidence": "high",
+      "specNote": "单线曲弦桁架铁桥（直桥）；长 420mm；深绿；单件；官方品名未列桥脚；“曲弦”指桁架下弦弧形，不是弯轨。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "3255",
+      "nameZh": "上承式板梁桥 140mm（红）",
+      "nameEn": "Deck Girder Bridge S140 (red, with brick piers)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "bridge": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2023-01",
+      "priceJpy": 2662,
+      "priceCny": 109.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,662（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥109.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（桥梁）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/3255.html",
+      "confidence": "high",
+      "specNote": "上承式板梁桥；长 140mm；红色；含砖砌桥脚 2 本；单件；桥面标高/桥下净空未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "3256",
+      "nameZh": "上承式板梁桥 140mm（深绿）",
+      "nameEn": "Deck Girder Bridge S140 (dark green, with PC piers)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 140,
+        "bridge": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "low",
+      "releaseMonth": "2023-01",
+      "priceJpy": 2662,
+      "priceCny": 109.9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥2,662（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥109.9；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（桥梁）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/3256.html",
+      "confidence": "high",
+      "specNote": "上承式板梁桥；长 140mm；深绿；含 PC 桥脚 2 本；单件；桥面标高/桥下净空未建模。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 ▲（偏紧）。",
+      "geometrySource": "TOMIX 官方尺寸（产品名/产品页）；平面端点按长度/半径计算"
+    },
+    {
+      "code": "5534",
+      "nameZh": "D.C. 馈电线 N（标准轨用）",
+      "nameEn": "D.C. Feeder N (standard track)",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "非轨道件：D.C. 馈电线夹，夹装于标准单线轨道侧面供电，不占轨道长度",
+        "note": "Tomytec Fine Track 没有像 KATO 那样的专用取电轨；供电通过 5534（标准单线）或 5538（宽/板式道床）馈电夹加电源单元实现。"
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "1996-10",
+      "priceJpy": 660,
+      "priceCny": 27.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥660（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥27.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（标准单线）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/5534.html",
+      "confidence": "high",
+      "specNote": "D.C. 馈电线 N；非轨道件；夹装于标准单线轨道侧面供电；需搭配电源单元；不占轨道长度。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方产品页；非轨道件，无平面几何"
+    },
+    {
+      "code": "5538",
+      "nameZh": "D.C. 馈电线 N（宽道床/板式道床用）",
+      "nameEn": "D.C. Feeder N (wide/slab track)",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "非轨道件：D.C. 馈电线夹，安装于 WP 宽道床或 SL/EM 板式/堤坝轨底部供电，不占轨道长度",
+        "note": "用于宽道床与板式道床；标准单线轨道不可用；5537（旧名 スラブレール用D.C.フィーダーN）已被 5538 取代。"
+      },
+      "pack": 1,
+      "status": "current",
+      "legacyCode": null,
+      "replacedBy": null,
+      "stock": "in_stock",
+      "releaseMonth": "2009-10",
+      "priceJpy": 660,
+      "priceCny": 27.3,
+      "priceBasis": "jpy-converted",
+      "priceNote": "官方含税价 ¥660（TOMIX 官方产品清单 CSV，2026-12-27 抓取，SKU/包装价）；按 2026-12-27 汇率 1 元≈24.22 日元折算单节约 ¥27.3；非国内电商实价，仅作估算。",
+      "compat": "TOMIX Fine Track（宽道床/板式道床）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/5538.html",
+      "confidence": "high",
+      "specNote": "D.C. 馈电线 N；非轨道件；用于 WP 宽道床或 SL/EM 板式/堤坝轨；标准单线不可用；旧 5537 已由 5538 取代。 现行在售；TOMIX 官方清单 2026-12-27，官网库存 △（在库）。",
+      "geometrySource": "TOMIX 官方产品页；非轨道件，无平面几何"
+    },
+    {
+      "code": "1241",
+      "nameZh": "右开道岔 541-15°（旧款）",
+      "nameEn": "Electric Turnout PR541-15 (right, old)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1241/81",
+        "raw": "旧款右开道岔 PR541-15：长 140mm；分支 R541-15°；XTP:1241/81",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            -18.43,
+            345.0
+          ]
+        ],
+        "note": "XTP:1241/81；旧款 1241 已被 1271 取代；几何与 1271 相同。",
+        "hand": "right",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "discontinued",
+      "legacyCode": null,
+      "replacedBy": "1271",
+      "stock": null,
+      "releaseMonth": null,
+      "priceJpy": null,
+      "priceCny": null,
+      "priceBasis": "none",
+      "priceNote": "停产件，无官方现价；国内多为二手/库存，未查得可靠单节报价，priceCny 置 null。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1271.html",
+      "confidence": "medium",
+      "specNote": "旧款右开电动道岔；长 140mm；R541-15°；已被 1271 取代；几何 XTP:1241/81。 旧款/停产：不在 TOMIX 2026-12 官方在售清单，旧产品页已下架；几何来自 XTrackCAD N-Tomix Track.xtp，未获厂商 CAD 确认。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化）；旧款几何按 XTP，未获厂商 CAD 确认"
+    },
+    {
+      "code": "1242",
+      "nameZh": "左开道岔 541-15°（旧款）",
+      "nameEn": "Electric Turnout PL541-15 (left, old)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1242/82",
+        "raw": "旧款左开道岔 PL541-15：长 140mm；分支 R541-15°；XTP:1242/82",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.02,
+            18.43,
+            15.0
+          ]
+        ],
+        "note": "XTP:1242/82；旧款 1242 已被 1272 取代；几何与 1272 相同。",
+        "hand": "left",
+        "length": 140,
+        "radius": 541,
+        "angle": 15
+      },
+      "pack": 1,
+      "status": "discontinued",
+      "legacyCode": null,
+      "replacedBy": "1272",
+      "stock": null,
+      "releaseMonth": null,
+      "priceJpy": null,
+      "priceCny": null,
+      "priceBasis": "none",
+      "priceNote": "停产件，无官方现价；国内多为二手/库存，未查得可靠单节报价，priceCny 置 null。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1272.html",
+      "confidence": "medium",
+      "specNote": "旧款左开电动道岔；长 140mm；R541-15°；已被 1272 取代；几何 XTP:1242/82。 旧款/停产：不在 TOMIX 2026-12 官方在售清单，旧产品页已下架；几何来自 XTrackCAD N-Tomix Track.xtp，未获厂商 CAD 确认。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化）；旧款几何按 XTP，未获厂商 CAD 确认"
+    },
+    {
+      "code": "1243",
+      "nameZh": "右开道岔 280-30°（旧款）",
+      "nameEn": "Electric Turnout PR280-30 (right, old)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1243",
+        "raw": "旧款右开道岔 PR280-30：长 140mm；分支 R280-30°；XTP:1243",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.0,
+            -37.51,
+            330.0
+          ]
+        ],
+        "note": "XTP:1243；旧款 1243 已被 1273 取代；几何与 1273 相同。",
+        "hand": "right",
+        "length": 140,
+        "radius": 280,
+        "angle": 30
+      },
+      "pack": 1,
+      "status": "discontinued",
+      "legacyCode": null,
+      "replacedBy": "1273",
+      "stock": null,
+      "releaseMonth": null,
+      "priceJpy": null,
+      "priceCny": null,
+      "priceBasis": "none",
+      "priceNote": "停产件，无官方现价；国内多为二手/库存，未查得可靠单节报价，priceCny 置 null。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1273.html",
+      "confidence": "medium",
+      "specNote": "旧款右开电动道岔；长 140mm；R280-30°；已被 1273 取代；几何 XTP:1243。 旧款/停产：不在 TOMIX 2026-12 官方在售清单，旧产品页已下架；几何来自 XTrackCAD N-Tomix Track.xtp，未获厂商 CAD 确认。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化）；旧款几何按 XTP，未获厂商 CAD 确认"
+    },
+    {
+      "code": "1244",
+      "nameZh": "左开道岔 280-30°（旧款）",
+      "nameEn": "Electric Turnout PL280-30 (left, old)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "xtp:1244",
+        "raw": "旧款左开道岔 PL280-30：长 140mm；分支 R280-30°；XTP:1244",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            140.0,
+            0.0,
+            0.0
+          ],
+          [
+            140.0,
+            37.51,
+            30.0
+          ]
+        ],
+        "note": "XTP:1244；旧款 1244 已被 1274 取代；几何与 1274 相同。",
+        "hand": "left",
+        "length": 140,
+        "radius": 280,
+        "angle": 30
+      },
+      "pack": 1,
+      "status": "discontinued",
+      "legacyCode": null,
+      "replacedBy": "1274",
+      "stock": null,
+      "releaseMonth": null,
+      "priceJpy": null,
+      "priceCny": null,
+      "priceBasis": "none",
+      "priceNote": "停产件，无官方现价；国内多为二手/库存，未查得可靠单节报价，priceCny 置 null。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1274.html",
+      "confidence": "medium",
+      "specNote": "旧款左开电动道岔；长 140mm；R280-30°；已被 1274 取代；几何 XTP:1244。 旧款/停产：不在 TOMIX 2026-12 官方在售清单，旧产品页已下架；几何来自 XTrackCAD N-Tomix Track.xtp，未获厂商 CAD 确认。",
+      "geometrySource": "XTrackCAD N-Tomix Track.xtp（归一化）；旧款几何按 XTP，未获厂商 CAD 确认"
+    },
+    {
+      "code": "1248",
+      "nameZh": "右开曲线道岔 R317/280-45°（旧款）",
+      "nameEn": "Curved Turnout CPR317/280-45 (right, old)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "曲线道岔 R317/280-45°：外轨 R317-45°、内支 R280-45°；官方说明配 C317-45×2 或 C280-45×2，在 90° 弯段形成 37mm 复线间距；XTP 旧数据出口 44°/46°，未采用",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            -92.85,
+            315.0
+          ],
+          [
+            197.99,
+            -82.01,
+            315.0
+          ]
+        ],
+        "note": "规划近似（approx）：按两条同心 45° 弧从同一起点建模；实际岔心/过渡段并非两条纯圆弧，也不是厂家 CAD。XTP 旧数据 44°/46° 出口误差已按官方名义 R317/R280-45° 替代。",
+        "hand": "right",
+        "approx": true,
+        "radius": 317,
+        "innerRadius": 280,
+        "angle": -45,
+        "sourceCode": "official-nominal:1248"
+      },
+      "pack": 1,
+      "status": "discontinued",
+      "legacyCode": null,
+      "replacedBy": "1278",
+      "stock": null,
+      "releaseMonth": null,
+      "priceJpy": null,
+      "priceCny": null,
+      "priceBasis": "none",
+      "priceNote": "停产件，无官方现价；国内多为二手/库存，未查得可靠单节报价，priceCny 置 null。",
+      "compat": "TOMIX Fine Track",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1278.html",
+      "confidence": "low",
+      "specNote": "旧款右开曲线道岔；名义 R317/280-45°；已被 1278 取代；XTP 旧数据（1248/1278）出口 44°/46° 有误，未采用；几何按官方名义重整为规划近似（approx），旧款实物未独立核实，low。 旧款/停产：不在 TOMIX 2026-12 官方在售清单，旧产品页已下架；几何按官方名义 R317/R280-45° 做规划近似，未获厂商 CAD 确认。",
+      "geometrySource": "官方 R317/R280-45° 名义规格 + 两条同心 45° 弧规划近似（approx）；旧 XTP 44°/46° 未采用；旧款未独立核实"
+    },
+    {
+      "code": "1249",
+      "nameZh": "左开曲线道岔 R317/280-45°（旧款）",
+      "nameEn": "Curved Turnout CPL317/280-45 (left, old)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "曲线道岔 R317/280-45°：外轨 R317-45°、内支 R280-45°；官方说明配 C317-45×2 或 C280-45×2，在 90° 弯段形成 37mm 复线间距；XTP 旧数据出口 44°/46°，未采用",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            224.15,
+            92.85,
+            45.0
+          ],
+          [
+            197.99,
+            82.01,
+            45.0
+          ]
+        ],
+        "note": "规划近似（approx）：按两条同心 45° 弧从同一起点建模；实际岔心/过渡段并非两条纯圆弧，也不是厂家 CAD。XTP 旧数据 44°/46° 出口误差已按官方名义 R317/R280-45° 替代。",
+        "hand": "left",
+        "approx": true,
+        "radius": 317,
+        "innerRadius": 280,
+        "angle": 45,
+        "sourceCode": "official-nominal:1249"
+      },
+      "pack": 1,
+      "status": "discontinued",
+      "legacyCode": null,
+      "replacedBy": "1279",
+      "stock": null,
+      "releaseMonth": null,
+      "priceJpy": null,
+      "priceCny": null,
+      "priceBasis": "none",
+      "priceNote": "停产件，无官方现价；国内多为二手/库存，未查得可靠单节报价，priceCny 置 null。",
+      "compat": "TOMIX Fine Track",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1279.html",
+      "confidence": "low",
+      "specNote": "旧款左开曲线道岔；名义 R317/280-45°；已被 1279 取代；XTP 旧数据出口 44°/46° 有误；几何按官方名义重整为规划近似（approx），旧款实物未独立核实，low。 旧款/停产：不在 TOMIX 2026-12 官方在售清单，旧产品页已下架；几何按官方名义 R317/R280-45° 做规划近似，未获厂商 CAD 确认。",
+      "geometrySource": "官方 R317/R280-45° 名义规格 + 两条同心 45° 弧规划近似（approx）；旧 XTP 44°/46° 未采用；旧款未独立核实"
+    }
+  ]
+}

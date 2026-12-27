@@ -1,0 +1,1357 @@
+{
+  "brand": "长鸣",
+  "brandZh": "中车长鸣",
+  "brandEn": "CHANGMING",
+  "series": "N比例水泥枕轨道（CHANGMING N Track，TOMIX Fine Track 兼容）",
+  "scale": "N",
+  "gaugeMm": 9,
+  "researchDate": "2026-12-27",
+  "summary": "长鸣（柳州中车长鸣）2026 年 5 月才进入 N 比例轨道市场，截至 2026-12-27 自研轨道只有两种几何：L280-PC(F) 直轨 280mm 与 C317-45-PC(F) 弯轨 R317-45°，且只随 60061 入门轨道套装（258 元，含控制器）和 2026-07-30 上市的 N-61000-DF4B 畅玩套装（558 元）发售；未发现单节零售、轨道延长线、道岔、取电轨、车挡、高架或桥梁。其锁扣/接口/供电/几何对标 TOMIX Fine Track（PC 水泥枕），玩家实测可与 TOMIX 直接拼接、长鸣控制器与供电线可驱动 TOMIX 轨道；与 KATO 不能直接混用（需 KATO 20-045 转接轨并垫高，几何不同）；与奶霸兼容性未知。长鸣店铺同时经销 TOMIX（1856、1192、1273/1274 等）与 KATO（20-852 等），这些必须标为『长鸣渠道 TOMIX』而非长鸣自产。线索中的 C280-45、C354-45、C243-45、C391-45、C541-15 都是 TOMIX 既有规格；L140 与 C605-15 未找到（TOMIX 对应为 S140 与 C605-10）。数据可信度：自研轨道几何/套装内容 high；单节价格、是否单卖、轨道断面尺寸、TOMIX→长鸣供电线方向为 medium/low/待核实。",
+  "productLineSummary": {
+    "selfProduced": {
+      "label": "长鸣自研",
+      "items": ["L280-PC(F)", "C317-45-PC(F)"],
+      "sets": ["60061", "N-61000-DF4B"],
+      "accessories": ["控制器", "轨道供电线", "上轨器", "AC 电源适配器"],
+      "note": "『自研』指长鸣品牌自有产品（非 TOMIX/KATO 经销）；不排除部分件由代工厂生产。"
+    },
+    "channelTomix": {
+      "label": "长鸣渠道 TOMIX",
+      "items": ["1856", "1192", "1273", "1274"],
+      "note": "长鸣（上海长鸣火车模型工作室）是 TOMIX/KATO 正规经销商，其店铺中 TOMIX 商品为经销原厂件，不是长鸣自产。"
+    },
+    "compatibleRecommendations": {
+      "label": "TOMIX 兼容推荐（非长鸣自产）",
+      "items": ["1011", "1012", "1014", "1016", "1093", "1191", "1193", "1195", "1196", "1198", "1271", "1272", "1240", "1247", "1321", "1322", "1323", "1421", "1428", "5534", "1801"],
+      "note": "用于补齐长鸣自产缺失的道岔、交叉、车挡、取电、短直轨、大半径弯轨等类别。"
+    }
+  },
+  "sources": [
+    {
+      "title": "中车长鸣官方公众号：中车长鸣全新轨道控制器新手套装线下俱乐部首发开售",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247501500&idx=1&sn=c0048d35e6618520641d973d6d13ed39",
+      "usedFor": "60061 首发时间（2026-05-01 线下）、258 元、L280×4 与 C317-45×8、控制器+电源+专用轨道线",
+      "accessed": "2026-12-27",
+      "accessNote": "微信正文有验证码拦截，内容据搜索摘要与多处转载交叉核对。"
+    },
+    {
+      "title": "中车长鸣官方公众号：线上已开售｜单控制器和轨道新手套装",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247501702&idx=1&sn=445d24f440f3324c79af562266a91ebb",
+      "usedFor": "线上开售、258 元套装、178 元单控制器、HO/N 通用、4 直轨+8 弯轨（317）",
+      "accessed": "2026-12-27",
+      "accessNote": "微信验证码拦截，据搜索摘要。"
+    },
+    {
+      "title": "中车长鸣官方公众号：补货｜单控制器和轨道新手套装",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247502353&idx=1&sn=fee0c7f8384f0e227d290f5e1da885d9",
+      "usedFor": "玩家兼容反馈（与 TOMIX 无缝衔接）、『轨道供电线、轨道延长线、及上轨器即将发售』",
+      "accessed": "2026-12-27",
+      "accessNote": "微信验证码拦截，据搜索摘要。"
+    },
+    {
+      "title": "中车长鸣官方公众号：热门补货｜轨道控制器新手套装（蓝/橙）",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247502723&idx=1&sn=7fa7ef4bc5dd36c8499eb9d71d027a38",
+      "usedFor": "控制器蓝/橙双色、258 元套装、178 元单控制器、后续配件预告",
+      "accessed": "2026-12-27",
+      "accessNote": "微信验证码拦截，据搜索摘要。"
+    },
+    {
+      "title": "中车长鸣官方公众号：今晚八点见丨中车长鸣产品版本说明及畅玩套装上市（含 Pro 梦想家系列 DF4B）",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247503252&idx=1&sn=f96ad15175058dd9eed7283e637afada",
+      "usedFor": "畅玩套装上市（2026-07-30 20:00）、Pro 版本、机车+车厢+轨道+供电+工具一站配齐",
+      "accessed": "2026-12-27",
+      "accessNote": "微信验证码拦截，据搜索摘要。"
+    },
+    {
+      "title": "中车长鸣官方公众号：线上购买渠道",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247497661&idx=1&sn=f09aee0e3308ee053e23b8f7bd66b36b",
+      "usedFor": "官方渠道：淘宝『长鸣火车模型官方企业店』、京东『长鸣火车模型官方旗舰店』、铁路 12306 商城",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "中车长鸣关联经销商公众号：KATO新品上架中，附加KATO和TOMIX12月预定信息",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxMjc3NjcyMg==&mid=2651918768&idx=1&sn=bbe985493462a352235d9c5105ffafc4",
+      "usedFor": "上海长鸣火车模型工作室为 KATO/TOMIX 正规经销商（解释『长鸣渠道 TOMIX』）",
+      "accessed": "2026-12-27",
+      "accessNote": "微信验证码拦截，据搜索摘要。"
+    },
+    {
+      "title": "中车长鸣官方公众号：『长鸣 x 成铁1435』新沙盘上线",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247494530&idx=1&sn=d4afd09edd9b3ef46898e6493fbf6c77",
+      "usedFor": "长鸣官方沙盘采用 TOMIX 轨道模块（佐证其渠道/生态与 TOMIX 关系）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "中车长鸣官方公众号：TOMIX关于中国市场向的轨道套装说明",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2Nzg5NjIxNw==&mid=2247491664&idx=1&sn=bea70b36ac5ceda094c5465d48b720ec",
+      "usedFor": "TOMIX 90952（LG-PC 国车套装）为中国市场专供、日本不发售；与长鸣 60061 构成直接竞争",
+      "accessed": "2026-12-27",
+      "accessNote": "微信验证码拦截，据搜索摘要。"
+    },
+    {
+      "title": "小红书：长鸣N比例新轨道：这扣件细节很“国铁”",
+      "url": "https://www.xiaohongshu.com/discovery/item/69e30f3e000000001f001c9d",
+      "usedFor": "接口连接爪结构与 TOMIX Fine Track 高度兼容的判断、弹条式扣件、混凝土 III 型枕风格",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，正文据搜索摘要（2026-04-18 北京模型展现场帖）。"
+    },
+    {
+      "title": "小红书：官方说明书 长鸣轨道套装火车模型控制器",
+      "url": "https://www.xiaohongshu.com/discovery/item/69f80fab000000002301e034",
+      "usedFor": "60061 清单、基础椭圆 1194×634mm、控制器 130×80×58mm/12V、金属色锁扣",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，正文据搜索摘要（2026-05-04）。"
+    },
+    {
+      "title": "小红书：长鸣N比例轨道开箱",
+      "url": "https://www.xiaohongshu.com/discovery/item/69f4a4e30000000035029b96",
+      "usedFor": "60061 套装 258 元、弯轨 R317 水泥枕",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-05-01）。"
+    },
+    {
+      "title": "小红书：长鸣N比例火车轨道开箱",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a4bb3640000000006020280",
+      "usedFor": "8 根 C317+4 根 L280、可与 TOMIX 轨道连接、每节轨道中部有取电位置、258 元",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-07-06）。"
+    },
+    {
+      "title": "小红书：长鸣新手套装 VS 日本Tomix经典套装",
+      "url": "https://www.xiaohongshu.com/discovery/item/69f805ab000000003502ac89",
+      "usedFor": "60061 与 TOMIX 90952 对比（价格 258 vs 350+/360-395、R317 规格、扣件细节、TOMIX 直轨 S140/S280 组成）",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-05-04）。"
+    },
+    {
+      "title": "小红书：长鸣Kato和TOMIX不同控制器转接兼容",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a17ecd40000000006033a0d",
+      "usedFor": "长鸣控制器可经转接线驱动 KATO 轨道、长鸣原装电源线可直插 TOMIX 轨道",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-05-28）。"
+    },
+    {
+      "title": "小红书：长鸣畅玩套装萌新上手指南",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a69cd0400000000090344a0",
+      "usedFor": "畅玩套装轨道组成（4 根直轨、轨道供电线）",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-07-29）。"
+    },
+    {
+      "title": "小红书：中国第一款N比例火车模型完整入门套装",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a69fe2c000000000a038391",
+      "usedFor": "畅玩套装清单：DF4B×1、C64 货车×2、控制器、电源、轨道供电线、上轨器、基础轨道",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-07-29）。"
+    },
+    {
+      "title": "小红书：长鸣 25G 试车（TOMIX C280 + S280）",
+      "url": "https://www.xiaohongshu.com/discovery/item/69f99ee9000000003502674f",
+      "usedFor": "长鸣 25G 在 TOMIX R280 弯轨上中速即有脱轨概率的玩家反馈",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-05-05）。"
+    },
+    {
+      "title": "小红书：长鸣火车模型基础套装（317 解决 280 脱轨）",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a0862e5000000003601cf22",
+      "usedFor": "玩家反馈长鸣一代 25B 在 TOMIX R280 弯轨易脱轨、换长鸣 R317 后解决",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-05-16）。"
+    },
+    {
+      "title": "小红书：N比例“硬核翻车”现场（长鸣 317 与 TOMIX C280 混搭）",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a133f62000000000702d536",
+      "usedFor": "长鸣 317 与 TOMIX C280 曲率不一致会导致扩建线路错位（几何提醒）",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-05-24）。"
+    },
+    {
+      "title": "什么值得买：长鸣N比例新手轨道套装开箱！",
+      "url": "https://post.smzdm.com/p/aggnllld/",
+      "usedFor": "60061 组件、供电线轨道端插头与 TOMIX 通用（双向）、控制器 TCS 接口物理同 TOMIX 但固件未开放、与 N-600 对比",
+      "accessed": "2026-12-27",
+      "accessNote": "页面桌面/移动端互相重定向，正文据搜索摘要（2026-05-03）。"
+    },
+    {
+      "title": "什么值得买：288元的长鸣DF4B梦想家：全网开箱和拆解我都翻完了",
+      "url": "https://post.smzdm.com/p/ad7de4dn/",
+      "usedFor": "2026-07-30 畅玩套装上市、含 DF4B+C64+轨道+控制器、价格『五百元出头』",
+      "accessed": "2026-12-27",
+      "accessNote": "正文据搜索摘要（2026-08-19）。"
+    },
+    {
+      "title": "JNS Forum：Changming Tracks",
+      "url": "https://jnsforum.com/community/topic/22294-changming-tracks/",
+      "usedFor": "与 TOMIX 同规格/可互操作、仅发布单一椭圆、KATO 几何不通用/高度不同、车钩与道床差异",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "JNS Forum：People’s Republic of China N Scale trains（第 26–27 页）",
+      "url": "https://jnsforum.com/community/topic/13736-people%E2%80%99s-republic-of-china-n-scale-trains/page/27/",
+      "usedFor": "长鸣因车模在 C280 上运行不佳而自研轨道、预期兼容 TOMIX 的背景；长鸣最小半径建议由 280 改为 315",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "JNS Forum：Derailing Changming DF7/25B passenger cars",
+      "url": "https://jnsforum.com/community/topic/22113-derailing-changming-df725b-passenger-cars/",
+      "usedFor": "长鸣长编组在 R280 可勉强通过但『much happier with R317』；弯道与道岔间需留一车长",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "模型网微博：TOMIX N比例铁道模型入门套装 LG-PC 90952 中国版",
+      "url": "https://m.weibo.cn/status/5255815578785065",
+      "usedFor": "TOMIX 90952 中国版内容（轨道套装A PC R317 + FG17 控制器 + 供电线 + 上轨器）、仅中国大陆发售",
+      "accessed": "2026-12-27",
+      "accessNote": "微博需登录跳转，据搜索摘要。"
+    },
+    {
+      "title": "微博：这个套装不如长鸣啊（TOMIX 90952 中国版）",
+      "url": "https://m.weibo.cn/status/5301211041628389",
+      "usedFor": "TOMIX 90952 中国版内容与市场对比",
+      "accessed": "2026-12-27",
+      "accessNote": "微博需登录跳转，据搜索摘要。"
+    },
+    {
+      "title": "淘宝商品列表：tomix_2（第 7 页）",
+      "url": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+      "usedFor": "长鸣渠道 TOMIX 在售：1856 ¥59/4 根、1273/1274 ¥158、1192 ¥17",
+      "accessed": "2026-12-27",
+      "accessNote": "淘宝列表页为 JS 渲染，数据来自搜索索引摘要，未能逐 SKU 抓取。"
+    },
+    {
+      "title": "淘宝商品列表：tomix_2（第 2 页）",
+      "url": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.2",
+      "usedFor": "1856 ¥59 等长鸣渠道 TOMIX 条目的二次印证",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝商品列表：kato轨道",
+      "url": "https://www.taobao.com/list/product/kato%E8%BD%A8%E9%81%93.htm",
+      "usedFor": "长鸣渠道 KATO 20-852 M1 套装 ¥630（渠道经销 KATO 的实证）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX 官方：カーブPCレールC317-45-PC(F)(4本セット) 1192",
+      "url": "https://www.tomytec.co.jp/tomix/products/n/1192.html",
+      "usedFor": "1192 规格（R317-45、幅 18.5mm）、官方价 1,320 日元、爪式连接与连接互換",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX 官方：カーブレールC354-45(F)(4本セット) 1856",
+      "url": "https://www.tomytec.co.jp/tomix/products/n/1856.html",
+      "usedFor": "1856 规格（R354-45）、官方价 1,430 日元、连接互換",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TOMIX Fine Track 官方产品页（各 SKU）",
+      "url": "https://www.tomytec.co.jp/tomix/products/",
+      "usedFor": "catalogCandidates 各 TOMIX 件的规格/官方日元价（逐条 source 指向 products/n/<SKU>.html）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "乙方宝：柳州中车长鸣文化科技有限公司白铜轨条采购项目采购公告（1000kg，2026-11）",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261106_645639544.html",
+      "usedFor": "长鸣采购白铜轨条 1000kg，佐证其轨道轨条为白铜（镍银）材质",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "小红书：长鸣新手轨道套装上高架（第三方中式 T 梁高架）",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a3d08ad00000002210349ae",
+      "usedFor": "玩家将长鸣轨道放到第三方中式 T 梁高架上的案例；不能据此推断 TOMIX 官方高架兼容",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-06-25）。"
+    },
+    {
+      "title": "小红书：中车长鸣 2026年10-12月新品预告",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a4ca42e000000000f033c0c",
+      "usedFor": "2026 Q4 预告以 HXN5、HXN5B、SS7、SS7C 等车型为主，未见轨道扩展品类（据摘要）",
+      "accessed": "2026-12-27",
+      "accessNote": "小红书需登录，据搜索摘要（2026-07-07）。"
+    },
+    {
+      "title": "京东排行榜：长鸣 N-61000-DF4B 畅玩套装（558 元）",
+      "url": "https://pro.m.jd.com/mall/active/4JRfHorUDXgL77E9YdNxSCNMKwkJ/index.html?pageNum=1&queryType=1&fromName=cost&bbtf=1&rankId=3266885&rankType=10&currSku=10154354475265",
+      "usedFor": "畅玩套装正式品号 N-61000-DF4B、558 元、橘子/橙色控制器等版本",
+      "accessed": "2026-12-27",
+      "accessNote": "京东榜单页，据搜索索引摘要。"
+    },
+    {
+      "title": "Khaho Store：中車長鳴 整合式火車模型暢玩套裝（截單 2026-07-30）",
+      "url": "https://www.khahostore.com/products/cm-stater-set/",
+      "usedFor": "畅玩套装香港渠道选项名 N-61000-DF4B（武警、藍色控制器等）、DF4B 首发套装定位",
+      "accessed": "2026-12-27",
+      "accessNote": "页面当前返回 404，信息来自 2026-07 搜索索引摘要。"
+    },
+    {
+      "title": "淘宝游戏网：TOMIX N比例国车轨道套装90952 介绍",
+      "url": "https://tvgame.taobao.com/topic/zhuanti/%20%e8%bd%a8%e9%81%93%e8%bd%a6/",
+      "usedFor": "TOMIX 90952 中国版定位与约 360 元价位（媒体/导购口径，待核实）",
+      "accessed": "2026-12-27"
+    }
+  ],
+  "pieces": [
+    {
+      "code": "L280-PC(F)",
+      "nameZh": "直轨 280mm（水泥枕）",
+      "nameEn": "Straight Track L280-PC(F)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 280
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "未见单卖；仅随 60061（4 根）与畅玩套装（4 根）发售，套装 258 元含控制器等，不能折算单节价。查询 2026-12-27。",
+      "compat": "长鸣自研水泥枕轨道；接口/几何与 TOMIX Fine Track 兼容（对应 TOMIX S280-PC(F)）",
+      "hand": null,
+      "source": "https://www.xiaohongshu.com/discovery/item/69f80fab000000002301e034",
+      "confidence": "high",
+      "specNote": "端到端长 280mm；官方说明书标注『直线水泥枕木（PC）轨道 L280-PC(F)』。与 C317-45-PC(F) 的 4+8 组合可拼出 1194×634mm 基础椭圆，几何自洽。2026-12-27 未检索到单根零售或扩展包。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣 60061 官方清单与说明书明确列出自有型号 L280-PC(F)；命名 L 开头，非 TOMIX 型号（TOMIX 用 S 前缀）。",
+      "availability": "仅套装内含（60061 4 根；畅玩套装 4 根）；单卖待核实",
+      "equivalentTomix": "TOMIX 1012 S280-PC(F)（4 本装）/ 1093（12 本装）；TOMIX 1802 S280(F) 为木枕版",
+      "look": "PC 水泥枕、窄轨床、无道砟肩；弹条式扣件轮廓，锁扣为金属色（国铁风）"
+    },
+    {
+      "code": "C317-45-PC(F)",
+      "nameZh": "弯轨 R317-45°（水泥枕）",
+      "nameEn": "Curved Track C317-45-PC(F)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 317,
+        "angle": 45
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "未见单卖；仅随 60061（8 根）与畅玩套装（8 根）发售。查询 2026-12-27。",
+      "compat": "长鸣自研水泥枕轨道；接口/几何与 TOMIX Fine Track 兼容（与 TOMIX 1192 C317-45-PC(F) 同规格）",
+      "hand": null,
+      "source": "https://www.xiaohongshu.com/discovery/item/69f80fab000000002301e034",
+      "confidence": "high",
+      "specNote": "半径 317mm、圆心角 45°；8 根合 360°（在 60061 中分成两端各 4 根 180°）。与 TOMIX 1192 完全同几何，可互换用于布局计算。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣 60061 官方清单与说明书明确列出自有型号 C317-45-PC(F)；命名沿用 TOMIX 的 C/半径/角度/PC/(F) 规则。",
+      "availability": "仅套装内含（60061 8 根；畅玩套装 8 根）；单卖待核实",
+      "equivalentTomix": "TOMIX 1192 C317-45-PC(F)（4 本装）；TOMIX 1852 C317-45(F) 为木枕版",
+      "look": "PC 水泥枕、窄轨床、无道砟肩；弹条式扣件轮廓，锁扣为金属色（国铁风）"
+    },
+    {
+      "code": "控制器",
+      "nameZh": "轨道控制器（蓝/橙，单售）",
+      "nameEn": "CHANGMING Track Controller",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "控制器（非轨道件）：130×80×58mm；12V 输出；前进/后退切换、速度旋钮、主开关与指示灯、内置保护电路；支持常点灯；HO/N 通用"
+      },
+      "pack": 1,
+      "priceCny": 178,
+      "priceNote": "官方单控制器价 178 元（2026-05 起）；蓝色/橙色两色。查询 2026-12-27。",
+      "compat": "长鸣轨道、TOMIX 轨道（轨道端插头通用）；HO/N 通用；可经转接线驱动 KATO 轨道（玩家实测）",
+      "hand": null,
+      "source": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247501702&idx=1&sn=445d24f440f3324c79af562266a91ebb",
+      "confidence": "high",
+      "specNote": "官方称『兼容 HO 和 N 比例，适配目前市面上各种轨道』；外形与接口被玩家认为接近 TOMIX N-600；背面预留 TCS 接口，物理定义与 TOMIX 一致，但当前固件未开放自动踏切/信号功能（smzdm）。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "长鸣官方发布并单售；亦为 60061/畅玩套装内同款控制器。",
+      "availability": "单售 178 元；亦含于 60061 与畅玩套装"
+    },
+    {
+      "code": "轨道供电线",
+      "nameZh": "DC 轨道供电线",
+      "nameEn": "DC Track Power Feeder",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "DC 轨道供电线（非轨道件）；轨道端插头与 TOMIX 通用"
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "仅套装附带；2026-05 官方称『轨道供电线…即将发售』，截至 2026-12-27 未检索到独立上架/价格。",
+      "compat": "长鸣轨道 / TOMIX 轨道（轨道端插头通用）",
+      "hand": null,
+      "source": "https://post.smzdm.com/p/aggnllld/",
+      "confidence": "high",
+      "specNote": "套装清单：『直流（DC）轨道供电线 1 个』。smzdm 实测：长鸣与 TOMIX 供电线设备端插头不同，但轨道端插头通用，长鸣控制器可直接插入 TOMIX 轨道；玩家实测长鸣原装电源线直插 TOMIX 轨道正常。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣 60061 官方清单内配件；长鸣品牌自有。",
+      "availability": "仅套装附带；单卖待核实"
+    },
+    {
+      "code": "上轨器",
+      "nameZh": "上轨器",
+      "nameEn": "Rerailer",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "上轨器（rerailer，非轨道件）"
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "仅套装附带；2026-05 官方称『上轨器即将发售』，截至 2026-12-27 未检索到独立上架/价格。",
+      "compat": "通用（N 比例）",
+      "hand": null,
+      "source": "https://www.xiaohongshu.com/discovery/item/69f80fab000000002301e034",
+      "confidence": "high",
+      "specNote": "60061 与畅玩套装内均附带 1 个；玩家反馈『上轨器的用法要注意』『扔掉上轨器』等，属使用体验讨论。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣 60061 官方清单内配件；长鸣品牌自有。",
+      "availability": "仅套装附带；单卖待核实"
+    },
+    {
+      "code": "AC 电源适配器",
+      "nameZh": "AC 电源适配器（12V）",
+      "nameEn": "AC Power Adapter",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "交流（AC）电源适配器（非轨道件），12V 输出"
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "仅套装附带；未检索到单独售价。查询 2026-12-27。",
+      "compat": "长鸣控制器",
+      "hand": null,
+      "source": "https://www.xiaohongshu.com/discovery/item/69f80fab000000002301e034",
+      "confidence": "high",
+      "specNote": "官方清单：『交流（AC）电源适配器 1 个』；玩家测评称『电源适配器是 12 伏的』。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣 60061 官方清单内配件；长鸣品牌自有。",
+      "availability": "仅套装附带；单卖待核实"
+    }
+  ],
+  "starterSets": [
+    {
+      "code": "60061",
+      "nameZh": "长鸣 N 比例入门轨道套装（含控制器）",
+      "nameEn": "CHANGMING N Scale Starter Track Set 60061",
+      "category": "starterSet",
+      "priceCny": 258,
+      "priceNote": "官方定价 258 元（2026-05 起；2026-07 仍有补货帖；2026-12-27 未直接核实库存）。线下俱乐部、淘宝『长鸣火车模型官方企业店』、京东旗舰店等渠道。查询 2026-12-27。",
+      "contents": [
+        {"code": "L280-PC(F)", "nameZh": "直轨 280mm（水泥枕）", "qty": 4},
+        {"code": "C317-45-PC(F)", "nameZh": "弯轨 R317-45°（水泥枕）", "qty": 8},
+        {"code": "控制器", "nameZh": "轨道控制器（蓝/橙）", "qty": 1},
+        {"code": "AC 电源适配器", "nameZh": "交流（AC）电源适配器", "qty": 1},
+        {"code": "轨道供电线", "nameZh": "DC 轨道供电线", "qty": 1},
+        {"code": "上轨器", "nameZh": "上轨器", "qty": 1},
+        {"code": "说明书", "nameZh": "说明书", "qty": 1}
+      ],
+      "trackPiecesTotal": 12,
+      "geometry": {
+        "type": "custom",
+        "raw": "基础椭圆，长 1194mm × 宽 634mm；4×L280（每侧 2 根）+ 8×C317-45（两端各 180°）",
+        "ovalLength": 1194,
+        "ovalWidth": 634,
+        "approx": false
+      },
+      "compat": "TOMIX Fine Track 兼容（接口/供电/几何）；KATO 需转接轨并垫高；奶霸未知",
+      "releaseDate": "2026-05-01 线下俱乐部首发；2026-05-03 前后线上开售（据开箱帖与官方『线上已开售』推得）",
+      "source": "https://mp.weixin.qq.com/s?__biz=Mzg2NDc1NTEzNA==&mid=2247501500&idx=1&sn=c0048d35e6618520641d973d6d13ed39",
+      "alsoSource": "https://post.smzdm.com/p/aggnllld/",
+      "confidence": "high",
+      "specNote": "长鸣首款 N 比例自研轨道套装；水泥枕国铁风，枕木形状与锁扣更贴近中国轨道；控制器支持常点灯，TCS 接口物理同 TOMIX 但功能未开放；套装为『基本椭圆』1194×634mm，与 4×280+8×R317-45 完全吻合。控制器蓝/橙双色，按颜色分版本。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣官方发布、官方清单与包装均标注 60061；内含件均为长鸣自有型号。"
+    },
+    {
+      "code": "N-61000-DF4B",
+      "nameZh": "长鸣 N 比例入门畅玩套装（DF4B Pro + C64 货车 + 轨道 + 控制器）",
+      "nameEn": "CHANGMING N Scale All-in-One Starter Set (DF4B + C64 + track + controller)",
+      "category": "starterSet",
+      "priceCny": 558,
+      "priceNote": "558 元（京东榜单正式标价；开箱视频口播一致；媒体称『五百元出头』）。2026-07-30 20:00 上市。查询 2026-12-27。",
+      "contents": [
+        {"code": "DF4B", "nameZh": "N 比例 DF4B 内燃机车（Pro 版）", "qty": 1},
+        {"code": "C64", "nameZh": "C64 敞车（货车车厢，Pro 版）", "qty": 2},
+        {"code": "L280-PC(F)", "nameZh": "直轨 280mm（水泥枕）", "qty": 4},
+        {"code": "C317-45-PC(F)", "nameZh": "弯轨 R317-45°（水泥枕）", "qty": 8},
+        {"code": "控制器", "nameZh": "轨道控制器", "qty": 1},
+        {"code": "轨道供电线", "nameZh": "DC 轨道供电线", "qty": 1},
+        {"code": "AC 电源适配器", "nameZh": "电源", "qty": 1},
+        {"code": "上轨器", "nameZh": "上轨器", "qty": 1},
+        {"code": "说明书", "nameZh": "说明书", "qty": 1}
+      ],
+      "trackPiecesTotal": 12,
+      "geometry": {
+        "type": "custom",
+        "raw": "同 60061 基础椭圆 1194×634mm（4×L280 + 8×C317-45，R317）",
+        "ovalLength": 1194,
+        "ovalWidth": 634,
+        "approx": false
+      },
+      "compat": "同 60061（TOMIX Fine Track 兼容）；车辆为长鸣 N 比例国车，建议 R317 以上",
+      "releaseDate": "2026-07-30",
+      "source": "https://www.xiaohongshu.com/discovery/item/6a69fe2c000000000a038391",
+      "alsoSource": "https://post.smzdm.com/p/ad7de4dn/",
+      "confidence": "medium",
+      "specNote": "长鸣首款『机车+车厢+轨道+供电+工具』一站套装；车辆为 Pro 版（简化独立件）；轨道与 60061 同款（4 直 + 8 弯，R317）；正式品号 N-61000-DF4B，按车头涂装/控制器颜色分版本（如橘子+橙色控制器、武警+蓝色控制器）。价格与品号见京东榜单；清单来自小红书开箱与媒体（DF4B×1 + C64×2 + 4 直 + 8 弯 + 控制器 + 供电线 + 电源 + 上轨器），官方完整清单未见，细节待核实。",
+      "productLine": "长鸣自研",
+      "productLineBasis": "中车长鸣官方新品（2026-07-30 上市）；轨道与 60061 同款，车辆为长鸣自有车型。"
+    }
+  ],
+  "catalogCandidates": [
+    {
+      "code": "1856",
+      "nameZh": "弯轨 R354-45°（木枕，4 本装）",
+      "nameEn": "TOMIX C354-45(F) 4-pack",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 354, "angle": 45},
+      "pack": 4,
+      "priceCny": 59,
+      "priceNote": "长鸣渠道参考价 ¥59/4 根（淘宝列表 2026-12 检索）；TOMIX 官方 1,430 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣 L280/C317-45 直连",
+      "hand": null,
+      "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+      "alsoSource": "https://www.tomytec.co.jp/tomix/products/n/1856.html",
+      "confidence": "high",
+      "specNote": "长鸣渠道经销的 TOMIX 原厂件，非长鸣自产；木枕+道砟外观；R354 比长鸣 R317 更舒展，适合长鸣长编组。标题明确『4 根』。",
+      "productLine": "长鸣渠道 TOMIX",
+      "productLineBasis": "淘宝商品标题带『长鸣 TOMIX』；上海长鸣为 TOMIX 正规经销商；TOMIX 官方 1856 同规格。"
+    },
+    {
+      "code": "1192",
+      "nameZh": "弯轨 R317-45°（PC 水泥枕，渠道单条/原厂 4 本装）",
+      "nameEn": "TOMIX C317-45-PC(F)",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 317, "angle": 45},
+      "pack": 1,
+      "priceCny": 17,
+      "priceNote": "长鸣渠道参考价 ¥17（标题『单线弯轨』，疑似拆单卖；TOMIX 原厂 1192 为 4 本装，官方 1,320 日元）。是否按 4 本装售卖待下单页核实。",
+      "compat": "TOMIX Fine Track；与长鸣 C317-45-PC(F) 几何完全相同",
+      "hand": null,
+      "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+      "alsoSource": "https://www.tomytec.co.jp/tomix/products/n/1192.html",
+      "confidence": "medium",
+      "specNote": "长鸣渠道经销 TOMIX 原厂件；与长鸣 C317-45-PC(F) 同为 R317-45、PC 水泥枕（TOMIX 官方标注幅 18.5mm）。价格按单条理解更合理（4 条 ≈ 68 元），但商品标题未明确支数，故 confidence=medium。",
+      "productLine": "长鸣渠道 TOMIX",
+      "productLineBasis": "淘宝商品标题『长鸣TOMIX火车轨道 1192』；上海长鸣为 TOMIX 正规经销商；TOMIX 官方 1192 同规格。"
+    },
+    {
+      "code": "1273",
+      "nameZh": "右开道岔 R280-30（电动，140mm）",
+      "nameEn": "TOMIX Electric Turnout N-PR280-30(F)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "电动道岔 N-PR280-30(F)：右开，R280，出口角 30°，全长 140mm；分支出口横向偏移约 37.5mm（按官方规格推算，非厂家 CAD）",
+        "length": 140,
+        "radius": 280,
+        "angle": 30,
+        "hand": "right",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": 158,
+      "priceNote": "长鸣渠道参考价 ¥158（标题并列 1273/1274，按单个计；是否为一对左右各一待核实）；TOMIX 官方 3,872 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；电动道岔需道岔控制器/开关",
+      "hand": "right",
+      "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+      "alsoSource": "https://www.tomytec.co.jp/tomix/products/n/1273.html",
+      "confidence": "medium",
+      "specNote": "长鸣渠道在售的 TOMIX 原厂件；短岔（R280-30°），适合桌面小布局；长鸣长车通过建议减速试车，道岔前留车长。长鸣自产无道岔。",
+      "productLine": "长鸣渠道 TOMIX",
+      "productLineBasis": "淘宝商品标题『长鸣 TOMIX 火车轨道 1273/1274』；上海长鸣为 TOMIX 正规经销商。"
+    },
+    {
+      "code": "1274",
+      "nameZh": "左开道岔 R280-30（电动，140mm）",
+      "nameEn": "TOMIX Electric Turnout N-PL280-30(F)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "电动道岔 N-PL280-30(F)：左开，R280，出口角 30°，全长 140mm；分支出口横向偏移约 37.5mm（按官方规格推算，非厂家 CAD）",
+        "length": 140,
+        "radius": 280,
+        "angle": 30,
+        "hand": "left",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": 158,
+      "priceNote": "长鸣渠道参考价 ¥158（标题并列 1273/1274，按单个计；是否为一对左右各一待核实）；TOMIX 官方 3,872 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；电动道岔需道岔控制器/开关",
+      "hand": "left",
+      "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+      "alsoSource": "https://www.tomytec.co.jp/tomix/products/n/1274.html",
+      "confidence": "medium",
+      "specNote": "长鸣渠道在售的 TOMIX 原厂件；与 1273 成对；短岔（R280-30°）；长鸣自产无道岔。",
+      "productLine": "长鸣渠道 TOMIX",
+      "productLineBasis": "淘宝商品标题『长鸣 TOMIX 火车轨道 1273/1274』；上海长鸣为 TOMIX 正规经销商。"
+    },
+    {
+      "code": "1012",
+      "nameZh": "直轨 280mm（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX S280-PC(F) 4-pack",
+      "category": "straight",
+      "geometry": {"type": "straight", "length": 280},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,210 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣 L280-PC(F) 同长、同 PC 水泥枕风格",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1012.html",
+      "confidence": "high",
+      "specNote": "长鸣套装补直轨最直接的选择；与长鸣 L280 几何完全一致（280mm），但枕木为日式 PC 枕，外观与长鸣国铁风略有差异。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；长鸣渠道有经销 TOMIX，但未逐 SKU 确认该件在店，故只作兼容推荐。"
+    },
+    {
+      "code": "1011",
+      "nameZh": "直轨 140mm（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX S140-PC(F) 4-pack",
+      "category": "straight",
+      "geometry": {"type": "straight", "length": 140},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,100 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1011.html",
+      "confidence": "high",
+      "specNote": "用于长度微调（如 280 与 140 互换）；长鸣自产无 140mm 直轨（线索中的 L140 未找到）。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐，非长鸣自产。"
+    },
+    {
+      "code": "1093",
+      "nameZh": "直轨 280mm（PC 水泥枕，12 本装）",
+      "nameEn": "TOMIX S280-PC(F) 12-pack",
+      "category": "straight",
+      "geometry": {"type": "straight", "length": 280},
+      "pack": 12,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 3,300 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣 L280-PC(F) 同规格",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1093.html",
+      "confidence": "high",
+      "specNote": "大包装补直轨；适合 60061 之外加长站台/待避线。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1014",
+      "nameZh": "直轨 70mm（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX S70-PC(F) 4-pack",
+      "category": "straight",
+      "geometry": {"type": "straight", "length": 70},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 924 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1014.html",
+      "confidence": "high",
+      "specNote": "TOMIX 官方说明：轨道中央可安装馈线或传感器，适合做取电点/短距离配长；长鸣自产无 70mm 直轨。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1016",
+      "nameZh": "直轨 158.5mm（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX S158.5-PC(F) 4-pack",
+      "category": "straight",
+      "geometry": {"type": "straight", "length": 158.5},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,210 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1016.html",
+      "confidence": "high",
+      "specNote": "TOMIX 非整倍长度直轨（158.5mm），用于精细配长；长鸣自产无此长度。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1801",
+      "nameZh": "直轨 140mm（木枕，4 本装）",
+      "nameEn": "TOMIX S140(F) 4-pack",
+      "category": "straight",
+      "geometry": {"type": "straight", "length": 140},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,100 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连（外观为木枕）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1801.html",
+      "confidence": "high",
+      "specNote": "木枕+道砟外观，与长鸣水泥枕视觉差异较大；仅在需要木枕风格或 TOMIX 木枕段时使用。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1191",
+      "nameZh": "弯轨 R280-45°（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX C280-45-PC(F) 4-pack",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 280, "angle": 45},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,298 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；R280 小于长鸣 R317",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1191.html",
+      "confidence": "high",
+      "specNote": "TOMIX 常见小半径；长鸣 25B/25G 等长车在 R280 上可能脱轨（玩家反馈），长鸣车友慎用。线索中的 C280-45 即此规格，非长鸣自产。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；长鸣渠道有部分 TOMIX 但未确认 1191 在店，仅作兼容推荐。"
+    },
+    {
+      "code": "1196",
+      "nameZh": "弯轨 R354-45°（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX C354-45-PC(F) 4-pack",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 354, "angle": 45},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,452 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1196.html",
+      "confidence": "high",
+      "specNote": "比长鸣 R317 更舒展，适合长鸣长编组；与 1856 同几何，但 1196 为 PC 水泥枕外观。线索中的 C354-45 即此规格（1856 为木枕版）。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1195",
+      "nameZh": "弯轨 R243-45°（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX C243-45-PC(F) 4-pack",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 243, "angle": 45},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,298 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1195.html",
+      "confidence": "high",
+      "specNote": "小半径弯轨，仅建议小型车/短编组；长鸣长车基本不适用。线索中的 C243-45 即此规格，非长鸣自产。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1198",
+      "nameZh": "弯轨 R391-45°（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX C391-45-PC(F) 4-pack",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 391, "angle": 45},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,584 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1198.html",
+      "confidence": "high",
+      "specNote": "大半径弯轨，适合长鸣长编组/高速通过；线索中的 C391-45 即此规格，非长鸣自产。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1193",
+      "nameZh": "弯轨 R541-15°（PC 水泥枕，4 本装）",
+      "nameEn": "TOMIX C541-15-PC(F) 4-pack",
+      "category": "curve",
+      "geometry": {"type": "curve", "radius": 541, "angle": 15},
+      "pack": 4,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,188 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1193.html",
+      "confidence": "high",
+      "specNote": "大半径缓弯，15°；常与 R541 道岔（1271/1272）配合。线索中的 C541-15 即此规格，非长鸣自产。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1271",
+      "nameZh": "右开道岔 R541-15（电动，140mm）",
+      "nameEn": "TOMIX Electric Turnout N-PR541-15(F)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "电动道岔 N-PR541-15(F)：右开，R541，出口角 15°，全长 140mm（完全选择式）；端点坐标见 TOMIX 品牌数据",
+        "length": 140,
+        "radius": 541,
+        "angle": 15,
+        "hand": "right",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 3,762 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；需道岔控制器/开关",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1271.html",
+      "confidence": "high",
+      "specNote": "R541 长岔，比 1273/1274 更顺，适合长鸣长编组；长鸣自产无道岔。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；长鸣渠道有部分 TOMIX（1273/1274）但未确认 1271 在店，仅作兼容推荐。"
+    },
+    {
+      "code": "1272",
+      "nameZh": "左开道岔 R541-15（电动，140mm）",
+      "nameEn": "TOMIX Electric Turnout N-PL541-15(F)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "电动道岔 N-PL541-15(F)：左开，R541，出口角 15°，全长 140mm（完全选择式）；端点坐标见 TOMIX 品牌数据",
+        "length": 140,
+        "radius": 541,
+        "angle": 15,
+        "hand": "left",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 3,762 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；需道岔控制器/开关",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1272.html",
+      "confidence": "high",
+      "specNote": "与 1271 成对；R541-15 长岔；长鸣自产无道岔。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1240",
+      "nameZh": "Y 型道岔 R280-15（电动）",
+      "nameEn": "TOMIX Electric Y-Turnout N-PY280-15(F)",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "Y 型电动道岔 N-PY280-15(F)：左右对称分出，两支均为 R280-15° 圆弧；官方零售描述全长约 70mm，按圆弧计算约 73.3mm，待实测",
+        "length": 73.3,
+        "radius": 280,
+        "angle": 15,
+        "hand": null,
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 3,850 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；需道岔控制器/开关",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1240.html",
+      "confidence": "medium",
+      "specNote": "Y 型岔适合三角线/机务段；R280 对长鸣长车偏小，建议短编组或试车。长度口径 70mm 与圆弧 73.3mm 略有出入，端点请以 TOMIX 品牌数据为准。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1247",
+      "nameZh": "双渡线 PX280（电动，280mm）",
+      "nameEn": "TOMIX Electric Double Crossover N-PX280(F)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "raw": "双渡线（ダブルクロスポイント）N-PX280(F)：全长 280mm，连接线间距 37mm 的两条平行轨道；带防脱轨导向；端点坐标见 TOMIX 品牌数据",
+        "length": 280,
+        "spacing": 37,
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 7,744 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；复线间距按 TOMIX 37mm",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1247.html",
+      "confidence": "high",
+      "specNote": "双线间直接渡线；长鸣无复线件，复线布局须依赖 TOMIX 复线/渡线件；37mm 间距为 TOMIX 规格（长鸣按兼容推断亦为 37mm，待实测）。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1321",
+      "nameZh": "交叉轨 X72.5-30",
+      "nameEn": "TOMIX Crossing Rail X72.5-30(F)",
+      "category": "crossing",
+      "geometry": {"type": "crossing", "length": 72.5, "angle": 30},
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,628 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1321.html",
+      "confidence": "high",
+      "specNote": "72.5mm 直轨以 30° 交叉；长鸣自产无交叉轨。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1322",
+      "nameZh": "交叉轨 XR140-15（右向）",
+      "nameEn": "TOMIX Crossing Rail XR140-15(F)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "raw": "交叉轨 XR140-15(F)：长 140mm、交角 15°（右向）；端点坐标见 TOMIX 品牌数据",
+        "length": 140,
+        "angle": 15,
+        "hand": "right",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,936 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": "right",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1322.html",
+      "confidence": "high",
+      "specNote": "15° 交叉，长 140mm；常与 1323 成对使用。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1323",
+      "nameZh": "交叉轨 XL140-15（左向）",
+      "nameEn": "TOMIX Crossing Rail XL140-15(F)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "raw": "交叉轨 XL140-15(F)：长 140mm、交角 15°（左向）；端点坐标见 TOMIX 品牌数据",
+        "length": 140,
+        "angle": 15,
+        "hand": "left",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 1,936 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连",
+      "hand": "left",
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1323.html",
+      "confidence": "high",
+      "specNote": "15° 交叉，长 140mm；与 1322 成对。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；仅作兼容替代推荐。"
+    },
+    {
+      "code": "1421",
+      "nameZh": "车挡（端轨式，钢/木枕风格）",
+      "nameEn": "TOMIX End Rail E(F)",
+      "category": "buffer",
+      "geometry": {
+        "type": "custom",
+        "raw": "端轨式车挡（エンドレールE(F)，含车挡）；长度口径不一致：零售页标 72.5mm（轨段）/112mm（含车挡），官方未在要点中给出统一长度，待实测",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 528 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连（外观为木枕/钢挡）",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1421.html",
+      "confidence": "low",
+      "specNote": "长鸣自产无车挡；1421 是最通用的 TOMIX 端轨车挡。长度/支数（零售页有『4 本入』与『112mm』两种说法）待核实；与长鸣水泥枕视觉不完全一致。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；长鸣渠道未见该件，仅作兼容替代推荐。"
+    },
+    {
+      "code": "1428",
+      "nameZh": "车挡（PC 水泥枕 LED 型）",
+      "nameEn": "TOMIX End PC Rail E-PC (LED Type)",
+      "category": "buffer",
+      "geometry": {
+        "type": "custom",
+        "raw": "端轨式 PC 车挡（エンドPCレールE-PC(LEDタイプ)(F)）：混凝土挡块（砂利積み/制走堤）造型，带 LED；长度未核实",
+        "approx": true
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 2,024 日元（含税）。",
+      "compat": "TOMIX Fine Track；与长鸣轨道直连；PC 水泥枕外观与长鸣更协调",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/1428.html",
+      "confidence": "medium",
+      "specNote": "TOMIX PC 风格车挡（混凝土块+LED），视觉上比 1421 更接近长鸣水泥枕轨道；长鸣自产无车挡。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；长鸣渠道未见该件，仅作兼容替代推荐。"
+    },
+    {
+      "code": "5534",
+      "nameZh": "DC 轨道馈电线（D.C. フィーダーN）",
+      "nameEn": "TOMIX D.C. Feeder N",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "D.C. 馈电线（轨侧插头，线长 70cm），非轨道几何"
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "长鸣渠道未见公开价；TOMIX 官方 660 日元（含税）。",
+      "compat": "TOMIX Fine Track / TOMIX 控制器；长鸣轨道方向待实测",
+      "hand": null,
+      "source": "https://www.tomytec.co.jp/tomix/products/n/5534.html",
+      "confidence": "medium",
+      "specNote": "长鸣 60061 已含 1 根兼容馈电线；5534 用于 TOMIX 控制器/额外供电点。smzdm 称供电线轨道端插头『反之亦然』，但 TOMIX 5534 插入长鸣轨道的方向缺独立实测，标待核实。",
+      "productLine": "TOMIX（兼容推荐）",
+      "productLineBasis": "TOMIX 原厂件；与长鸣供电接口兼容性为推断（medium）。"
+    }
+  ],
+  "channelDistribution": {
+    "note": "长鸣既是模型品牌（中车长鸣），其关联零售体系（上海长鸣火车模型工作室）也是 TOMIX/KATO 的正规经销商。淘宝『长鸣火车模型官方企业店』等店铺内带『长鸣 TOMIX』『长鸣 KATO』前缀的商品属于经销原厂件，不是长鸣自产。以下为检索到的轨道类经销商品，未穷举店铺全部 SKU。",
+    "tomixTrack": [
+      {
+        "code": "1856",
+        "title": "[新品] 长鸣 TOMIX 火车模型 1856 [N] 单线弯轨 C354-45(F) 4 根",
+        "priceCny": 59,
+        "unitBasis": "4 根",
+        "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+        "confidence": "high"
+      },
+      {
+        "code": "1192",
+        "title": "[新品] 长鸣TOMIX火车轨道 1192 N比例 C317-45-PC 水泥枕单线弯轨",
+        "priceCny": 17,
+        "unitBasis": "疑似单条（标题『单线弯轨』）",
+        "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+        "confidence": "medium"
+      },
+      {
+        "code": "1273",
+        "title": "[新品] 长鸣 TOMIX 火车轨道 1273/1274 N 电动右/左道岔 R280-30",
+        "priceCny": 158,
+        "unitBasis": "标题并列 1273/1274，按单个计；是否一对待核实",
+        "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+        "confidence": "medium"
+      },
+      {
+        "code": "1274",
+        "title": "[新品] 长鸣 TOMIX 火车轨道 1273/1274 N 电动右/左道岔 R280-30",
+        "priceCny": 158,
+        "unitBasis": "同上",
+        "source": "https://www.taobao.com/list/product/tomix_2.htm?a21wu.10013406.pagination.7",
+        "confidence": "medium"
+      }
+    ],
+    "katoTrack": [
+      {
+        "code": "20-852",
+        "title": "[新品] 长鸣 KATO 火车轨道 20-852 N 比例 M1 轨道套装 含控制器",
+        "priceCny": 630,
+        "unitBasis": "套装",
+        "source": "https://www.taobao.com/list/product/kato%E8%BD%A8%E9%81%93.htm",
+        "confidence": "medium",
+        "note": "KATO 与长鸣/TOMIX 轨道几何不通用；此条仅证明长鸣渠道也经销 KATO，不列入 TOMIX 候选。"
+      }
+    ],
+    "otherTomix": "店铺亦经销 TOMIX 车钩等配件（如 0391/0392/0393 密连型车钩 ¥37），与轨道几何无关，未列入。",
+    "evidence": [
+      "淘宝商品标题带『长鸣 TOMIX』『长鸣 KATO』前缀与对应售价（tomix_2 列表、kato轨道列表）",
+      "上海长鸣火车模型工作室被官方公众号称为 KATO/TOMIX 正规经销商",
+      "长鸣官方沙盘也采用 TOMIX 轨道模块"
+    ]
+  },
+  "compatibility": {
+    "gauge": {
+      "mm": 9,
+      "note": "N 比例（长鸣官方标注 1:160）；TOMIX Fine Track 为 9mm 轨距，长鸣与其接口兼容即同为 9mm。"
+    },
+    "tomix": {
+      "verdict": "可直接拼接、可混用（物理 + 电气 + 几何同规格）",
+      "confidence": "high",
+      "details": [
+        "接口：爪式卡扣与轨端导电片同 TOMIX Fine Track；JNS 玩家实测『profile and clips are fully compatible with Tomix』『a tomix clone』。",
+        "几何：长鸣自产仅 L280（=S280）与 C317-45（=C317-45-PC）两种，均与 TOMIX 同规格；可直接替换，闭合/坐标计算不变。",
+        "供电：smzdm 实测长鸣供电线轨道端插头『兼容 TOMIX 轨道』，长鸣控制器可直接插入 TOMIX 轨道，『反之亦然』；玩家实测长鸣原装电源线直插 TOMIX 轨道正常。",
+        "外观：长鸣为 PC 水泥枕国铁风（弹条扣件、金属色锁扣、III 型枕风格），与 TOMIX PC 水泥枕较协调，与 TOMIX 木枕+道砟轨差异明显。",
+        "扩展：长鸣无道岔/交叉/车挡/取电轨/高架，需用 TOMIX 件补齐。"
+      ],
+      "caveats": [
+        "长鸣 R317 与 TOMIX C280 曲率不同，不能互换闭合；同一布局中混用不同半径必须按实际半径计算（玩家实测混搭会出现线路错位）。",
+        "长鸣 25B/25G 等长车在 TOMIX R280 弯轨/小号道岔上可能脱轨；建议 R317 以上，弯道与道岔之间留足一车长，并弯前加直轨。",
+        "长鸣官方/玩家已把长鸣车模最小半径建议提高到约 315mm；R280 对长鸣长车属『能过但不推荐』。",
+        "长鸣 60061 的 R317 选型本身即是为适配长鸣车模（TOMIX 90952 中国版同为 R317 PC 轨，属同一思路）。"
+      ]
+    },
+    "kato": {
+      "verdict": "不能直接混用；仅可经 KATO 20-045 转接轨有限连接；高度与几何均不同",
+      "confidence": "medium",
+      "details": [
+        "道床宽度：KATO 约 25mm（另说 24.5mm），TOMIX/长鸣约 18.5mm；双线间距 KATO 33mm、TOMIX 37mm。",
+        "高度：玩家实测 KATO 与 TOMIX 高度不同，混接需在下方垫片；长鸣与 TOMIX 高度一致（可直接拼），因此与 KATO 亦有高差。",
+        "几何：KATO 用 R315/R282/R249/R216/R183/R150 等半径与 #4/#6 道岔，TOMIX 用 R317/R280/R243…与 R541/R280 道岔，坐标体系不通用；JNS 总结『only really interoperable with tomix』。",
+        "转接：TOMIX→KATO 可用 KATO 20-045 转接轨（KATO 轨道一侧 unijoiner、TOMIX 一侧爪扣）；这是玩家通行做法，但仅限少量过渡，不适合整盘混编。",
+        "电气：长鸣控制器可通过转接线驱动 KATO 轨道（玩家实测，XHS/抖音）；这是电气兼容，不代表轨道几何兼容。"
+      ],
+      "softwareGuidance": "默认禁止长鸣/TOMIX 与 KATO 直接吸附；如需混用，只允许在明确插入 20-045 转接轨并加垫高提示的情况下连接，且不要跨系统做道岔/闭合计算。"
+    },
+    "naiba": {
+      "verdict": "未知",
+      "confidence": "low",
+      "details": [
+        "未检索到长鸣×奶霸的直接兼容实测、官方说明或转接件。",
+        "有玩家将奶霸可弯轨与 TOMIX 混编，但奶霸各批次接口/路基/高度是否与长鸣一致，未见验证。",
+        "软件中不要默认允许长鸣与奶霸吸附；如用户坚持，按自定义/转接处理并提示实测风险。"
+      ]
+    },
+    "power": {
+      "verdict": "供电接口兼容 TOMIX（DC 馈电线轨道端插头通用）；长鸣无独立取电轨",
+      "confidence": "medium",
+      "details": [
+        "60061 含 DC 轨道供电线 + AC 适配器 + 控制器；长鸣控制器 12V、支持常点灯。",
+        "smzdm：长鸣与 TOMIX 供电线『设备端插头不同，但连接轨道端的插头保持通用』，长鸣控制器可直接插入 TOMIX 轨道，反之亦然。",
+        "长鸣控制器背面预留 TCS 接口，物理定义与 TOMIX 一致，但当前固件未开放自动踏切/信号功能。",
+        "玩家开箱称『每一节轨道的中间都有一个取电的位置』，与 TOMIX PC 轨中央馈电设计类似；具体结构未获官方图解，待实测。",
+        "TOMIX 5534 D.C. feeder N 为对应 TOMIX 馈电线；其插入长鸣轨道的方向缺独立实测（标待核实）。",
+        "长鸣没有『取电轨』单品；供电线直接接轨道，不占用额外轨道件。"
+      ]
+    },
+    "geometry": {
+      "selfProduced": [
+        "L280-PC(F)：直轨 280mm",
+        "C317-45-PC(F)：弯轨 R317、45°"
+      ],
+      "ovalFrom60061": "4×L280（每侧 2 根）+ 8×C317-45（两端各 4 根 180°）→ 外廓 1194×634mm：长度 = 2×317 + 2×280 = 1194，宽度 = 2×317 = 634，与官方标注一致。",
+      "doubleTrackSpacingMm": 37,
+      "doubleTrackSpacingNote": "按 TOMIX Fine Track 规格（37mm = 2×18.5mm）推断；长鸣无自产复线/道岔，未实测。KATO 为 33mm。",
+      "bedWidthMm": null,
+      "bedWidthNote": "长鸣未公开轨道断面宽度/高度。外观为 PC 水泥枕窄轨床（TOMIX PC 轨官方标称宽 18.5mm，可作参照）；玩家实测与 TOMIX 可直接拼接且高度一致。待实测确认。",
+      "curveRadiusGuidance": "长鸣车友优先 R317/R354；慎用 R280/R243。TOMIX 90952 中国版同样选择 R317，说明这是面向国车的折中半径。"
+    },
+    "trackMaterial": {
+      "rail": "白铜（镍银）——柳州中车长鸣 2026-11 白铜轨条采购公告（1000kg）佐证；官方套装页未逐字标注",
+      "sleepers": "水泥枕（PC），中国铁路 III 型枕风格；弹条式扣件轮廓为长鸣相对 KATO/TOMIX 的细节卖点",
+      "connector": "爪式卡扣 + 轨端导电片（与 TOMIX 同构）；锁扣为金属色",
+      "confidence": "medium"
+    },
+    "viaduct": {
+      "verdict": "未知；长鸣无自产高架/桥梁",
+      "details": [
+        "有玩家将长鸣轨道放上第三方『中式 T 梁高架』，不等于 TOMIX 官方高架兼容。",
+        "TOMIX 高架 PC 轨（如 1822 HS280-PC、1872 HC317-45-PC）与长鸣轨道接口同为 Fine Track，理论可对接，但桥墩/高度/固定方式未实测。",
+        "软件中长鸣分组不提供高架件；如需高架，建议明确标注 TOMIX 高架为『兼容待验证』。"
+      ]
+    }
+  },
+  "namingRules": {
+    "changming": {
+      "pattern": "直轨用 L<长度>-PC(F)；弯轨用 C<半径>-<角度>-PC(F)",
+      "observed": ["L280-PC(F)", "C317-45-PC(F)"],
+      "fields": {
+        "L": "直轨（长鸣特有前缀；TOMIX 用 S）",
+        "C": "弯轨",
+        "数字（L 后）": "直轨长度 mm",
+        "数字（C 后第一段）": "弯轨半径 mm",
+        "数字（C 后第二段）": "圆心角（度）",
+        "-PC": "水泥枕（PC sleeper）",
+        "(F)": "Fine Track 兼容规格（沿用 TOMIX 后缀）"
+      },
+      "note": "长鸣没有解释 L 的官方含义（推测为 Length/Line）；目前只观察到 L280 与 C317-45 两种。与 TOMIX 同规格的 C317-45-PC(F) 命名完全一致，直轨则把 S 换成 L。"
+    },
+    "tomix": {
+      "pattern": "S<长度> = 直轨；C<半径>-<角度> = 弯轨；PR/PL<半径>-<角度> = 右/左开道岔；X/XR/XL<长度>-<角度> = 交叉；E = 端轨/车挡；PX = 双渡线；PY = Y 型岔",
+      "note": "长鸣渠道 TOMIX 商品使用 TOMIX 原厂型号；不要把 1273/1274 等写成『长鸣道岔』。"
+    }
+  },
+  "unverifiedModels": [
+    {
+      "code": "L140",
+      "claim": "线索称可能是长鸣自产直轨 140mm",
+      "finding": "未找到任何长鸣 L140 直轨的产品页、预告、开箱或零售信息；长鸣自产目前仅 L280。TOMIX 对应长度为 S140（1011 / 1801）。",
+      "status": "未发现；待核实",
+      "specNote": "待核实：线索中的 L140 未找到任何来源；不排除为未来规划或把 TOMIX S140 误记为 L140。不得作为长鸣自产条目录入软件。",
+      "productLine": "长鸣自产（未证实）",
+      "confidence": "low"
+    },
+    {
+      "code": "C280-45",
+      "claim": "线索称可能是长鸣自产弯轨 R280-45°",
+      "finding": "TOMIX 既有规格：PC 版 1191、木枕版 1851；非长鸣自产。长鸣渠道是否在售 1191/1851 未获明确链接（渠道确认在售 1192/1856）。",
+      "status": "TOMIX 规格，非长鸣自产",
+      "specNote": "已确认是 TOMIX 规格，不是长鸣自产；待核实长鸣渠道是否在售 1191/1851。",
+      "productLine": "TOMIX",
+      "confidence": "high"
+    },
+    {
+      "code": "C354-45",
+      "claim": "线索称可能是长鸣自产弯轨 R354-45°",
+      "finding": "TOMIX 既有规格：木枕版 1856（长鸣渠道确认在售 ¥59/4 根）、PC 版 1196；非长鸣自产。",
+      "status": "TOMIX 规格（1856 为长鸣渠道 TOMIX），非长鸣自产",
+      "specNote": "已确认是 TOMIX 规格；1856 为长鸣渠道在售的 TOMIX 原厂件，不得标为长鸣自产。",
+      "productLine": "长鸣渠道 TOMIX（1856）/ TOMIX（1196）",
+      "confidence": "high"
+    },
+    {
+      "code": "C243-45",
+      "claim": "线索称可能是长鸣自产弯轨 R243-45°",
+      "finding": "TOMIX 既有规格：PC 版 1195、木枕版 1855；非长鸣自产，长鸣渠道在售未确认。",
+      "status": "TOMIX 规格，非长鸣自产",
+      "specNote": "已确认是 TOMIX 规格；待核实长鸣渠道是否在售 1195/1855。",
+      "productLine": "TOMIX",
+      "confidence": "high"
+    },
+    {
+      "code": "C391-45",
+      "claim": "线索称可能是长鸣自产弯轨 R391-45°",
+      "finding": "TOMIX 既有规格：PC 版 1198、木枕版 1858；非长鸣自产，长鸣渠道在售未确认。",
+      "status": "TOMIX 规格，非长鸣自产",
+      "specNote": "已确认是 TOMIX 规格；待核实长鸣渠道是否在售 1198/1858。",
+      "productLine": "TOMIX",
+      "confidence": "high"
+    },
+    {
+      "code": "C541-15",
+      "claim": "线索称可能是长鸣自产弯轨 R541-15°",
+      "finding": "TOMIX 既有规格：PC 版 1193、木枕版 1853；R541-15 同时是 TOMIX 1271/1272 道岔的几何规格。非长鸣自产，长鸣渠道在售未确认。",
+      "status": "TOMIX 规格，非长鸣自产",
+      "specNote": "已确认是 TOMIX 规格；待核实长鸣渠道是否在售 1193/1853。",
+      "productLine": "TOMIX",
+      "confidence": "high"
+    },
+    {
+      "code": "C605-15",
+      "claim": "线索称可能是长鸣自产弯轨 R605-15°",
+      "finding": "未找到 TOMIX 或长鸣的 C605-15；TOMIX 仅有 C605-10（1190 PC 版 / 1870 木枕版）。线索可能把 C605-10 误记，或与 C541-15 混淆。",
+      "status": "未发现；待核实",
+      "specNote": "待核实：C605-15 未找到任何来源；TOMIX 仅有 C605-10（1190/1870）。不要编造 C605-15 条目。",
+      "productLine": "未确认",
+      "confidence": "low"
+    },
+    {
+      "code": "轨道延长线 / 轨道供电线 / 上轨器（单卖）",
+      "claim": "2026-05 官方称『轨道供电线、轨道延长线、及上轨器即将发售』",
+      "finding": "截至 2026-12-27 未检索到三者独立商品页、售价或上架信息；目前只见套装附带。淘宝店铺为 JS 渲染，未能逐 SKU 穷举，不能完全排除已上架但未被索引。",
+      "status": "官方预告未兑现/未检索到；待核实",
+      "specNote": "待核实：官方 2026-05 预告『即将发售』，但截至 2026-12-27 未见独立商品页/价格；软件中用 comingSoon 占位，不要预填价格。",
+      "productLine": "长鸣自产（预告）",
+      "confidence": "low"
+    },
+    {
+      "code": "长鸣道岔 / 取电轨 / 车挡 / 高架 / 桥梁 / 可弯轨",
+      "claim": "线索询问是否已有这些品类",
+      "finding": "均未发现长鸣自产。2026 年 10–12 月新品预告以车型为主（HXN5、HXN5B、SS7、SS7C 等），未见轨道扩展品类。",
+      "status": "未发现（截至 2026-12-27）",
+      "specNote": "待核实：截至 2026-12-27 未发现长鸣自产道岔/取电轨/车挡/高架/桥梁/可弯轨；据 2026 Q4 新品预告摘要亦未见轨道扩展。软件中不得生成这些『长鸣自产』条目，只能推荐 TOMIX 兼容件。",
+      "productLine": "长鸣自产（未发现）",
+      "confidence": "medium"
+    }
+  ],
+  "catalogGaps": {
+    "turnout": "长鸣自产无。用 TOMIX 1273/1274（R280-30，长鸣渠道有售）或 1271/1272（R541-15，更顺）；长鸣长车建议 1271/1272 或 1240（Y 岔，谨慎）。",
+    "crossing": "长鸣自产无。用 TOMIX 1321（30° 交叉）、1322/1323（15° 左右交叉）、1247（PX280 双渡线）。",
+    "buffer": "长鸣自产无。用 TOMIX 1421（通用端轨）或 1428（PC 水泥枕 LED，外观更配）。",
+    "powerFeedTrack": "长鸣无独立取电轨；套装含 DC 供电线，每节轨道中部可取电（玩家观察）；对应 TOMIX 配件为 5534 D.C. feeder N。",
+    "shortStraight": "长鸣自产无；用 TOMIX 1011（S140-PC）、1014（S70-PC）、1016（S158.5-PC）。",
+    "largerRadius": "长鸣自产无；用 TOMIX 1196（R354-45-PC）、1198（R391-45-PC）、1193（R541-15-PC）。",
+    "doubleTrack": "长鸣自产无复线；用 TOMIX 复线/渡线件（如 1247 PX280）；复线间距按 TOMIX 37mm 推断，待实测。",
+    "viaduct": "长鸣自产无；TOMIX 高架 PC 轨理论上接口兼容，但未实测。",
+    "bridge": "长鸣自产无；TOMIX 3266/3267 等桥梁件未验证与长鸣轨道配合。",
+    "flex": "长鸣自产无可弯轨；市面另有奶霸/第三方 1m 可弯白铜轨（与长鸣兼容性未知）。"
+  },
+  "softwarePresentation": {
+    "summary": "建议把长鸣作为『TOMIX Fine Track 兼容的国铁风 PC 轨道子系列』单独分组，而不是一个完整的独立轨道体系：自研仅 2 种几何 + 2 个套装，缺项全部用 TOMIX 兼容件补，且必须显式标注『长鸣自产』与『TOMIX 原厂/长鸣渠道』。",
+    "groups": [
+      {
+        "groupId": "changming-self",
+        "label": "长鸣 CHANGMING（自研·PC 水泥枕·国铁风）",
+        "badge": "TOMIX Fine Track 兼容",
+        "items": ["L280-PC(F)", "C317-45-PC(F)"],
+        "defaultVisible": true,
+        "note": "仅 2 种轨道几何；适合做月台/货场等『中式轨道』局部段，或通盘替代 TOMIX PC 轨的 S280/C317。"
+      },
+      {
+        "groupId": "changming-sets",
+        "label": "长鸣套装（60061 / 畅玩套装）",
+        "badge": "一键椭圆 1194×634mm",
+        "items": ["60061", "N-61000-DF4B"],
+        "defaultVisible": true,
+        "note": "提供『插入基础椭圆』与『按套装扣减采购清单』；60061 含 4 直 + 8 弯 + 控制器 + 供电线 + 上轨器。"
+      },
+      {
+        "groupId": "changming-channel-tomix",
+        "label": "长鸣渠道 TOMIX（经销·非自产）",
+        "badge": "TOMIX 原厂",
+        "items": ["1856", "1192", "1273", "1274"],
+        "defaultVisible": true,
+        "note": "仅在商品标题/来源中带『长鸣 TOMIX』的条目放这里；标注经销参考价与日期，提醒价格可能变动。"
+      },
+      {
+        "groupId": "tomix-compatible",
+        "label": "TOMIX 兼容扩展件（非长鸣自产）",
+        "badge": "推荐替代",
+        "items": ["1011", "1012", "1014", "1016", "1093", "1191", "1193", "1195", "1196", "1198", "1271", "1272", "1240", "1247", "1321", "1322", "1323", "1421", "1428", "5534", "1801"],
+        "defaultVisible": false,
+        "note": "默认折叠，点『补齐长鸣缺项』展开；所有条目带『TOMIX 原厂，非长鸣自产』标签。"
+      }
+    ],
+    "badges": {
+      "self": "长鸣自研",
+      "channel": "长鸣渠道 TOMIX（经销）",
+      "recommend": "TOMIX 兼容（非长鸣自产）",
+      "compatTomix": "TOMIX Fine Track 兼容",
+      "compatKato": "KATO 需 20-045 转接轨",
+      "compatNaiba": "奶霸兼容未知",
+      "power": "供电接口兼容 TOMIX"
+    },
+    "snapping": {
+      "endpointAliasing": "将 L280-PC(F) 的端点几何与 TOMIX S280-PC(F) 视为同一条 280mm 直线；C317-45-PC(F) 与 TOMIX 1192 C317-45-PC(F) 视为同一条 R317-45° 圆弧。允许无缝吸附/替换，不改变闭合与坐标。",
+      "visualMixing": "混用时保留各自外观（长鸣 PC 国铁风 vs TOMIX 日式 PC/木枕），在提示中说明视觉差异；不强制统一贴图。",
+      "forbidden": [
+        "不要把长鸣 C317-45 吸附到 TOMIX C280-45 的出口（半径不同，必然错位）。",
+        "不要把长鸣/TOMIX 轨道与 KATO 轨道直接吸附；如必须，只允许通过 20-045 转接轨且标红提示高度差。",
+        "不要默认允许长鸣与奶霸吸附。"
+      ],
+      "doubleTrack": "双线间距按 TOMIX 37mm 处理（推断）；KATO 33mm 单独处理。长鸣无自产复线件。"
+    },
+    "defaultBehavior": {
+      "whenUserPicksLongming": "先展示 2 种轨道 + 2 个套装；当用户拖出轨道的封闭/道岔/车挡需求时，底部提示『长鸣目前只有直轨与弯轨，道岔/交叉/车挡/取电需用 TOMIX 兼容件』并提供一键切换。",
+      "newcomerFlow": "推荐路径：60061 套装（258 元）+ TOMIX 1273/1274 道岔（¥158/个）+ TOMIX 1011/1012 补直轨 + 1428/1421 车挡。若只是跑一圈，60061 已够。",
+      "priceDisplay": "长鸣自研轨道不显示单节价（仅套装内含、不单卖）；显示『套装 258 元含 12 节轨道+控制器+供电线+上轨器』与『单控制器 178 元』。TOMIX 兼容件显示『长鸣渠道参考价』或『TOMIX 官方日元价』，并注明查询日期。",
+      "inventory": "购买清单默认按 60061 拆成 4×L280 + 8×C317-45，并自动扣除套装；若布局需要更多直轨/弯轨，优先加 TOMIX 1012/1192 与 1093。"
+    },
+    "substitutions": [
+      {"need": "再要 280mm 直轨", "use": "TOMIX 1012 S280-PC(F)（4 本）或 1093（12 本）", "reason": "与 L280 完全同长；PC 枕风格接近", "confidence": "high"},
+      {"need": "再要 R317-45 弯轨", "use": "TOMIX 1192 C317-45-PC(F)", "reason": "与长鸣 C317-45-PC(F) 几何完全相同；长鸣渠道有售（¥17 疑似单条）", "confidence": "high"},
+      {"need": "道岔（紧凑）", "use": "TOMIX 1273/1274 R280-30", "reason": "长鸣渠道有售，¥158；短岔省空间，但长鸣长车需试车", "confidence": "medium"},
+      {"need": "道岔（长车友好）", "use": "TOMIX 1271/1272 R541-15", "reason": "R541 更顺；长鸣无自产道岔", "confidence": "high"},
+      {"need": "交叉/渡线", "use": "TOMIX 1321 / 1322+1323 / 1247", "reason": "长鸣无交叉件", "confidence": "high"},
+      {"need": "车挡", "use": "TOMIX 1428（PC 水泥枕 LED）优先，1421 次选", "reason": "1428 视觉更接近长鸣水泥枕；1421 更通用", "confidence": "medium"},
+      {"need": "取电/供电", "use": "60061 自带供电线；额外供电用 TOMIX 5534 D.C. feeder N（插入长鸣轨待实测）", "reason": "长鸣无独立取电轨", "confidence": "medium"},
+      {"need": "大半径/长编组", "use": "TOMIX 1196 C354-45-PC、1198 C391-45-PC、1193 C541-15-PC", "reason": "长鸣 25B/25G 在 R280 易脱轨，R317/R354 更稳", "confidence": "high"},
+      {"need": "高架/桥梁", "use": "暂不自动替代；标『待验证』，可选 TOMIX 高架 PC 轨", "reason": "无实测，勿默认兼容", "confidence": "low"},
+      {"need": "与 KATO 连接", "use": "KATO 20-045 转接轨 + 垫高；不建议整盘混编", "reason": "几何/高度不同", "confidence": "medium"}
+    ],
+    "rollingStockAdvisory": {
+      "title": "长鸣车友模式（可选开关）",
+      "rules": [
+        "弯轨默认只显示 R317/R354/R391（隐藏 R243/R280），除非用户手动开启。",
+        "长鸣 25B/25G 等长车：弯道与道岔之间至少留一车长直线；弯前加 1 根直轨可降低脱轨。",
+        "小半径道岔（1273/1274 R280-30、1240 R280-15）在长编组布局中给出黄色提示。",
+        "长鸣官方/玩家已把长鸣车模最小半径建议提高到约 315mm；R280 标注『能过但不推荐』。"
+      ],
+      "source": "JNS Forum、XHS 玩家实测（见 sources）"
+    },
+    "futureProofing": [
+      "长鸣是 2026 新品，SKU 很可能扩充（官方曾预告轨道供电线/延长线/上轨器；2026-10~12 新品预告未见轨道扩展）。",
+      "为未来保留字段与占位：延迟/预告件用 comingSoon 标记，不预置虚构型号（不要预填 L140、C280-45、道岔等未发布项）。",
+      "若后续长鸣推出道岔/取电轨/车挡，优先按 TOMIX 同规格对齐并复用吸附逻辑。",
+      "记录数据版本：本次 2026-12-27 快照；建议每季度复核淘宝/京东/公众号。"
+    ],
+    "uiCopy": [
+      "『长鸣目前自产仅 L280 直轨与 R317-45 弯轨，随 60061 套装发售；道岔、车挡、取电需搭配 TOMIX 兼容件。』",
+      "『长鸣渠道的 TOMIX 商品为经销原厂件，不是长鸣自产。』",
+      "『长鸣与 TOMIX 可直接拼接；与 KATO 需 20-045 转接轨且高度不同；与奶霸兼容性未知。』",
+      "『长鸣 25B/25G 长车建议 R317 以上；R280 可能脱轨。』"
+    ]
+  },
+  "dataGaps": [
+    "长鸣轨道断面宽度、高度、轨条材质未在官方商品页逐项公开；白铜轨条有 2026-11 采购公告佐证，宽度/高度待实测。",
+    "L280/C317 是否单卖、何时单卖、单节定价：截至 2026-12-27 未检索到；淘宝店铺 JS 渲染，未能逐 SKU 穷举。",
+    "官方 2026-05 预告的『轨道供电线、轨道延长线、上轨器』是否已单卖：未检索到。",
+    "长鸣轨道与 TOMIX 官方高架/桥梁的兼容性未实测。",
+    "长鸣与奶霸轨道的兼容性完全未知。",
+    "TOMIX 5534 馈电线插入长鸣轨道的方向仅据 smzdm『反之亦然』推断，缺独立实测。",
+    "畅玩套装官方完整清单/价格（558 元来自开箱口播）；大陆 SKU 命名与车号/控制器颜色变体待核实。",
+    "长鸣 60061 长期供货与停产风险未知（2026-05 上市，多次补货；曾有售罄后补货）。",
+    "长鸣是否与 TOMIX 存在授权/合作：JNS 仅猜测，官方未证实。",
+    "长鸣自研道岔/取电轨/车挡/高架是否有研发计划：未发现公开信息。"
+  ],
+  "researchMethod": "2026-12-27 通过 web_search 检索官方公众号、小红书、什么值得买、B站/微博/知乎/论坛、淘宝/京东列表页与厂商/媒体页面；并用本地 _research/rail/catalog.json 与 TOMIX 官方产品页交叉核对 TOMIX 规格与日元价。B站/闲鱼未检索到长鸣自产单节、道岔、取电轨、车挡的评测或流通记录（二手侧仅见 TOMIX 单节）。微信正文受验证码拦截、小红书需登录，相关事实均以搜索摘要 + 多个独立来源交叉核对；淘宝列表页为 JS 渲染，渠道价格来自搜索索引摘要，未能登录逐 SKU 抓取。"
+}

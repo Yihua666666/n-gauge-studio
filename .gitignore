@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tests/out/
+_research/
+*.log
+*.tmp-*
+debug.log
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,4567 @@
+{
+  "brand": "KATO",
+  "brandZh": "KATO",
+  "series": "Unitrack",
+  "scale": "N",
+  "researchDate": "2026-12-27",
+  "summary": "KATO Unitrack（N 比例，1:160，9mm 轨距）是模块化道床轨道的事实标准之一，以 248mm 直轨和 R315-45° 弯轨为基准，覆盖普通/PC 枕单线、复线、紧凑线、4/6 号道岔、Y 型、单/双渡线、15°/90° 交叉、车挡、取电/转换/伸缩/解钩/复轨/道口/坑轨、高架、铁桥、转盘与扇形库。本库精选 108 件当前官方目录在售或常见件（2026-12 官网目录 / 2026-11 库存表），几何来自 XTrackCAD 参数文件并逐项用 KATO 官方规格核对；道岔/交叉/复线过渡等给出归一化 connectors（mm、y 向上、首端点 (0,0,180)、heading 向外）。发现并修正了 XTrackCAD 的若干错误（20-240/241 左右对调、扇形库 23-240 误记为 20-240、20-421 误作站台高架、20-033/034/035 与 20-021 已不在现行目录、20-063/064 长度、20-544 双线基准偏移、20-182/184/545 左右重复等），详见 report。价格：28 件有淘宝/跨境实价锚点（27 件淘宝 + 1 件跨境代购），其余 80 件按日本官方含税价以 1 CNY=24.22 JPY 折算，priceNote 逐条注明；国内电商挂牌差异较大（同款 4 本装 ¥49–160），仅作预算估算。",
+  "sources": [
+    {
+      "title": "KATO 官方 Unitrack 线路线品站（日文）",
+      "url": "https://unitrack.katomodels.com/",
+      "usedFor": "产品体系/在售分类/规格与含税价",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 直線線路",
+      "url": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "usedFor": "直轨/PC 直轨/取电轨/转换轨/伸缩轨/复轨器/灰坑轨/开放坑轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 曲線線路",
+      "url": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "usedFor": "单线弯轨/PC 弯轨/紧凑弯轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 コンパクト",
+      "url": "https://unitrack.katomodels.com/products/line_single/compact",
+      "usedFor": "R117/R150/R183 及紧凑道岔",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 分岐/交差",
+      "url": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "usedFor": "4/6 号道岔、Y 型、单/双渡线、15°/90° 交叉",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 車止め線路",
+      "url": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "usedFor": "车挡 A/B/C/D 与标灯车挡",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 鉄橋",
+      "url": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "usedFor": "桁架/板梁/桥面梁/曲线梁桥",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 高架線路",
+      "url": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "usedFor": "单/复线高架直轨、弯轨、过渡轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 複線線路",
+      "url": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "usedFor": "复线直轨/弯轨/过渡轨/取电轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 ターンテーブル",
+      "url": "https://unitrack.katomodels.com/products/line_single/turntable",
+      "usedFor": "20-283 转盘、23-240 扇形库、20-285/286",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 フレキシブル線路",
+      "url": "https://unitrack.katomodels.com/products/line_single/flexible_line",
+      "usedFor": "21-000/21-001 柔性轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 信号機",
+      "url": "https://unitrack.katomodels.com/products/line_single/traffic_light",
+      "usedFor": "20-606 三灯自动信号轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 踏切線路#2 124mm",
+      "url": "https://www.katomodels.com/product/n/unitrack_crossing",
+      "usedFor": "20-027 手动道口轨",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO USA 2026 Unitrack 目录 PDF（N/HO 40 页）",
+      "url": "https://katousa.com/wp-content/uploads/2026/03/us_unitrack_1-40_20251028-%E8%BB%BD.pdf",
+      "usedFor": "英文名/包装数/美国售价/桥色/道岔包装内容",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO USA 在线商店 Manufacturer's Junction（BOM）",
+      "url": "https://katousa.com/manufacturers-junction-2/",
+      "usedFor": "4 号道岔包装含 S60L/R、S64、R481-15",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 20-222 电動Y字ポイント2番",
+      "url": "https://www.e-katomodels2.com/shop/g/g20-222/",
+      "usedFor": "20-222 全长 124mm",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO 官方 メーカー在庫表（2026-11-06 时点）",
+      "url": "https://www.katomodels.com/stock/result?main_category=8504",
+      "usedFor": "在售/库存参考",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "XTrackCAD KATO Unitrack N 参数文件（本地）",
+      "url": "G:/亦华生态/_research/rail/N-Kato Track and Structures.xtp",
+      "usedFor": "connectors/曲线半径/道岔端点",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "simple-track KATO N Unitrack 库（本地，129 件）",
+      "url": "G:/亦华生态/_research/simple-track/src/simple_track/core/libraries/kato-n-unitrack.json",
+      "usedFor": "归一化 connectors/segments 参考",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝购物指南：KATO N比例火车入门预算解析（2026-12-05）",
+      "url": "https://world.taobao.com/lang/zh-tw/shopping-guide/2065799886242054144.htm",
+      "usedFor": "20-000/010/020/007/026/027/015/016 等人民币实价锚点",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝购物指南：KATO N比例居家铁道预算规划（2026-12-05）",
+      "url": "https://world.taobao.com/lang/zh-tw/shopping-guide/2065811448503730176.htm",
+      "usedFor": "20-000/010/020/007 等人民币实价锚点",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝 KATO 轨道商品列表页",
+      "url": "https://www.taobao.com/list/product/kato%E8%BD%A8%E9%81%93.htm",
+      "usedFor": "20-220/221、20-202/203、20-222、20-100 等挂牌价",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝 KATO 轨道模型商品列表页",
+      "url": "https://www.taobao.com/list/product/kato%E8%BD%A8%E9%81%93%E6%A8%A1%E5%9E%8B.htm",
+      "usedFor": "20-041/20-032/20-050 等挂牌价",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝马来西亚 KATO 商品页",
+      "url": "https://my.world.taobao.com/product/kato.htm",
+      "usedFor": "20-222/20-230/20-520/20-401 等挂牌价",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝新加坡 KATO 商品页",
+      "url": "https://sg.world.taobao.com/product/kato%E7%81%AB%E8%BD%A6.htm",
+      "usedFor": "20-401/20-420 等挂牌价",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "wafuu KATO 20-283 电动转盘",
+      "url": "https://wafuu.com/zh-hans-cn/products/kato-n-gauge-electric-turntable-20-283-model-train-accessories",
+      "usedFor": "20-283 跨境参考价与 160mm/217mm 规格",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "ExchangeRate-API CNY 最新汇率",
+      "url": "https://open.er-api.com/v6/latest/CNY",
+      "usedFor": "2026-12-26 汇率：1 CNY=24.2173 JPY",
+      "accessed": "2026-12-27"
+    }
+  ],
+  "pieces": [
+    {
+      "code": "20-000",
+      "nameZh": "直轨 248mm",
+      "nameEn": "Straight 248mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1056,
+      "priceCny": 12,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝「铸造模型」4 本装 ¥49（2026-12 检索），折合单节 ¥12；另有 ¥60–160 挂牌，价格差异大；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；端到端 248mm；Unitrack 基准长度，4 根可拼 992mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-010",
+      "nameZh": "直轨 186mm",
+      "nameEn": "Straight 186mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 935,
+      "priceCny": 11,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝「铸造模型」4 本装 ¥43（2026-12 检索），折合单节 ¥11；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；186mm；KATO 官方称多数 N 比例车辆可整列停放，适合展示。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-020",
+      "nameZh": "直轨 124mm",
+      "nameEn": "Straight 124mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 935,
+      "priceCny": 11,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝「铸造模型」4 本装 ¥43（2026-12 检索），折合单节 ¥11；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；124mm；248mm 的一半。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-030",
+      "nameZh": "直轨 64mm",
+      "nameEn": "Straight 64mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 64,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            64.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 495,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥495（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "2 本装；64mm；接 6 号道岔分岔侧可形成 66mm 线间距。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-040",
+      "nameZh": "直轨 62mm",
+      "nameEn": "Straight 62mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 880,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；62mm；不含伸缩轨时最短的标准直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-050",
+      "nameZh": "伸缩直轨 78–108mm",
+      "nameEn": "Expansion Track 78-108mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 78,
+        "minLength": 78,
+        "maxLength": 108,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            78.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 770,
+      "priceCny": 30,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥30（2026-12 检索，1 根装）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "1 根；78–108mm 可滑动伸缩；几何按最短 78mm 记录，远端接头随拉伸移动。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-091A",
+      "nameZh": "直轨 45.5mm",
+      "nameEn": "Straight 45.5mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 45.5,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            45.5,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1760,
+      "priceCny": 7,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,760（10 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "20-091 端数轨套装内件（S45.5×2 + S29×8）；仅整套出售；此处拆成单节便于布置。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-091B",
+      "nameZh": "直轨 29mm",
+      "nameEn": "Straight 29mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 29,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            29.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 8,
+      "priceJpy": 1760,
+      "priceCny": 7,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,760（10 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "20-091 端数轨套装内件（S45.5×2 + S29×8）；仅整套出售；S29 可与 S78S 组成 107–137mm 调整。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-092A",
+      "nameZh": "直轨 38mm",
+      "nameEn": "Straight 38mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 38,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            38.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1540,
+      "priceCny": 8,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,540（8 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "20-092 端数轨套装B内件（S33×4 + S38×4）；仅整套出售。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-092B",
+      "nameZh": "直轨 33mm",
+      "nameEn": "Straight 33mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            33.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1540,
+      "priceCny": 8,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,540（8 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "20-092 端数轨套装B内件（S33×4 + S38×4）；仅整套出售。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-007",
+      "nameZh": "PC 直轨 248mm",
+      "nameEn": "Concrete Tie Straight 248mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1056,
+      "priceCny": 12,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝「铸造模型」4 本装 ¥49（2026-12 检索），折合单节 ¥12；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；248mm；PC 枕（混凝土枕）版 S248。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-017",
+      "nameZh": "PC 直轨 186mm",
+      "nameEn": "Concrete Tie Straight 186mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 935,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥935（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；186mm；PC 枕。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-028",
+      "nameZh": "PC 直轨 124mm",
+      "nameEn": "Concrete Tie Straight 124mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 935,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥935（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；124mm；PC 枕。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-038",
+      "nameZh": "PC 直轨 64mm",
+      "nameEn": "Concrete Tie Straight 64mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 64,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            64.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 880,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；64mm；PC 枕；接 20-214/215 分岔侧可形成 66mm 线间距。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-054",
+      "nameZh": "PC 直轨 62mm",
+      "nameEn": "Concrete Tie Straight 62mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 880,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；62mm；PC 枕。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-041",
+      "nameZh": "取电轨 62mm",
+      "nameEn": "Feeder Track 62mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 605,
+      "priceCny": 28,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥27.5–29（2026-12 检索，1 根装）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "1 根；62mm；带取电插口，接电源线；Unitrack 必备取电件。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-045",
+      "nameZh": "转换轨 62mm",
+      "nameEn": "Joint Track 62mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 495,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥495（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "2 根装；62mm；用于 Unitrack 与固定式轨道（柔性轨+软木道床）或道床宽 ≤19mm 的他社轨道对接；KATO USA 称 Snap-Track Conversion Track。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-055",
+      "nameZh": "PC 取电轨 62mm",
+      "nameEn": "Concrete Tie Feeder Track 62mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 605,
+      "priceCny": 25,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥605（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "1 根；62mm；PC 枕取电轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-032",
+      "nameZh": "磁力解钩轨 64mm",
+      "nameEn": "Magnetic Uncoupler Track 64mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 64,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            64.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 462,
+      "priceCny": 30,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥30（2026-12 检索，1 根装）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://katousa.com/wp-content/uploads/2026/03/us_unitrack_1-40_20251028-%E8%BB%BD.pdf",
+      "confidence": "high",
+      "specNote": "1 根；64mm；配合磁力车钩自动解钩/延迟解钩；日本官方分类页未列，KATO USA 目录在售。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-026",
+      "nameZh": "复轨器轨 124mm",
+      "nameEn": "Rerailer Track 124mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 605,
+      "priceCny": 14,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥28/2 根（2026-12 检索，道口型复位轨 2 根装），折合单节 ¥14；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "2 根装；124mm；脱轨复位用；附复线用渡板（33mm 线间距），不含道口坡道。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-027",
+      "nameZh": "手动道口轨 124mm",
+      "nameEn": "Crossing Track #2 124mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1650,
+      "priceCny": 91,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥90.9（2026-12 检索，1 套）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://www.katomodels.com/product/n/unitrack_crossing",
+      "confidence": "high",
+      "specNote": "1 套；124mm；手动/静态道口（无动作机构，遮断杆可手动开闭）；含报警机、遮断机、斜坡、复轨器轨；替代已停产 20-021。",
+      "status": "current",
+      "legacyCode": "20-021",
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-015",
+      "nameZh": "灰坑轨 186mm",
+      "nameEn": "Ash Pit Track 186mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 660,
+      "priceCny": 17,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥33/2 根（2026-12 检索），折合单节 ¥17；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "2 本装；186mm；灰坑（蒸汽机车给煤/除灰线）细节；与 23-240 库内轨同款。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-016",
+      "nameZh": "开放检修坑轨 186mm",
+      "nameEn": "Open Pit Track 186mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1320,
+      "priceCny": 17,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥66–69.9/4 根（2026-12 检索），折合单节约 ¥17；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/straight_line",
+      "confidence": "high",
+      "specNote": "4 本装；186mm；轨道两侧道床也下挖的开放检修坑；适合电车库/检车线。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-606",
+      "nameZh": "三灯自动信号轨 64mm（含辅助轨）",
+      "nameEn": "3-Color Automatic Signal Track 64mm (with Aux)",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 6600,
+      "priceCny": 273,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥6,600（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/traffic_light",
+      "confidence": "high",
+      "specNote": "1 套；信号轨本体 64mm + 30mm 辅助轨×2，组合后可按 124mm 使用；LED 三灯自动信号；需 DC12V；按 124mm 记录（旧款 20-605 为 124mm，已停产）。",
+      "status": "current",
+      "legacyCode": "20-605",
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "21-000",
+      "nameZh": "柔性轨 808mm",
+      "nameEn": "Flexible Track 808mm",
+      "category": "flex",
+      "geometry": {
+        "type": "custom",
+        "raw": "柔性轨道，可任意弯曲/裁切；全长 808mm",
+        "length": 808,
+        "flexible": true
+      },
+      "pack": 1,
+      "priceJpy": 605,
+      "priceCny": 25,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥605（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/flexible_line",
+      "confidence": "high",
+      "specNote": "1 根；808mm；铜轨+枕木，可弯曲、可裁切；需配 24-010 软木道床或 20-045 转接件；无固定接头坐标。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "21-001",
+      "nameZh": "PC 柔性轨 808mm",
+      "nameEn": "Concrete Tie Flexible Track 808mm",
+      "category": "flex",
+      "geometry": {
+        "type": "custom",
+        "raw": "PC 枕柔性轨道，可任意弯曲/裁切；全长 808mm",
+        "length": 808,
+        "flexible": true
+      },
+      "pack": 1,
+      "priceJpy": 605,
+      "priceCny": 25,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥605（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/flexible_line",
+      "confidence": "high",
+      "specNote": "1 根；808mm；PC 枕柔性轨；无固定接头坐标。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-046",
+      "nameZh": "车挡 A 62mm（混凝土块）",
+      "nameEn": "Bumper Type A 62mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 2,
+      "priceJpy": 880,
+      "priceCny": 18,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "2 本装；62mm；混凝土块式车挡；仅一端有接头；旧品番 20-033 为 64mm 版本，现行 20-046 为 62mm，不是完全同长替换。",
+      "status": "current",
+      "legacyCode": "20-033",
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-047",
+      "nameZh": "车挡 B 62mm（道砟堆）",
+      "nameEn": "Bumper Type B 62mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 2,
+      "priceJpy": 880,
+      "priceCny": 18,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "2 本装；62mm；道砟堆式车挡；旧品番 20-034 为 64mm 版本，现行 20-047 为 62mm。",
+      "status": "current",
+      "legacyCode": "20-034",
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-048",
+      "nameZh": "车挡 C 50mm（桁架式）",
+      "nameEn": "Bumper Type C 50mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 50,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 2,
+      "priceJpy": 660,
+      "priceCny": 14,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥660（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "2 本装；50mm；桁架式车挡；KATO USA 目录记 50.5mm，本文按日本官方 50mm；接 S45.5 后总长与 A/B 型接近；旧品番 20-035 为更短的旧式车挡，非完全同长替换。",
+      "status": "current",
+      "legacyCode": "20-035",
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-060",
+      "nameZh": "车挡 D 35mm（简易）",
+      "nameEn": "Bumper Type D 35mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 35,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 2,
+      "priceJpy": 660,
+      "priceCny": 14,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥660（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "2 本装；35mm；简易弯曲轨式车挡；XTrackCAD 原段长记为 0，已按官方 35mm 修正。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-063",
+      "nameZh": "车挡 A 66mm（标灯）",
+      "nameEn": "Illuminated Bumper Type A 66mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 66,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 1,
+      "priceJpy": 1210,
+      "priceCny": 50,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,210（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "1 本；66mm；A 型带点亮标灯（轨道通电时亮）；XTrackCAD 原段长 55.88mm，已按官方 66mm 修正。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-064",
+      "nameZh": "车挡 C 66mm（标灯）",
+      "nameEn": "Illuminated Bumper Type C 66mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 66,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 1,
+      "priceJpy": 1210,
+      "priceCny": 50,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,210（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "1 本；66mm；C 型带点亮标灯；XTrackCAD 原段长 55.88mm，已按官方 66mm 修正。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-066",
+      "nameZh": "PC 车挡 A 62mm",
+      "nameEn": "PC Bumper Type A 62mm",
+      "category": "buffer",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ]
+        ],
+        "terminates": true
+      },
+      "pack": 2,
+      "priceJpy": 880,
+      "priceCny": 18,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/car_stop",
+      "confidence": "high",
+      "specNote": "2 本装；62mm；PC 枕版 A 型车挡（混凝土块）；2026-07 新发。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "官方尺寸/手工建模"
+    },
+    {
+      "code": "20-170",
+      "nameZh": "弯轨 R216-45°",
+      "nameEn": "Curve R216-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 216,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            152.735,
+            -63.265,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 935,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥935（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；半径 216mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-171",
+      "nameZh": "弯轨 R216-15°",
+      "nameEn": "Curve R216-15°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 216,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            55.905,
+            -7.36,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 935,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥935（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；24 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-100",
+      "nameZh": "弯轨 R249-45°",
+      "nameEn": "Curve R249-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 249,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            176.07,
+            -72.93,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 990,
+      "priceCny": 15,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝 4 本装 ¥60（2026-12 检索），折合单节 ¥15；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；半径 249mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-101",
+      "nameZh": "弯轨 R249-15°",
+      "nameEn": "Curve R249-15°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 249,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            64.446,
+            -8.484,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 825,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥825（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；24 本成圆；R249-45 的 1/3 角。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-110",
+      "nameZh": "弯轨 R282-45°",
+      "nameEn": "Curve R282-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 282,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            199.404,
+            -82.596,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1045,
+      "priceCny": 11,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝 4 本装约 ¥43（2026-12 检索，与 R315 同链接），折合单节 ¥11；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；多数在来线车辆可通过。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-111",
+      "nameZh": "弯轨 R282-15°",
+      "nameEn": "Curve R282-15°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 282,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            72.987,
+            -9.609,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 825,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥825（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；24 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-120",
+      "nameZh": "弯轨 R315-45°",
+      "nameEn": "Curve R315-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            222.739,
+            -92.261,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1100,
+      "priceCny": 11,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝 4 本装约 ¥43（2026-12 检索，与 R282 同链接），折合单节 ¥11；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；基本半径，绝大多数车辆可通过。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-121",
+      "nameZh": "弯轨 R315-15°",
+      "nameEn": "Curve R315-15°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            81.528,
+            -10.733,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 825,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥825（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；24 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-132",
+      "nameZh": "弯轨 R348-45°",
+      "nameEn": "Curve R348-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 348,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            246.073,
+            -101.927,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1155,
+      "priceCny": 12,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,155（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；半径 348mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-130",
+      "nameZh": "弯轨 R348-30°",
+      "nameEn": "Curve R348-30°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 348,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            174.0,
+            -46.623,
+            330.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 880,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；12 本成圆；半径 348mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-140",
+      "nameZh": "弯轨 R381-30°",
+      "nameEn": "Curve R381-30°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 381,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            190.5,
+            -51.044,
+            330.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 880,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；12 本成圆；新干线/高速运行用。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-160",
+      "nameZh": "弯轨 R481-15°",
+      "nameEn": "Curve R481-15°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 481,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.492,
+            -16.39,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 880,
+      "priceCny": 9,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；4 号道岔辅助曲线；两本对向可做 33→66mm 线间距变化。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-150",
+      "nameZh": "弯轨 R718-15°",
+      "nameEn": "Curve R718-15°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 718,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            185.832,
+            -24.465,
+            345.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 990,
+      "priceCny": 10,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥990（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；6 号道岔辅助曲线；也可作缓和大半径。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-172",
+      "nameZh": "紧凑弯轨 R183-45°",
+      "nameEn": "Compact Curve R183-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 183,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            129.401,
+            -53.599,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 990,
+      "priceCny": 11,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝 4 本装 ¥42.5（2026-03 检索），折合单节 ¥11；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/compact",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；UserTrack Compact 系列，仅路面电车/口袋线/小车；R150 外侧可用。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-174",
+      "nameZh": "紧凑弯轨 R150-45°",
+      "nameEn": "Compact Curve R150-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 150,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            106.066,
+            -43.934,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 990,
+      "priceCny": 11,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝 4 本装 ¥42.5（2026-03 检索），折合单节 ¥11；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/compact",
+      "confidence": "high",
+      "specNote": "4 本装；8 本成圆；UserTrack Compact 系列，仅小车；非传统 N 规车辆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-114",
+      "nameZh": "PC 弯轨 R282-45°",
+      "nameEn": "Concrete Tie Curve R282-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 282,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            199.404,
+            -82.596,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1045,
+      "priceCny": 11,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,045（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；PC 枕；8 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-124",
+      "nameZh": "PC 弯轨 R315-45°",
+      "nameEn": "Concrete Tie Curve R315-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            222.739,
+            -92.261,
+            315.0
+          ]
+        ]
+      },
+      "pack": 4,
+      "priceJpy": 1100,
+      "priceCny": 11,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,100（4 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/curve_line",
+      "confidence": "high",
+      "specNote": "4 本装；PC 枕；8 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-220",
+      "nameZh": "左开道岔 4 号",
+      "nameEn": "Left Turnout #4",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-220",
+        "raw": "EP481-15L；直股 126mm；侧股 R481-15°（XTrackCAD 以 R479.1 近似）；侧向偏移 16.33mm；包装含 R481-15、S60L/R、S64 各 1",
+        "length": 126,
+        "radius": 481,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            126.0,
+            0.0,
+            0.0
+          ],
+          [
+            124.0,
+            16.325,
+            15.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 3300,
+      "priceCny": 278,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥278（2025-05 至 2026 检索，单套）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "4 号左开；直股 126mm；侧股官方 R481-15°，XTrackCAD 以 R479.095 近似；侧向末端偏移 16.33mm；包装另含 R481-15、S60L/R、S64（KATO 零件表/ USA BOM 确认）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-221",
+      "nameZh": "右开道岔 4 号",
+      "nameEn": "Right Turnout #4",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-221",
+        "raw": "EP481-15R；直股 126mm；侧股 R481-15°（XTrackCAD 以 R479.1 近似）；侧向偏移 16.33mm；包装含 R481-15、S60L/R、S64 各 1",
+        "length": 126,
+        "radius": 481,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            126.0,
+            0.0,
+            0.0
+          ],
+          [
+            124.0,
+            -16.325,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 3300,
+      "priceCny": 278,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥278（2025-05 至 2026 检索，单套）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "4 号右开；参数同 20-220，侧向朝右；包装另含 R481-15、S60L/R、S64。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-202",
+      "nameZh": "左开道岔 6 号",
+      "nameEn": "Left Turnout #6",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-202",
+        "raw": "EP718-15L；直股 186mm；侧股 R718-15°；侧向偏移 24.49mm；单件包装",
+        "length": 186,
+        "radius": 718,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            186.0,
+            24.487,
+            15.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 2200,
+      "priceCny": 223,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥218–228（2025-05 至 2026 检索，单件），取中值 ¥223；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "6 号左开；直股 186mm；侧股 R718-15°；末端偏移 24.49mm；单件包装（无附赠辅助轨）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-203",
+      "nameZh": "右开道岔 6 号",
+      "nameEn": "Right Turnout #6",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-203",
+        "raw": "EP718-15R；直股 186mm；侧股 R718-15°；侧向偏移 24.49mm；单件包装",
+        "length": 186,
+        "radius": 718,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            186.0,
+            -24.487,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 2200,
+      "priceCny": 223,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥218–228（2025-05 至 2026 检索，单件），取中值 ¥223；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "6 号右开；参数同 20-202，侧向朝右；单件包装。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-222",
+      "nameZh": "Y 型道岔 2 号",
+      "nameEn": "Wye Turnout #2",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-222",
+        "raw": "EP481-15Y；长 124mm；左右各 R481-15°；末端偏移 ±16.33mm；可作弹簧道岔",
+        "length": 124,
+        "radius": 481,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            16.325,
+            15.0
+          ],
+          [
+            124.0,
+            -16.325,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 3300,
+      "priceCny": 155,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥155（2026-01 检索，单件）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "both",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "Y 型 2 号；官方全长 124mm；左右各 R481-15°，末端偏移 ±16.33mm；可作弹簧道岔/折返线；单件包装。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-240",
+      "nameZh": "紧凑左开道岔 R150-45°",
+      "nameEn": "Compact Left Turnout R150-45°",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-240",
+        "raw": "EP150-45L；直股 124mm；侧股 R150-45°；侧向偏移 43.93mm；紧凑系列",
+        "length": 124,
+        "radius": 150,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ],
+          [
+            106.066,
+            43.934,
+            45.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 3630,
+      "priceCny": 150,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥3,630（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "紧凑左开；直股 124mm；侧股 R150-45°；末端偏移 43.93mm；仅路面电车/口袋线等小车；注意 XTrackCAD 将 20-240/241 左右标反，已按官方更正（20-240=左）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-241",
+      "nameZh": "紧凑右开道岔 R150-45°",
+      "nameEn": "Compact Right Turnout R150-45°",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-241",
+        "raw": "EP150-45R；直股 124mm；侧股 R150-45°；侧向偏移 43.93mm；紧凑系列",
+        "length": 124,
+        "radius": 150,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ],
+          [
+            106.066,
+            -43.934,
+            315.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 3630,
+      "priceCny": 150,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥3,630（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "紧凑右开；参数同 20-240，侧向朝右；XTrackCAD 原 20-240 几何实为右开，已对调至 20-241。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-214",
+      "nameZh": "PC 左开道岔 6 号",
+      "nameEn": "Concrete Tie Left Turnout #6",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-214",
+        "raw": "EP718-15LPC；直股 186mm；侧股 R718-15°；侧向偏移 24.49mm",
+        "length": 186,
+        "radius": 718,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            186.0,
+            24.487,
+            15.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 2200,
+      "priceCny": 91,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥2,200（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "PC 枕 6 号左开；几何同 20-202；1 本入；2026 年新发。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-215",
+      "nameZh": "PC 右开道岔 6 号",
+      "nameEn": "Concrete Tie Right Turnout #6",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "sourceCode": "20-215",
+        "raw": "EP718-15RPC；直股 186mm；侧股 R718-15°；侧向偏移 24.49mm",
+        "length": 186,
+        "radius": 718,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            186.0,
+            -24.487,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 2200,
+      "priceCny": 91,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥2,200（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "PC 枕 6 号右开；几何同 20-203；1 本入；2026 年新发。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-230",
+      "nameZh": "复线单渡线 4 号（左）",
+      "nameEn": "Double Track Single Crossover #4 (Left)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "20-230",
+        "raw": "SX248L；长 248mm；线间距 33mm；由两组 4 号道岔组成；XTrackCAD 以 R361.4/16.01° 近似",
+        "length": 248,
+        "trackSpacing": 33,
+        "hand": "left",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            248.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 5500,
+      "priceCny": 270,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥270（2026-01 检索，单件）；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "复线单渡线 4 号左；长 248mm；线间距 33mm；PC 枕+合成枕；XTrackCAD 以 R361.358/16.011° 近似。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）；双线基准由 0/+33 统一为 0/-33"
+    },
+    {
+      "code": "20-231",
+      "nameZh": "复线单渡线 4 号（右）",
+      "nameEn": "Double Track Single Crossover #4 (Right)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "20-231",
+        "raw": "SX248R；长 248mm；线间距 33mm；由两组 4 号道岔组成；XTrackCAD 以 R361.4/16.01° 近似",
+        "length": 248,
+        "trackSpacing": 33,
+        "hand": "right",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            248.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 5500,
+      "priceCny": 227,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥5,500（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "复线单渡线 4 号右；长 248mm；线间距 33mm；XTrackCAD 以 R361.358/16.011° 近似。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）；双线基准由 0/+33 统一为 0/-33"
+    },
+    {
+      "code": "20-210",
+      "nameZh": "复线双渡线 310mm",
+      "nameEn": "Double Crossover 310mm",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "20-210",
+        "raw": "WX310；长 310mm；线间距 33mm；XTrackCAD 以 R583.2/12.88° 近似",
+        "length": 310,
+        "trackSpacing": 33,
+        "hand": "both",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            310.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            310.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 6600,
+      "priceCny": 1196,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝 2024 实见 ¥1,196–1,519（缺货溢价明显）；2026-12 未见新报价；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": "both",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "复线双渡线（交叉渡线）；长 310mm；线间距 33mm；XTrackCAD 以 R583.184/12.88° 近似；货源少、溢价明显。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-300",
+      "nameZh": "15° 交叉轨（左）",
+      "nameEn": "15° Crossing (Left)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "20-300",
+        "raw": "X15L；长 186mm；与主线交角 15°；交叉侧偏移 24.49mm",
+        "length": 186,
+        "angle": 15,
+        "offset": 24.487,
+        "hand": "left",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -24.487,
+            195.0
+          ],
+          [
+            186.0,
+            24.487,
+            15.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1485,
+      "priceCny": 61,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,485（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "15° 交叉轨左；长 186mm；交叉侧偏移 24.487mm；可将两个圆环接成一个 8 字。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-301",
+      "nameZh": "15° 交叉轨（右）",
+      "nameEn": "15° Crossing (Right)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "20-301",
+        "raw": "X15R；长 186mm；与主线交角 15°；交叉侧偏移 24.49mm",
+        "length": 186,
+        "angle": 15,
+        "offset": 24.487,
+        "hand": "right",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            24.487,
+            165.0
+          ],
+          [
+            186.0,
+            -24.487,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1485,
+      "priceCny": 61,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,485（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "15° 交叉轨右；长 186mm；与 20-300 镜像。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-320",
+      "nameZh": "90° 交叉轨（含 S45.5 辅助轨）",
+      "nameEn": "90° Crossing (with S45.5)",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "sourceCode": "20-320",
+        "raw": "X90；交叉本体 33mm + S45.5×2，整体 124mm；四向 90°",
+        "length": 124,
+        "angle": 90,
+        "hand": null,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ],
+          [
+            62.0,
+            62.0,
+            90.0
+          ],
+          [
+            62.0,
+            -62.0,
+            270.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1980,
+      "priceCny": 82,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,980（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/branch_cross",
+      "confidence": "medium",
+      "specNote": "90° 十字交叉轨；官方为「補助線路付」，整体 124mm（交叉本体 33mm + S45.5×2）；XTrackCAD 同时有带/不带 S45.5 两种；本库按 124mm 收录。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "KATO 官方尺寸 + 本地 XTrackCAD 端点（20-240/241 左右按官方更正）"
+    },
+    {
+      "code": "20-400",
+      "nameZh": "高架直轨 248mm",
+      "nameEn": "Viaduct Straight 248mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1210,
+      "priceCny": 25,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,210（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；248mm；单线高架直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-410",
+      "nameZh": "高架直轨 186mm",
+      "nameEn": "Viaduct Straight 186mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1155,
+      "priceCny": 24,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,155（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；186mm；与单线板梁桥同长。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-420",
+      "nameZh": "高架直轨 124mm",
+      "nameEn": "Viaduct Straight 124mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1100,
+      "priceCny": 27,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥53/2 根（2024–2026 检索），折合单节 ¥27；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；124mm；与单线 124mm 铁桥同长。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-440",
+      "nameZh": "高架直轨 62mm",
+      "nameEn": "Viaduct Straight 62mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1045,
+      "priceCny": 22,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,045（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；62mm；最短高架直轨；底面有取电口。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-505",
+      "nameZh": "高架弯轨 R249-45°",
+      "nameEn": "Viaduct Curve R249-45°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 249,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            176.07,
+            -72.93,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1320,
+      "priceCny": 27,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R249-45°；单线高架弯轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-510",
+      "nameZh": "高架弯轨 R282-45°",
+      "nameEn": "Viaduct Curve R282-45°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 282,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            199.404,
+            -82.596,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1375,
+      "priceCny": 28,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,375（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R282-45°。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-520",
+      "nameZh": "高架弯轨 R315-45°",
+      "nameEn": "Viaduct Curve R315-45°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            222.739,
+            -92.261,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1430,
+      "priceCny": 29,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥57.5/2 根（2026-03 检索），折合单节 ¥29；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R315-45°。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-530",
+      "nameZh": "高架弯轨 R348-45°",
+      "nameEn": "Viaduct Curve R348-45°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 348,
+        "angle": 45,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            246.073,
+            -101.927,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1485,
+      "priceCny": 31,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,485（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R348-45°；中央需 23-017-1 桥脚 No.5 或坡度桥脚辅助支撑。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-531",
+      "nameZh": "高架弯轨 R348-30°",
+      "nameEn": "Viaduct Curve R348-30°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 348,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            174.0,
+            -46.623,
+            330.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1210,
+      "priceCny": 25,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,210（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R348-30°；12 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-540",
+      "nameZh": "高架弯轨 R381-30°",
+      "nameEn": "Viaduct Curve R381-30°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 381,
+        "angle": 30,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            190.5,
+            -51.044,
+            330.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1265,
+      "priceCny": 26,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,265（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R381-30°；12 本成圆。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-401",
+      "nameZh": "复线高架直轨 248mm",
+      "nameEn": "Double Track Viaduct Straight 248mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            248.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1650,
+      "priceCny": 35,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥70/2 根（2026-01 检索），折合单节 ¥35；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；248mm；双线高架直轨（板轨）；线间距 33mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-411",
+      "nameZh": "复线高架直轨 186mm",
+      "nameEn": "Double Track Viaduct Straight 186mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            186.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1540,
+      "priceCny": 32,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,540（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；186mm；双线高架直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-422",
+      "nameZh": "复线高架直轨 124mm",
+      "nameEn": "Double Track Viaduct Straight 124mm",
+      "category": "viaduct",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            124.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1430,
+      "priceCny": 30,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,430（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；124mm；双线高架直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-544",
+      "nameZh": "复线高架弯轨 R414/381-45°（带超高）",
+      "nameEn": "Double Track Superelevated Viaduct Curve R414/381-45°",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 414,
+        "radiusInner": 381,
+        "angle": 45,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cant": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            292.742,
+            -121.258,
+            315.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            269.408,
+            -144.592,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 2090,
+      "priceCny": 43,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥2,090（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "2 本装；R414/381-45°；带超高；须经 20-545 过渡再接直线；XTrackCAD 原数据双线基准偏移 33mm，已统一为外轨 y=0、内轨 y=-33，便于与 20-401/20-545 对接。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD 20-544（双线基准偏移已修正）"
+    },
+    {
+      "code": "20-545L",
+      "nameZh": "复线高架过渡弯轨 R414/381-22.5°（左）",
+      "nameEn": "Double Track Superelevated Viaduct Approach R414/381-22.5° (Left)",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 414,
+        "radiusInner": 381,
+        "angle": 22.5,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cantTransition": true,
+        "hand": "left",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            145.802,
+            29.002,
+            22.5
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            158.431,
+            -1.486,
+            22.5
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1650,
+      "priceCny": 34,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,650（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "medium",
+      "specNote": "20-545 套装左件（左右各 1）；R414/381-22.5°；平直侧接 20-401 等，超高侧接 20-544；左开几何由右开按双线中线镜像推得（XTrackCAD 左右数据重复，已修正）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD 20-545 Right 镜像（推测）"
+    },
+    {
+      "code": "20-545R",
+      "nameZh": "复线高架过渡弯轨 R414/381-22.5°（右）",
+      "nameEn": "Double Track Superelevated Viaduct Approach R414/381-22.5° (Right)",
+      "category": "viaduct",
+      "geometry": {
+        "type": "curve",
+        "radius": 414,
+        "radiusInner": 381,
+        "angle": 22.5,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cantTransition": true,
+        "hand": "right",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            158.431,
+            -31.514,
+            337.5
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            145.802,
+            -62.002,
+            337.5
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1650,
+      "priceCny": 34,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,650（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/elevated_line",
+      "confidence": "high",
+      "specNote": "20-545 套装右件；R414/381-22.5°；平直侧接 20-401 等，超高侧接 20-544。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-430",
+      "nameZh": "单线桁架桥 248mm（朱）",
+      "nameEn": "Single Truss Bridge 248mm (Red)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1320,
+      "priceCny": 55,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；248mm；单线桁架桥（朱）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-432",
+      "nameZh": "单线桁架桥 248mm（灰）",
+      "nameEn": "Single Truss Bridge 248mm (Gray)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1320,
+      "priceCny": 55,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；248mm；单线桁架桥（灰）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-436",
+      "nameZh": "复线桁架桥 248mm（浅蓝）",
+      "nameEn": "Double Truss Bridge 248mm (Light Blue)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            248.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1980,
+      "priceCny": 82,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,980（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；248mm；复线桁架桥（浅蓝）；线间距 33mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-439",
+      "nameZh": "复线桁架桥 248mm（浅绿）",
+      "nameEn": "Double Truss Bridge 248mm (Light Green)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            248.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1980,
+      "priceCny": 82,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,980（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；248mm；复线桁架桥（浅绿）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-450",
+      "nameZh": "单线板梁桥 186mm（朱）",
+      "nameEn": "Single Plate Girder Bridge 186mm (Red)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 990,
+      "priceCny": 41,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥990（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；186mm；单线板梁桥（朱）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-452",
+      "nameZh": "单线板梁桥 186mm（灰）",
+      "nameEn": "Single Plate Girder Bridge 186mm (Gray)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 990,
+      "priceCny": 41,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥990（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；186mm；单线板梁桥（灰）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-455",
+      "nameZh": "复线板梁桥 186mm（浅蓝）",
+      "nameEn": "Double Plate Girder Bridge 186mm (Light Blue)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            186.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1980,
+      "priceCny": 82,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,980（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；186mm；复线板梁桥（浅蓝）；线间距 33mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-457",
+      "nameZh": "复线板梁桥 186mm（灰）",
+      "nameEn": "Double Plate Girder Bridge 186mm (Gray)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            186.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1980,
+      "priceCny": 82,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,980（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；186mm；复线板梁桥（灰）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-460",
+      "nameZh": "单线桥面钢板梁桥 124mm（朱）",
+      "nameEn": "Deck Girder Bridge 124mm (Red)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 880,
+      "priceCny": 36,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；124mm；Deck Girder（桥面钢板梁）；单线。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-462",
+      "nameZh": "单线桥面钢板梁桥 124mm（灰）",
+      "nameEn": "Deck Girder Bridge 124mm (Gray)",
+      "category": "bridge",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 880,
+      "priceCny": 36,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥880（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；124mm；Deck Girder（桥面钢板梁）；单线。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-465",
+      "nameZh": "单线曲线桥面钢板梁桥 R448-15°（朱）",
+      "nameEn": "Curve Deck Girder Bridge R448-15° (Red)",
+      "category": "bridge",
+      "geometry": {
+        "type": "curve",
+        "radius": 448,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            115.951,
+            -15.265,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1100,
+      "priceCny": 45,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,100（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；R448-15°；单线曲线桥面钢板梁桥（朱）；448mm 为半径（约 17 5/8 英寸），不是长度；外轨侧可与 R481 组合成复线桥。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-467",
+      "nameZh": "单线曲线桥面钢板梁桥 R448-15°（灰）",
+      "nameEn": "Curve Deck Girder Bridge R448-15° (Gray)",
+      "category": "bridge",
+      "geometry": {
+        "type": "curve",
+        "radius": 448,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            115.951,
+            -15.265,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1100,
+      "priceCny": 45,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,100（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；R448-15°；单线曲线桥面钢板梁桥（灰）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-470",
+      "nameZh": "单线曲线桥面钢板梁桥 R481-15°（朱）",
+      "nameEn": "Curve Deck Girder Bridge R481-15° (Red)",
+      "category": "bridge",
+      "geometry": {
+        "type": "curve",
+        "radius": 481,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.492,
+            -16.39,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1100,
+      "priceCny": 45,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,100（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；R481-15°；单线曲线桥面钢板梁桥（朱）；481mm 为半径；可与 R448 组合成复线桥。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-472",
+      "nameZh": "单线曲线桥面钢板梁桥 R481-15°（灰）",
+      "nameEn": "Curve Deck Girder Bridge R481-15° (Gray)",
+      "category": "bridge",
+      "geometry": {
+        "type": "curve",
+        "radius": 481,
+        "angle": 15,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.492,
+            -16.39,
+            345.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1100,
+      "priceCny": 45,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,100（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/iron_bridge",
+      "confidence": "high",
+      "specNote": "1 个；R481-15°；单线曲线桥面钢板梁桥（灰）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-004",
+      "nameZh": "复线直轨 248mm",
+      "nameEn": "Double Track Straight 248mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 248,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            248.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            248.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1210,
+      "priceCny": 29,
+      "priceBasis": "taobao",
+      "priceNote": "淘宝实见 ¥58/2 根（2025-05 至 2026 检索），折合单节 ¥29；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "2 本装；248mm；双线 PC 枕直轨；线间距 33mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-012",
+      "nameZh": "复线直轨 186mm",
+      "nameEn": "Double Track Straight 186mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 186,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            186.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            186.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1100,
+      "priceCny": 23,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,100（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "2 本装；186mm；双线 PC 枕直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-023",
+      "nameZh": "复线直轨 124mm",
+      "nameEn": "Double Track Straight 124mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 124,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            124.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            124.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 990,
+      "priceCny": 20,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥990（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "2 本装；124mm；双线 PC 枕直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-042",
+      "nameZh": "复线直轨 62mm",
+      "nameEn": "Double Track Straight 62mm",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            62.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 825,
+      "priceCny": 17,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥825（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "2 本装；62mm；双线 PC 枕直轨。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-043",
+      "nameZh": "复线取电轨 62mm",
+      "nameEn": "Double Track Feeder Track 62mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 62,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "feeder": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            62.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            62.0,
+            -33.0,
+            0.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1375,
+      "priceCny": 57,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,375（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "1 套；62mm；双线取电轨 + 1 根无取电双线直轨；可为两条线分别供电。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-181",
+      "nameZh": "复线弯轨 R414/381-45°（带超高）",
+      "nameEn": "Double Track Superelevated Curve R414/381-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 414,
+        "radiusInner": 381,
+        "angle": 45,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cant": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            292.742,
+            -121.258,
+            315.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            269.408,
+            -144.592,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1430,
+      "priceCny": 30,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,430（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "2 本装；R414/381-45°；带超高（cant）；线间距 33mm；外轨 R414、内轨 R381；直股接 20-182 过渡。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-182L",
+      "nameZh": "复线过渡弯轨 R414/381-22.5°（左）",
+      "nameEn": "Double Track Superelevated Approach R414/381-22.5° (Left)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 414,
+        "radiusInner": 381,
+        "angle": 22.5,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cantTransition": true,
+        "hand": "left",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            145.802,
+            29.002,
+            22.5
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            158.431,
+            -1.486,
+            22.5
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1320,
+      "priceCny": 27,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "medium",
+      "specNote": "20-182 套装左件（左右各 1）；R414/381-22.5°；直股接平直线，超高侧接 20-181；左开几何由右开按双线中线镜像推得（XTrackCAD 左右数据重复，已修正）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD 20-182 Right 镜像（推测）"
+    },
+    {
+      "code": "20-182R",
+      "nameZh": "复线过渡弯轨 R414/381-22.5°（右）",
+      "nameEn": "Double Track Superelevated Approach R414/381-22.5° (Right)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 414,
+        "radiusInner": 381,
+        "angle": 22.5,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cantTransition": true,
+        "hand": "right",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            158.431,
+            -31.514,
+            337.5
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            145.802,
+            -62.002,
+            337.5
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1320,
+      "priceCny": 27,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "20-182 套装右件；R414/381-22.5°；直股接平直线，超高侧接 20-181。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-183",
+      "nameZh": "复线弯轨 R315/282-45°（带超高）",
+      "nameEn": "Double Track Superelevated Curve R315/282-45°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "radiusInner": 282,
+        "angle": 45,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cant": true,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            222.739,
+            -92.261,
+            315.0
+          ],
+          [
+            199.404,
+            -115.596,
+            315.0
+          ]
+        ]
+      },
+      "pack": 2,
+      "priceJpy": 1210,
+      "priceCny": 25,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,210（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "2 本装；R315/282-45°；带超高；外轨 R315、内轨 R282；线间距 33mm。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-184L",
+      "nameZh": "复线过渡弯轨 R315/282-22.5°（左）",
+      "nameEn": "Double Track Superelevated Approach R315/282-22.5° (Left)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "radiusInner": 282,
+        "angle": 22.5,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cantTransition": true,
+        "hand": "left",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            107.917,
+            21.466,
+            22.5
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            120.545,
+            -9.022,
+            22.5
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1320,
+      "priceCny": 27,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "left",
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "medium",
+      "specNote": "20-184 套装左件（左右各 1）；R315/282-22.5°；左开几何由右开按双线中线镜像推得（XTrackCAD 左右数据重复，已修正）。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD 20-184 Right 镜像（推测）"
+    },
+    {
+      "code": "20-184R",
+      "nameZh": "复线过渡弯轨 R315/282-22.5°（右）",
+      "nameEn": "Double Track Superelevated Approach R315/282-22.5° (Right)",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 315,
+        "radiusInner": 282,
+        "angle": 22.5,
+        "tracks": 2,
+        "trackSpacing": 33,
+        "cantTransition": true,
+        "hand": "right",
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            0.0,
+            -33.0,
+            180.0
+          ],
+          [
+            120.545,
+            -23.978,
+            337.5
+          ],
+          [
+            107.917,
+            -54.466,
+            337.5
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 1320,
+      "priceCny": 27,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥1,320（2 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": "right",
+      "source": "https://unitrack.katomodels.com/products/line_single/double_track_line",
+      "confidence": "high",
+      "specNote": "20-184 套装右件；R315/282-22.5°；直股接平直线，超高侧接 20-183。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD N-Kato Track and Structures.xtp / simple-track kato-n-unitrack.json"
+    },
+    {
+      "code": "20-283",
+      "nameZh": "电动转盘 160mm",
+      "nameEn": "Electric Turntable 160mm",
+      "category": "special",
+      "geometry": {
+        "type": "custom",
+        "sourceCode": "20-283",
+        "raw": "电动转盘；转盘桥长 160mm，外径 217mm，10° 一档；36 个连接器（0°/180° 为 160mm 轨端，其余 34 个为 10° 方位接口）",
+        "length": 160,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            1.215,
+            13.892,
+            170.0
+          ],
+          [
+            4.825,
+            27.362,
+            160.0
+          ],
+          [
+            10.718,
+            40.0,
+            150.0
+          ],
+          [
+            18.716,
+            51.423,
+            140.0
+          ],
+          [
+            28.577,
+            61.284,
+            130.0
+          ],
+          [
+            40.0,
+            69.282,
+            120.0
+          ],
+          [
+            52.638,
+            75.175,
+            110.0
+          ],
+          [
+            66.108,
+            78.785,
+            100.0
+          ],
+          [
+            80.0,
+            80.0,
+            90.0
+          ],
+          [
+            93.892,
+            78.785,
+            80.0
+          ],
+          [
+            107.362,
+            75.175,
+            70.0
+          ],
+          [
+            120.0,
+            69.282,
+            60.0
+          ],
+          [
+            131.423,
+            61.284,
+            50.0
+          ],
+          [
+            141.284,
+            51.423,
+            40.0
+          ],
+          [
+            149.282,
+            40.0,
+            30.0
+          ],
+          [
+            155.175,
+            27.362,
+            20.0
+          ],
+          [
+            158.785,
+            13.892,
+            10.0
+          ],
+          [
+            160.0,
+            -0.0,
+            0.0
+          ],
+          [
+            158.785,
+            -13.892,
+            350.0
+          ],
+          [
+            155.175,
+            -27.362,
+            340.0
+          ],
+          [
+            149.282,
+            -40.0,
+            330.0
+          ],
+          [
+            141.284,
+            -51.423,
+            320.0
+          ],
+          [
+            131.423,
+            -61.284,
+            310.0
+          ],
+          [
+            120.0,
+            -69.282,
+            300.0
+          ],
+          [
+            107.362,
+            -75.175,
+            290.0
+          ],
+          [
+            93.892,
+            -78.785,
+            280.0
+          ],
+          [
+            80.0,
+            -80.0,
+            270.0
+          ],
+          [
+            66.108,
+            -78.785,
+            260.0
+          ],
+          [
+            52.638,
+            -75.175,
+            250.0
+          ],
+          [
+            40.0,
+            -69.282,
+            240.0
+          ],
+          [
+            28.577,
+            -61.284,
+            230.0
+          ],
+          [
+            18.716,
+            -51.423,
+            220.0
+          ],
+          [
+            10.718,
+            -40.0,
+            210.0
+          ],
+          [
+            4.825,
+            -27.362,
+            200.0
+          ],
+          [
+            1.215,
+            -13.892,
+            190.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 38500,
+      "priceCny": 1903,
+      "priceBasis": "proxy",
+      "priceNote": "日本代购/跨境价 ¥1,903（wafuu，2026-12 检索），非国内实价；仅作估算",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/turntable",
+      "confidence": "medium",
+      "specNote": "1 台；转盘桥长 160mm、外径 217mm、10° 一档；XTrackCAD 36 个连接器：0°/180° 为 160mm 轨端，其余 34 个为 10° 方位接口（方位半径 80mm）；需配 20-285/286 扩展线轨、20-284 取电件、23-240 扇形库；官方页未标尺寸，尺寸据 XTrackCAD 与零售商规格。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD 20-283（160mm 转盘/36 方位）"
+    },
+    {
+      "code": "23-240",
+      "nameZh": "扇形机关库（3 线）",
+      "nameEn": "3-Stall Roundhouse",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "sourceCode": "23-240",
+        "raw": "3 线扇形机关库；含 3 条 186mm 库内轨，10° 间距；XTrackCAD 中误记为 20-240",
+        "length": 186,
+        "connectors": [
+          [
+            0.0,
+            0.0,
+            180.0
+          ],
+          [
+            -3.768,
+            -43.065,
+            170.0
+          ],
+          [
+            -14.956,
+            -84.821,
+            160.0
+          ]
+        ]
+      },
+      "pack": 1,
+      "priceJpy": 5500,
+      "priceCny": 227,
+      "priceBasis": "jpy-converted",
+      "priceNote": "未查到国内单件实价；按日本官方含税价 ¥5,500（1 件/套）以 1 CNY=24.22 JPY 折算，仅作估算（2026-12-27）",
+      "compat": "KATO Unitrack",
+      "hand": null,
+      "source": "https://unitrack.katomodels.com/products/line_single/turntable",
+      "confidence": "medium",
+      "specNote": "1 套；3 线扇形机关库，含 3 条 186mm 库内轨（与 20-015 同款），10° 间距，可 3/6/9 线扩建；XTrackCAD 误记为 20-240，官方品番为 23-240。",
+      "status": "current",
+      "legacyCode": null,
+      "geometrySource": "XTrackCAD 20-240 (3 Stall Round House)（品番已更正为 23-240）"
+    }
+  ]
+}

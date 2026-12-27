@@ -1,0 +1,712 @@
+{
+  "brand": "Naiba",
+  "brandZh": "奶霸（花果山奶霸 / 奈霸）",
+  "series": "奶霸 N 比例轨道系列（水泥枕裸轨）",
+  "scale": "N",
+  "researchDate": "2026-12-27",
+  "codePolicy": "本文件所有 code（NB-*）均为编辑用描述性编号，非厂家官方型号；厂家未公开型号体系。价格为 2026-12-27 淘宝店铺商品列表快照参考价（人民币，未含运费），会随活动/批次变动。",
+  "summary": "奶霸（店铺常写“奶霸/奈霸”，玩家常称“花果山奶霸/奶爸”）是成都发货的国产 N 比例轨道品牌，主营无整体路基的水泥枕裸轨（code 80 白铜轨、9mm 轨距），并配套道岔、取电轨、可弯轨、上轨器、模拟控制器和多种套装。2023 年已有 N 比例道岔试车视频（当时道岔即将上市、可弯轨在计划中），2025 年介绍视频显示道岔/套装已在售，2026 年玩家实拍已使用可弯轨；截至 2026-12 淘宝店在售 N 比例单品约 15 种、套装约 9 种。价格低是主要卖点（玩家原话“胜在便宜”）：弯轨约 8.5–9 元/根、直轨 7–7.8 元/根、10° 道岔约 70 元、20° X 交叉约 80 元、1m 可弯轨约 13.5 元。关键结论：它不是 KATO/TOMIX 那种带路基的卡扣轨道，而是靠金属连接片插接的裸轨，与 KATO/TOMIX 不能直接锁扣，需过渡轨/垫高/手工对接；取电轨接头按店铺说明只兼容本店控制器，但玩家有接 KATO 控制器的案例（可能改线），证据冲突。轨距与车辆兼容 N 比例；直轨 280/140mm 与 TOMIX 长度相同，弯轨 R350/R390 接近 TOMIX R354/R391 但不相等，道岔为 10°/20° 非 KATO/TOMIX 标准号数，混用后的几何闭合不可保证。数据可信度：长度/半径/价格来自店铺标题快照（中高），道岔精确几何、左右开、车挡缺失等为低/未知。",
+  "sources": [
+    {
+      "title": "淘宝店铺：奶霸火车模型轨道配件（店铺 ID 560790247，默认排序）",
+      "url": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "usedFor": "在售 N 比例商品标题与价格：280/140mm 直轨、R390-30 弯轨、10° 道岔、X 20° 道岔、侧线回正道岔、取电轨、可弯轨、控制器、套装",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝店铺：奶霸火车模型轨道配件（价格升序）",
+      "url": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "usedFor": "价格参考：R350-30 ¥8.5、R390-30 ¥9、140mm ¥7、280mm ¥7.8、1m 可弯轨 ¥13.5、10° 道岔 ¥70、X 20° ¥80、回正道岔 ¥85、补偿轨 ¥15、取电轨 ¥18、控制器 ¥160",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝店铺：奶霸火车模型轨道配件（第 2 页）",
+      "url": "https://world.taobao.com/dianpu/560790247_1.htm",
+      "usedFor": "套装与配件：半通/三线待避线 B18 套装、椭圆升级补充套餐、复线套装、轨道连接片、上轨器",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝店铺：奶霸火车模型轨道配件（店铺首页）",
+      "url": "https://world.taobao.com/dianpu/560790247.htm",
+      "usedFor": "店铺名称、评分、N 比例商品总览（含“奈霸”写法）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "淘宝店铺：酷爱火车模型（店铺 ID 509953455）",
+      "url": "https://world.taobao.com/dianpu/509953455.htm",
+      "usedFor": "同类国产水泥枕裸轨交叉参考：侧线回正道岔 280mm、560mm 单渡线道岔、280mm 直轨、控制器套装；非奶霸官方货源，仅作旁证",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "什么值得买：花果山奶霸N比例火车模型轨道（转 B 站视频，2025-09-03）",
+      "url": "https://post.smzdm.com/zz/p/avvedq8n/",
+      "usedFor": "入门套装含专用取电轨、取电模块焊接、控制器来自韩飞品牌、待避线套装类似 KATO M2 / TOMIX A+B 的布局描述",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "哔哩哔哩：花果山奶霸N比例火车模型轨道（BV1aAhSzpEpx，2025-08-28）",
+      "url": "https://www.bilibili.com/video/BV1aAhSzpEpx",
+      "usedFor": "实拍核对：裸轨无路基、取电轨焊板、椭圆/待避线套装；评论区反馈无道床、金属导电片连接、反复插拔变松、裸轨易变形；视频封面与 55–125s 帧可见成排直轨/弯轨/道岔与 X 交叉",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "哔哩哔哩：因为孩子，我和孩子妈也爱上了火车。（BV1e54y137fz，2023-03-02）",
+      "url": "https://www.bilibili.com/video/BV1e54y137fz",
+      "usedFor": "时间线：2023 年已有奶霸 N 比例道岔试车视频，当时可弯轨“在计划中”",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "哔哩哔哩：相关玩家视频（BV1sc411K7CC）",
+      "url": "https://www.bilibili.com/video/BV1sc411K7CC",
+      "usedFor": "B 站视频页文案/相关推荐中的玩家评价：“谁说n比例火车模型做不到丝滑跑车，奶霸大佬的可弯轨果然n盘必备”",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "哔哩哔哩动态：尾部风压606kPa，发车！（606KPA模型俱乐部，2024-09-30）",
+      "url": "https://www.bilibili.com/opus/982796273816961028",
+      "usedFor": "品牌曝光时间线：动态列出“花果山奶霸：N比例轨道系列”",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "小红书：今天采用奶霸的轨道。",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a35578f000000000803d71c",
+      "usedFor": "玩家实测：390mm 弯轨；取电轨连接的是 KATO 控制器（与店铺“不兼容 T/K 控制器”说法冲突）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "小红书：Z73/6/3、Z74/5/4次……（奈霸品牌二手清单）",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a50ab4a0000000011011455",
+      "usedFor": "二手清单：390-30 弯轨 12 节（30°、半径 390mm）、280mm 直轨 11 节、280mm 接电轨、辅助上轨器板长约 19.8cm（不含轨道）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "小红书：N比例复线T梁交叉高架盘",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a229bff000000003501ce6d",
+      "usedFor": "实拍：采用奶霸可弯轨，并与 TOMIX 混编；“过渡轨”放在桁架桥内",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "小红书：7.20中车北京智汇港沙盘跑车",
+      "url": "https://www.xiaohongshu.com/discovery/item/687e6262000000002400b304",
+      "usedFor": "玩家反馈：不改钩过花果山奈霸家的待避线会直接脱轨；长鸣重联握手钩在爬坡弯道脱钩（属车钩/道岔通过性问题）",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "小红书：手残党第一次尝试N比例微场景制作",
+      "url": "https://www.xiaohongshu.com/discovery/item/67beb68f0000000029009a1c",
+      "usedFor": "玩家反馈：奶霸家铁轨细节不如先锋，但胜在便宜，跑车较顺畅",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "MakerWorld：n比例扇形机车库（2025-10-09）",
+      "url": "https://makerworld.com.cn/zh/models/1654452-nbi-li-shan-xing-ji-che-ku",
+      "usedFor": "高度差异旁证：该 3D 打印件“只兼容奶霸家轨道，因为设计差异高度不够放其他轨道”",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "MakerWorld：HO / OO 火车模型路基轨道及各类转接口",
+      "url": "https://makerworld.com.cn/zh/models/1421437-ho-oo-huo-che-mo-xing-lu-ji-gui-dao-ji-ge-lei-zhua",
+      "usedFor": "旁证：奶霸 HO/OO 路基轨高度约 8mm（与百万城同高）；仅用于区分 HO 与 N 产品，不用于 N 几何",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "KATO USA：Unitrack Catalog（2023-12）",
+      "url": "https://katousa.com/wp-content/uploads/2023/12/Unitrack-Catalog-final.pdf",
+      "usedFor": "背景对照：KATO Unitrack 为整体路基卡扣式轨道、以 R315 为基准曲线；说明奶霸裸轨与 KATO 的结构差异",
+      "accessed": "2026-12-27"
+    }
+  ],
+  "compatibility": {
+    "gauge": "9mm（N 比例 1:160），与 KATO/TOMIX 同轨距；N 比例车辆均可上轨。",
+    "trackForm": "裸轨（水泥枕，无整体路基/道床），code 80 白铜轨；KATO/TOMIX 为带整体路基的卡扣式轨道（Unitrack / Fine Track）。",
+    "joint": "仅靠金属导电片（连接片）插接，非 KATO/TOMIX 的塑料卡扣锁扣；玩家反馈反复插拔会松，需更换连接片。",
+    "height": "无路基，轨面/枕木高度与 KATO/TOMIX 路基轨不同；3D 打印圈反馈只按奶霸高度设计（如扇形机车库只兼容奶霸轨，放其他轨道高度不够）。具体高度差待实测。",
+    "geometry": "直轨 280/140mm 与 TOMIX S280/S140 长度相同；弯轨 R350-30/R390-30 接近 TOMIX R354-30/R391-30 但不相等；道岔为 10°/20° 非 KATO/TOMIX 常见号数，混用后的闭合与对位不可保证。",
+    "power": "取电轨自带焊接触点与引线；店铺明确“线接头兼容本店控制器，不兼容 T、K 控制器”；玩家有接 KATO 控制器的案例（可能为改线/转接）；视频入门套装使用韩飞品牌控制器。",
+    "kato": "不能直接卡接；未发现官方 KATO 转接轨。可手工对接（金属片/焊接）或改装，需垫高调平；软件默认不自动吸附。",
+    "tomix": "不能直接卡接；店铺售 140mm“作为连接 TOMIX 轨道过渡轨使用”的短直轨，说明官方路径是经该短直轨过渡；玩家有“奶霸可弯轨 + TOMIX 混编 + 过渡轨”的实拍案例。",
+    "softwareRecommendation": "把奶霸作为独立接口体系：默认不与 KATO/TOMIX 自动吸附；手动混合时在接缝处提示“非原厂兼容，需过渡轨/垫高/转接电”；140mm 过渡轨单独标记为可接 TOMIX 的桥接件；取电轨/控制器视为独立回路，不默认兼容 KATO/TOMIX 控制器。"
+  },
+  "brandCompat": {
+    "naiba": {
+      "kato": {
+        "ok": false,
+        "note": "奶霸为裸轨 + 金属连接片，KATO 为路基卡扣；不能直接卡接，需手工对接/垫高/转接，默认不自动吸附。"
+      },
+      "tomix": {
+        "ok": false,
+        "note": "奶霸为裸轨，TOMIX 为路基卡扣；店铺 140mm 过渡短直轨用于接 TOMIX，其余需手工混编/过渡，默认不自动吸附。"
+      }
+    }
+  },
+  "pieces": [
+    {
+      "code": "NB-S280",
+      "nameZh": "直轨 280mm",
+      "nameEn": "Straight 280mm (bare track)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 280
+      },
+      "pack": 1,
+      "priceCny": 7.8,
+      "priceNote": "淘宝店铺商品列表快照 ¥7.8（另见 ¥7 活动价）；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "high",
+      "specNote": "店铺标题：“N比例1:160火车模型轨道铁轨 9毫米轨距直轨 280毫米长顺丰”；水泥枕裸轨、无整体路基；玩家二手清单亦见 280mm 直轨。"
+    },
+    {
+      "code": "NB-S140",
+      "nameZh": "直轨 140mm（TOMIX 过渡轨）",
+      "nameEn": "Short straight 140mm (TOMIX transition)",
+      "category": "straight",
+      "geometry": {
+        "type": "straight",
+        "length": 140
+      },
+      "pack": 1,
+      "priceCny": 7,
+      "priceNote": "淘宝店铺商品列表快照 ¥7；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨；店铺定位为连接 TOMIX 的过渡短直轨（具体接口待实测）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例 140毫米短直轨。作为连接TOMIX轨道过渡轨使用 发顺丰”。长度 140mm 明确；是否一端带 TOMIX 卡扣/仅作长度过渡，未获实物证实。"
+    },
+    {
+      "code": "NB-C350-30",
+      "nameZh": "弯轨 R350-30°",
+      "nameEn": "Curve R350-30°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 350,
+        "angle": 30
+      },
+      "pack": 1,
+      "priceCny": 8.5,
+      "priceNote": "淘宝店铺商品列表快照 ¥8.5（另见划线价 ¥9）；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "confidence": "high",
+      "specNote": "店铺标题：“N比例火车模型轨道铁轨350-30弯轨 350毫米弯道半径 每根覆盖30度”；半径按中心线 350mm 记；每根 30°，12 根成整圆。"
+    },
+    {
+      "code": "NB-C390-30",
+      "nameZh": "弯轨 R390-30°",
+      "nameEn": "Curve R390-30°",
+      "category": "curve",
+      "geometry": {
+        "type": "curve",
+        "radius": 390,
+        "angle": 30
+      },
+      "pack": 1,
+      "priceCny": 9,
+      "priceNote": "淘宝店铺商品列表快照 ¥9；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.12321156-tw/default.shop-area.1",
+      "confidence": "high",
+      "specNote": "店铺标题：“N比例火车模型轨道弯轨390-30轨道弯度半径390毫米 一圈12根”；玩家二手清单：“390-30 弯轨12节，孤独30度，半径390mm”。"
+    },
+    {
+      "code": "NB-T10-L",
+      "nameZh": "左开道岔 10°",
+      "nameEn": "Left-hand turnout 10°",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "10° 单开道岔（左开），全长 180mm（店铺标题“长度18厘米”）；岔线角 10°（由店铺“10度单开道岔”及 X 道岔“配合本店10度单开道岔使用”推得）；左右开/岔线曲率/岔心位置未明示",
+        "connectors": [
+          [0, 0, 180],
+          [180, 0, 0],
+          [177.3, -31.25, 350]
+        ],
+        "segments": [
+          ["S", 0, 0, 180, 0],
+          ["S", 0, 0, 177.3, -31.25]
+        ],
+        "routes": [
+          [0, 1],
+          [0, 2]
+        ],
+        "length": 180,
+        "angle": 10,
+        "hand": "left",
+        "approx": true,
+        "note": "近似模型：岔线按 10° 直线、与主线同长 180mm，横向偏移 180×sin10°≈31.25mm。实际道岔通常有导曲线+岔心直线；若按单圆弧 R≈1030mm 估算，终点偏移约 15.7mm。需实测校准。connectors 为屏幕坐标（y 向下，heading 顺时针），左开岔线朝 -y（与 KATO/TOMIX 库翻转后的约定一致）。"
+      },
+      "pack": 1,
+      "priceCny": 70,
+      "priceNote": "淘宝店铺商品列表快照 ¥70；2026-12-27 查询；未注明单件/一对",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）；与 KATO/TOMIX 道岔不通用",
+      "hand": "left",
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "low",
+      "specNote": "店铺标题：“N比例 1:160 火车模型道岔 优秀的跑车道岔 快递顺丰 长度18厘米”。左右开为按行业惯例拆分（店铺标题未写）；左/右两件是否同价、是否都有货待核实。"
+    },
+    {
+      "code": "NB-T10-R",
+      "nameZh": "右开道岔 10°",
+      "nameEn": "Right-hand turnout 10°",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "10° 单开道岔（右开），全长 180mm；岔线角 10°；左右开/岔线曲率/岔心位置未明示",
+        "connectors": [
+          [0, 0, 180],
+          [180, 0, 0],
+          [177.3, 31.25, 10]
+        ],
+        "segments": [
+          ["S", 0, 0, 180, 0],
+          ["S", 0, 0, 177.3, 31.25]
+        ],
+        "routes": [
+          [0, 1],
+          [0, 2]
+        ],
+        "length": 180,
+        "angle": 10,
+        "hand": "right",
+        "approx": true,
+        "note": "NB-T10-L 的镜像；假设与不确定性同左开道岔。connectors 为屏幕坐标（y 向下），右开岔线朝 +y。"
+      },
+      "pack": 1,
+      "priceCny": 70,
+      "priceNote": "淘宝店铺商品列表快照 ¥70；2026-12-27 查询；未注明单件/一对",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）；与 KATO/TOMIX 道岔不通用",
+      "hand": "right",
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "low",
+      "specNote": "与 NB-T10-L 为同一商品页的左右开拆分；几何为镜像近似，待实测。"
+    },
+    {
+      "code": "NB-X20",
+      "nameZh": "X 道岔 20°",
+      "nameEn": "20° X crossing",
+      "category": "crossing",
+      "geometry": {
+        "type": "crossing",
+        "raw": "20° X 交叉（店铺称“X道岔 20度”，配合本店 10° 单开道岔使用）；长度未标明",
+        "connectors": [
+          [-100, -17.63, 190],
+          [100, 17.63, 10],
+          [-100, 17.63, 170],
+          [100, -17.63, 350]
+        ],
+        "segments": [
+          ["S", -100, -17.63, 100, 17.63],
+          ["S", -100, 17.63, 100, -17.63]
+        ],
+        "routes": [
+          [0, 1],
+          [2, 3]
+        ],
+        "length": 200,
+        "angle": 20,
+        "hand": null,
+        "approx": true,
+        "note": "假设为对称 X：两条直线岔线各与轴线成 ±10°（夹角 20°），长度暂取 200mm，端部横向跨距 2×100×tan10°≈35.3mm。若双线间距为 KATO 33mm / TOMIX 37mm，反推长度约 187/210mm。实际长度、是否对称、是否含 0° 直通线均需实测。connectors 为屏幕坐标（y 向下），X 中心在原点。"
+      },
+      "pack": 1,
+      "priceCny": 80,
+      "priceNote": "淘宝店铺商品列表快照 ¥80；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）；需搭配本店 10° 单开道岔使用",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "confidence": "low",
+      "specNote": "店铺标题：“N比例火车模型道岔 X道岔 20度 配合本店10度单开道岔使用。”视频封面与 110–120s 画面可见双线间的 X 交叉与道岔群，但无法从画面量出长度；200mm 为按双线间距反推的编辑假设。"
+    },
+    {
+      "code": "NB-T-RET280",
+      "nameZh": "侧线回正道岔 280mm",
+      "nameEn": "Siding return turnout 280mm",
+      "category": "turnout",
+      "geometry": {
+        "type": "turnout",
+        "raw": "侧线回正道岔，全长 280mm（店铺标题“全长28厘米”）；岔线角度、拓扑、左右开未知",
+        "connectors": [],
+        "length": 280,
+        "angle": null,
+        "hand": null,
+        "approx": true,
+        "note": "不提供端点，避免误导。“侧线回正”推测为把侧线带回与正线平行的道岔（可能含反向曲线）；需实测拓扑（主线是否直线、岔线在出口是否平行、偏移量、左右开）。同类店铺“酷爱火车模型”有“侧线回正道岔 长度280mm”（¥108），可作旁证但非奶霸官方。"
+      },
+      "pack": 1,
+      "priceCny": 85,
+      "priceNote": "淘宝店铺商品列表快照 ¥85；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "low",
+      "specNote": "店铺标题：“奈霸N比例9毫米轨距火车模型道岔 侧线回正道岔 全长28厘米 跑车优”；价格 ¥85。几何拓扑未实测，暂不建模。"
+    },
+    {
+      "code": "NB-CMP10",
+      "nameZh": "10° 道岔回正补偿轨（一对）",
+      "nameEn": "10° turnout return compensation pair",
+      "category": "special",
+      "geometry": {
+        "type": "custom",
+        "raw": "10° 道岔回正补偿：小直轨 + 小弯轨，全长约 100mm（一对）",
+        "approx": true,
+        "note": "用途为 10° 道岔回正/补偿；两件的分别长度、曲线半径、连接方向未知；不提供端点。"
+      },
+      "pack": 2,
+      "priceCny": 15,
+      "priceNote": "淘宝店铺商品列表快照 ¥15/一对；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨（独立接口，金属连接片）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "low",
+      "specNote": "店铺标题：“N比例10度道岔回正 补偿小直轨小弯轨 10厘米长 一对15元”。小直轨与小弯轨各 1 件；具体长度/半径待实测。"
+    },
+    {
+      "code": "NB-FEED280",
+      "nameZh": "取电轨 280mm",
+      "nameEn": "Feeder track 280mm",
+      "category": "special",
+      "geometry": {
+        "type": "straight",
+        "length": 280,
+        "note": "280mm 直轨内集成取电模块/引线；玩家清单称“280mm接电轨”，店铺标题未标长度"
+      },
+      "pack": 1,
+      "priceCny": 18,
+      "priceNote": "淘宝店铺商品列表快照 ¥18；2026-12-27 查询，未含运费",
+      "compat": "仅本店控制器线接头；店铺称不兼容 TOMIX/KATO 控制器",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例取电轨 顺丰发货，线接头兼容本店控制器不兼容T、K控制器”；玩家二手清单：“模型控制器 280mm接电轨”。取电模块为焊在轨上（视频 25s），线接头制式与极性待实测。"
+    },
+    {
+      "code": "NB-FLEX1000",
+      "nameZh": "可弯曲轨 1m（code 80 白铜）",
+      "nameEn": "Flexible track 1m (code 80 nickel silver)",
+      "category": "flex",
+      "geometry": {
+        "type": "custom",
+        "raw": "可弯曲白铜裸轨，code 80，长 1000mm；可自由弯曲/裁剪",
+        "note": "裸轨，无路基；需自备道床或直接铺在板面；与其他品牌裸轨可通过金属片/焊接相接"
+      },
+      "pack": 1,
+      "priceCny": 13.5,
+      "priceNote": "淘宝店铺商品列表快照 ¥13.5；2026-12-27 查询，未含运费",
+      "compat": "可弯裸轨：可与其他品牌裸轨手工对接；不直接卡接 KATO/TOMIX 路基轨",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "high",
+      "specNote": "店铺标题：“N比例1:160火车模型轨道9毫米轨距可随意弯曲白铜轨道1米 发顺丰”；另有“可弯曲轨道9毫米白铜轨道1米code 80”与 150cm 版本。玩家评价可弯轨“n盘必备”。"
+    },
+    {
+      "code": "NB-FLEX1500",
+      "nameZh": "可弯曲轨 1.5m（code 80 白铜）",
+      "nameEn": "Flexible track 1.5m (code 80 nickel silver)",
+      "category": "flex",
+      "geometry": {
+        "type": "custom",
+        "raw": "可弯曲白铜裸轨，code 80，长 1500mm；可自由弯曲/裁剪",
+        "note": "裸轨，无路基；价格未获取"
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "店铺标题可见 150cm 版本，但未获取到明确单价，暂填 null",
+      "compat": "可弯裸轨：可与其他品牌裸轨手工对接；不直接卡接 KATO/TOMIX 路基轨",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "medium",
+      "specNote": "店铺标题：“奈霸N比例1:160 9毫米轨距长度150CM白铜可弯曲code 80模型轨道”。1.5m 版本存在；价格与是否可拼接待核实。"
+    },
+    {
+      "code": "NB-RERAIL",
+      "nameZh": "上轨器（辅助上轨板）",
+      "nameEn": "Rerailer",
+      "category": "special",
+      "geometry": {
+        "type": "custom",
+        "raw": "上轨器/辅助上轨板，玩家清单称长约 198mm（不含轨道），跨轨放置使用",
+        "note": "非轨道件；用于把车辆放回轨道"
+      },
+      "pack": 1,
+      "priceCny": 12,
+      "priceNote": "淘宝店铺商品列表快照 ¥12；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨用；可跨在轨道上使用",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.12321156-tw/default.shop-area.1",
+      "confidence": "medium",
+      "specNote": "店铺标题：“奈霸N比例 9毫米轨距火车模型上轨器”（¥12）；玩家二手清单：“辅助上轨器板 长度约19.8cm（不含轨道）”；套装“带控制器 送上轨器”。两者是否同一件待核实。"
+    },
+    {
+      "code": "NB-JOINER",
+      "nameZh": "轨道连接片",
+      "nameEn": "Rail joiner (metal conductive clip)",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "金属轨道连接片（导电片），1 片；店铺称亦适用于 PIKO 1:87 轨道",
+        "note": "奶霸轨道仅靠此类金属片插接导电，无塑料锁扣"
+      },
+      "pack": 1,
+      "priceCny": 1,
+      "priceNote": "淘宝店铺商品列表快照 ¥1/片；2026-12-27 查询，未含运费",
+      "compat": "奶霸 N 裸轨；店铺称也适用于 PIKO 1:87（待核实）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247_1.htm",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例 火车模型轨道连接片 1:160 同样适用于PiKO 1:87轨道 顺丰”（¥1）；B 站评论：“仅靠金属导电片链接，经过反复插拔会变松，需经常更换”。“适用 PIKO 1:87”与常规 code 80/code 100 截面不同，待核实。"
+    },
+    {
+      "code": "NB-CTRL",
+      "nameZh": "模拟控制器套装",
+      "nameEn": "Analog controller set",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "N 比例模拟控制器套装（电源 + 控制器，非轨道）",
+        "note": "店铺称取电轨线接头兼容本店控制器；视频入门套装使用韩飞品牌控制器，可能为同款/外采"
+      },
+      "pack": 1,
+      "priceCny": 160,
+      "priceNote": "淘宝店铺商品列表快照 ¥160；2026-12-27 查询，未含运费",
+      "compat": "本店取电轨（线接头专用）；不兼容 TOMIX/KATO 控制器接口（店铺说明）",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.11804641-tw.filter.5&sort=price-asc",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例火车模型模拟控制器 套装 发顺丰”（¥160）；什么值得买视频：“控制器来自韩飞品牌”，“取电模块采用焊接方式”。是否含电源适配器、输出规格待核实。"
+    },
+    {
+      "code": "NB-SET-OVAL350",
+      "nameZh": "椭圆套装 R350",
+      "nameEn": "Oval set R350",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "椭圆套装（半径 350mm 弯轨），店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 137,
+      "priceNote": "淘宝店铺商品列表快照 ¥137（促销价）；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.12321156-tw/default.shop-area.1",
+      "confidence": "medium",
+      "specNote": "店铺标题：“特价】奈霸N比例 1:160 火车模型轨道椭圆套装 350毫米半径发顺丰”。内容/是否含控制器待核实。"
+    },
+    {
+      "code": "NB-SET-OVAL390",
+      "nameZh": "椭圆套装 R390",
+      "nameEn": "Oval set R390",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "椭圆套装（半径 390mm 弯轨），店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 248,
+      "priceNote": "淘宝店铺商品列表快照 ¥248；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.12321156-tw/default.shop-area.1",
+      "confidence": "medium",
+      "specNote": "店铺标题：“奈霸 特价N比例1:160火车模型轨道椭圆形套装390毫米弯道半径”；玩家二手清单见 12 节 390-30 弯轨 + 11 节 280mm 直轨，可能为同类大椭圆。"
+    },
+    {
+      "code": "NB-SET-LOOP350",
+      "nameZh": "待避线套装 R350",
+      "nameEn": "Passing-loop set R350",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "待避线套装（半径 350mm 弯轨 + 道岔），店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 425,
+      "priceNote": "淘宝店铺商品列表快照促销价 ¥425（划线价约 ¥600）；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247_1.htm",
+      "confidence": "medium",
+      "specNote": "店铺标题：“奈霸N比例火车模型轨道套装 350毫米半径 待避线套装 发顺丰”；什么值得买视频称其含道岔基本套装类似 KATO M2 / TOMIX A+B。"
+    },
+    {
+      "code": "NB-SET-LOOP-CTRL",
+      "nameZh": "待避线椭圆套装（带控制器、上轨器）",
+      "nameEn": "Passing-loop oval set with controller and rerailer",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "待避线椭圆套装：含控制器与上轨器，店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 436,
+      "priceNote": "淘宝店铺商品列表快照 ¥436；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统 + 本店控制器",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例 1:160 待避线椭圆套装 带控制器 送上轨器”；视频演示的入门布局与“待避线”形态。"
+    },
+    {
+      "code": "NB-SET-HALFLOOP-B18",
+      "nameZh": "半通待避线套装 B18",
+      "nameEn": "Half-through passing-loop set B18",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "半通待避线轨道套装，B18 白铜轨道；店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 500,
+      "priceNote": "淘宝店铺商品列表快照 ¥500；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247_1.htm",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例1:160火车模型半通待避线轨道套装 B18白铜轨道 不生锈”；“半通”与“B18”含义未核实。"
+    },
+    {
+      "code": "NB-SET-3LINE-B18",
+      "nameZh": "三线待避线套装 B18",
+      "nameEn": "Three-track passing-loop set B18",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "三线待避线轨道套装，B18 白铜轨道；店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 600,
+      "priceNote": "淘宝店铺商品列表快照 ¥600；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例火车模型轨道套装三线待避线B18白铜轨道 不生锈”（¥600）。"
+    },
+    {
+      "code": "NB-SET-DOUBLE",
+      "nameZh": "复线套装",
+      "nameEn": "Double-track set",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "复线套装，9mm 轨距 1:160；店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": null,
+      "priceNote": "快照中“奈霸N比例轨道复线套装 9毫米轨距 1:160”与 ¥600/¥425 相邻混排，无法确认单价，暂填 null",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?spm=a21wu.12321156-tw/default.shop-area.1",
+      "confidence": "low",
+      "specNote": "店铺标题：“奈霸N比例轨道复线套装 9毫米轨距 1:160”；内容与价格待核实。"
+    },
+    {
+      "code": "NB-SET-PARK",
+      "nameZh": "停车线补充包（三线/四线）",
+      "nameEn": "Parking-track expansion pack (3/4 tracks)",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "停车线补充包，三线、四线两种规格，用于升级本店 N 比例轨道套装；店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 300,
+      "priceNote": "淘宝店铺商品列表快照 ¥300；2026-12-27 查询；可能为单规格或起价",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247.htm?sort=default",
+      "confidence": "medium",
+      "specNote": "店铺标题：“N比例 停车线补充包 三线、四线 用于升级本店各种N比例轨道套装”（¥300）。三线/四线可能为选项。"
+    },
+    {
+      "code": "NB-SET-UPGRADE",
+      "nameZh": "椭圆套装升级待避线补充包",
+      "nameEn": "Oval-to-passing-loop upgrade pack",
+      "category": "accessory",
+      "geometry": {
+        "type": "custom",
+        "raw": "椭圆套装升级待避线补充套餐，9mm 轨距 1:160；店铺未列完整内容",
+        "note": "套装为多件组合，不提供单件端点"
+      },
+      "pack": 1,
+      "priceCny": 180,
+      "priceNote": "淘宝店铺商品列表快照 ¥180；2026-12-27 查询；内容未获取",
+      "compat": "奶霸 N 裸轨系统",
+      "hand": null,
+      "source": "https://world.taobao.com/dianpu/560790247_1.htm",
+      "confidence": "medium",
+      "specNote": "店铺标题：“奈霸 N比例1:160。9毫米轨距 椭圆套装 升级待避线 补充套餐”（¥180）；用于把椭圆套装升级为待避线。"
+    }
+  ],
+  "calibrationFields": [
+    {
+      "piece": "NB-T10-L / NB-T10-R",
+      "field": "主线总长、岔心位置、导曲线半径/长度、岔线末端坐标与角度、左右开是否都有、是否自锁/自动供电",
+      "why": "当前按“10° 直线岔线、180mm、横向偏移 31.25mm”近似；实际道岔通常有导曲线 + 岔心直线，若按单圆弧 R≈1030mm 估算，终点偏移约 15.7mm。"
+    },
+    {
+      "piece": "NB-X20",
+      "field": "实际长度、两条岔线是否对称 ±10°、是否含 0° 直通线、端部坐标、与 10° 道岔组合时的闭合方式",
+      "why": "当前按长 200mm、对称 ±10°、端部跨距 35.3mm 假设；若双线间距 33/37mm，长度应约 187/210mm。"
+    },
+    {
+      "piece": "NB-T-RET280",
+      "field": "拓扑（主线/岔线走向）、岔线角度、是否含反向曲线、出口偏移、左右开",
+      "why": "店铺只给“侧线回正道岔 全长28厘米”，无法判断如何与 10° 道岔/弯轨组成待避线。"
+    },
+    {
+      "piece": "NB-CMP10",
+      "field": "小直轨与小弯轨的分别长度、曲线半径/角度、连接方向",
+      "why": "店铺只给“10厘米长 一对15元”，用途与配合方式需实测。"
+    },
+    {
+      "piece": "NB-S140",
+      "field": "哪一端可接 TOMIX、是塑料卡扣还是仅长度过渡、是否伴随高度台阶",
+      "why": "店铺标题称“作为连接TOMIX轨道过渡轨使用”，但未说明结构；这是混用 TOMIX 的关键件。"
+    },
+    {
+      "piece": "NB-FEED280 / NB-CTRL",
+      "field": "取电轨长度与线接头制式、极性、是否裸线；控制器输出电压/电流；与 KATO 控制器的实际接法",
+      "why": "店铺称线接头“不兼容 T、K 控制器”，但玩家有接 KATO 控制器的案例；需实测是改线、转接还是批次差异。"
+    },
+    {
+      "piece": "全线",
+      "field": "轨面高度、枕木厚度、路基/轨枕宽度、双线中心距、金属连接片截面（code 80/100）",
+      "why": "决定与 KATO/TOMIX 混用时的垫高、对接与几何闭合；3D 打印圈已反馈高度差异。"
+    },
+    {
+      "piece": "NB-T10-* / NB-X20 / NB-T-RET280",
+      "field": "道岔是否 power-routing（岔心供电切换）、是否带弹簧/手动扳道、可否加装电机",
+      "why": "影响软件中的电控/分区与布线建议。"
+    },
+    {
+      "piece": "全部套装",
+      "field": "每套的完整件数、直轨/弯轨长度与数量、是否含控制器/取电轨/上轨器、三线/四线/半通的准确含义",
+      "why": "店铺列表只给标题和价格；影响套装 BOM 与成本估算。"
+    }
+  ],
+  "openGaps": [
+    "未发现奶霸 N 比例车挡/止冲挡/脱钩器/高架/桥梁/路基轨（在售列表与搜索均未见）；如需车挡，暂需借用 KATO/TOMIX 或 3D 打印。",
+    "厂家未公开官方型号；本文件 code 均为编辑用编号。",
+    "10° 道岔的左右开规格未在标题明示；当前按左/右各一件拆分，价格按 ¥70/件记录，待核实。",
+    "“奈霸”与“奶霸”在店铺标题中混用；玩家还写作“奶爸”。是否为同一品牌/同一厂家，未获官方说明。",
+    "同类店铺“酷爱火车模型”的 280mm 侧线回正道岔、560mm 单渡线等产品形态与奶霸高度相似，可能同源/代工，但未证实；未将其商品计入奶霸清单。",
+    "套装内容、B18/半通等命名含义未核实。",
+    "取电轨接 KATO 控制器：店铺说明与玩家实测冲突，原因未证实。"
+  ]
+}

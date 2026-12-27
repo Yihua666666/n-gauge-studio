@@ -1,0 +1,23 @@
+{
+  "name": "n-gauge-studio",
+  "productName": "N轨绘",
+  "version": "1.2.1",
+  "description": "N轨绘 · N 比例铁路沙盘设计器（KATO / TOMIX / 长鸣 / 奶霸 轨道库，离线桌面版）",
+  "main": "electron/main.js",
+  "author": "Yih亦华",
+  "copyright": "版权所有：Yih亦华",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "start": "electron .",
+    "package": "node scripts/package.mjs",
+    "test": "node tests/run-tests.js",
+    "test:e2e": "node tests/e2e.js"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.8.2",
+    "playwright-core": "1.66.1"
+  }
+}

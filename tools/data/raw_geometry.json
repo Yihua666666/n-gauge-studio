@@ -1,0 +1,10603 @@
+{
+ "kato": [
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-000",
+   "name_en": "Straight 9.75 248mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-010",
+   "name_en": "Straight 7 5/16 186mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-020",
+   "name_en": "Straight 4 7/8 124mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-030",
+   "name_en": "Straight 2 1/2 64mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     64.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     64.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-040",
+   "name_en": "Straight 2 7/16 62mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-091A",
+   "name_en": "Straight 1 3/4 45-5mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     45.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     45.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-091B",
+   "name_en": "Straight 1 1/8 29mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     29.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     29.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-092A",
+   "name_en": "Straight 1 1/2 38mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     38.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     38.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-092B",
+   "name_en": "Straight 1 5/16 33mm",
+   "section": "Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     33.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     33.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-021",
+   "name_en": "Road Crossing 124mm",
+   "section": "Special Tracks",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-032",
+   "name_en": "Mag Uncoupler 64mm",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     64.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     64.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-041",
+   "name_en": "Feeder Track 62mm",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-045",
+   "name_en": "Snap Tk. Conv. Tk. 62mm",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-050",
+   "name_en": "78-108mm Adjustable",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     78.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     78.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-605-1",
+   "name_en": "3-Color Signal 4 7/8 124mm",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-015",
+   "name_en": "Ash Pit Track 7 5/16 186mm",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-016",
+   "name_en": "Open Pit Track 7 5/16 186mm",
+   "section": "Special Tracks",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-176",
+   "name_en": "Curve 4.625R 117mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     82.731,
+     34.269,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     117.0,
+     117.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-174",
+   "name_en": "Curve 5.905R 150mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     106.066,
+     43.934,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     150.0,
+     150.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-172",
+   "name_en": "Curve 7.204R 183mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     129.401,
+     53.599,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     183.0,
+     183.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-170",
+   "name_en": "Curve 8.56R 216mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     152.735,
+     63.265,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     216.0,
+     216.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-171",
+   "name_en": "Curve 8.56R 216mm 15d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     55.905,
+     7.36,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     216.0,
+     216.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-100",
+   "name_en": "Curve 9.75R 249mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     176.07,
+     72.93,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     249.0,
+     249.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-101",
+   "name_en": "Curve 9.75R 249mm 15d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     64.446,
+     8.484,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     249.0,
+     249.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-110",
+   "name_en": "Curve 11R 282mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     199.404,
+     82.596,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     282.0,
+     282.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-111",
+   "name_en": "Curve 11R 282mm 15d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.987,
+     9.609,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     282.0,
+     282.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-120",
+   "name_en": "Curve 12.375R 315mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     222.739,
+     92.261,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-121",
+   "name_en": "Curve 12.375R 315mm 15d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     81.528,
+     10.733,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-132",
+   "name_en": "Curve 13.75R 348mm 45d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     246.073,
+     101.927,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     348.0,
+     348.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-130",
+   "name_en": "Curve 13.75R 348mm 30d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     174.0,
+     46.623,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     348.0,
+     348.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-140",
+   "name_en": "Curve 15R 381mm 30d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     190.5,
+     51.044,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     381.0,
+     381.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-160",
+   "name_en": "Curve 19R 481mm 15d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.492,
+     16.39,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     481.0,
+     481.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-150",
+   "name_en": "Curve 28.25R 718mm 15d",
+   "section": "Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     185.832,
+     24.465,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     718.0,
+     718.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-033",
+   "name_en": "Bumper A 2 1/2 64mm",
+   "section": "Bumper",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-034",
+   "name_en": "Bumper B 2 1/2 64mm",
+   "section": "Bumper",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-035",
+   "name_en": "Bumper C 2",
+   "section": "Bumper",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     34.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-063",
+   "name_en": "Buffer Track A 66mm",
+   "section": "Bumper",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     55.88,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-064",
+   "name_en": "Buffer Track C 66mm",
+   "section": "Bumper",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     55.88,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-240",
+   "name_en": "Turnout 150-R",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ],
+    [
+     106.066,
+     43.934,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     150.0,
+     150.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-241",
+   "name_en": "Turnout 150-L",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ],
+    [
+     106.066,
+     -43.934,
+     315.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -150.0,
+     150.0,
+     90.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-220",
+   "name_en": "Turnout 4-L",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     126.0,
+     0.0,
+     0.0
+    ],
+    [
+     124.0,
+     -16.325,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     126.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -479.095,
+     479.095,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "S60L",
+   "name_en": "S60L{w/4L Turnout}",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     60.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-221",
+   "name_en": "Turnout 4-R",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     126.0,
+     0.0,
+     0.0
+    ],
+    [
+     124.0,
+     16.325,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     126.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     479.095,
+     479.095,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "S60R",
+   "name_en": "S60R{w/4R Turnout}",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     60.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     60.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-222",
+   "name_en": "Turnout 2-WYE",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     -16.325,
+     345.0
+    ],
+    [
+     124.0,
+     16.325,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -479.095,
+     479.095,
+     90.0,
+     -15.0
+    ],
+    [
+     "A",
+     0.0,
+     479.095,
+     479.095,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-202",
+   "name_en": "Turnout 6-L",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     186.0,
+     -24.487,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -718.007,
+     718.007,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-203",
+   "name_en": "Turnout 6-R",
+   "section": "Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     186.0,
+     24.487,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     718.007,
+     718.007,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-210",
+   "name_en": "Double Crossover",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     310.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     310.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     16.053,
+     0.0
+    ],
+    [
+     "S",
+     16.053,
+     0.0,
+     293.497,
+     0.0
+    ],
+    [
+     "S",
+     293.497,
+     0.0,
+     310.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     16.053,
+     33.0
+    ],
+    [
+     "S",
+     16.053,
+     33.0,
+     293.497,
+     33.0
+    ],
+    [
+     "S",
+     293.497,
+     33.0,
+     310.0,
+     33.0
+    ],
+    [
+     "A",
+     16.027,
+     583.184,
+     583.184,
+     282.883,
+     -12.88
+    ],
+    [
+     "S",
+     146.05,
+     14.681,
+     163.525,
+     18.669
+    ],
+    [
+     "A",
+     292.024,
+     -550.189,
+     583.184,
+     102.729,
+     -12.874
+    ],
+    [
+     "A",
+     17.551,
+     -550.189,
+     583.184,
+     90.147,
+     -12.876
+    ],
+    [
+     "S",
+     146.05,
+     18.669,
+     163.525,
+     14.681
+    ],
+    [
+     "A",
+     293.548,
+     583.184,
+     583.184,
+     269.995,
+     -12.878
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-230",
+   "name_en": "Dbl Trk Single Crossover (left) 9.75 248mm",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -33.0,
+     180.0
+    ],
+    [
+     248.0,
+     -33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     15.679,
+     0.0
+    ],
+    [
+     "S",
+     15.679,
+     0.0,
+     248.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     -33.0,
+     232.321,
+     -33.0
+    ],
+    [
+     "S",
+     232.321,
+     -33.0,
+     248.0,
+     -33.0
+    ],
+    [
+     "A",
+     15.68,
+     -361.358,
+     361.358,
+     90.0,
+     -16.011
+    ],
+    [
+     "S",
+     115.351,
+     -14.018,
+     132.649,
+     -18.982
+    ],
+    [
+     "A",
+     232.321,
+     328.358,
+     361.358,
+     270.0,
+     -16.011
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-231",
+   "name_en": "Dbl Trk Single Crossover (Right) 9.75 248mm",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -33.0,
+     180.0
+    ],
+    [
+     248.0,
+     -33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     232.321,
+     0.0
+    ],
+    [
+     "S",
+     232.321,
+     0.0,
+     248.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     -33.0,
+     15.679,
+     -33.0
+    ],
+    [
+     "S",
+     15.679,
+     -33.0,
+     248.0,
+     -33.0
+    ],
+    [
+     "A",
+     15.678,
+     328.359,
+     361.359,
+     286.011,
+     -16.011
+    ],
+    [
+     "S",
+     115.351,
+     -18.982,
+     132.649,
+     -14.018
+    ],
+    [
+     "A",
+     232.322,
+     -361.359,
+     361.359,
+     106.011,
+     -16.011
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-301",
+   "name_en": "Crossing 15d X15R",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -24.487,
+     195.0
+    ],
+    [
+     186.0,
+     24.487,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     -24.487,
+     186.0,
+     24.487
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-300",
+   "name_en": "Crossing 15d X15L",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     24.487,
+     165.0
+    ],
+    [
+     186.0,
+     -24.487,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     24.487,
+     186.0,
+     -24.487
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-320",
+   "name_en": "Crossing 90d w/S45.5",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ],
+    [
+     62.0,
+     -62.0,
+     270.0
+    ],
+    [
+     62.0,
+     62.0,
+     90.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ],
+    [
+     "S",
+     62.0,
+     -62.0,
+     62.0,
+     62.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-320 (Crossing 90d w/o S45.5)",
+   "name_en": "Crossing 90d w/o S45.5",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     33.0,
+     0.0,
+     0.0
+    ],
+    [
+     16.5,
+     -16.5,
+     270.0
+    ],
+    [
+     16.5,
+     16.5,
+     90.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     33.0,
+     0.0
+    ],
+    [
+     "S",
+     16.5,
+     -16.5,
+     16.5,
+     16.51
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "S45.5",
+   "name_en": "S45.5 (incl w/20-320)",
+   "section": "Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     45.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     45.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-400",
+   "name_en": "Viaduct Straight 9.75 248mm",
+   "section": "Viaducts Single Straights",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-410",
+   "name_en": "Viaduct Straight 7.312 186mm",
+   "section": "Viaducts Single Straights",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-420",
+   "name_en": "Viaduct Straight 4.875 124mm",
+   "section": "Viaducts Single Straights",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-421",
+   "name_en": "Viaduct Straight(Platform) 4.875 124mm",
+   "section": "Viaducts Single Straights",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-440",
+   "name_en": "Viaduct Straight 2.4375 62mm",
+   "section": "Viaducts Single Straights",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-505",
+   "name_en": "Viaduct Curve 9.75R 249mm 45d Curve",
+   "section": "Viaducts Single Curves",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     176.07,
+     72.93,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     249.0,
+     249.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-510",
+   "name_en": "Viaduct Curve 11R 282mm 45d",
+   "section": "Viaducts Single Curves",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     199.404,
+     82.596,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     282.0,
+     282.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-520",
+   "name_en": "Viaduct Curve 12.375R 315mm 45d",
+   "section": "Viaducts Single Curves",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     222.739,
+     92.261,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-530",
+   "name_en": "Viaduct Curve 13.75R 348mm 45d",
+   "section": "Viaducts Single Curves",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     246.073,
+     101.927,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     348.0,
+     348.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-531",
+   "name_en": "Viaduct Curve 13.75R 348mm 30d",
+   "section": "Viaducts Single Curves",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     174.0,
+     46.623,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     348.0,
+     348.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-540",
+   "name_en": "Viaduct Curve 15R 381mm 30d",
+   "section": "Viaducts Single Curves",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     190.5,
+     51.044,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     381.0,
+     381.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-401",
+   "name_en": "Double Viaduct Straight 9.75 248mm",
+   "section": "Viaducts Double Straights",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     248.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     248.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-411",
+   "name_en": "Double Viaduct Straight 7 5/16 186mm",
+   "section": "Viaducts Double Straights",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     186.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     186.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-422",
+   "name_en": "Double Viaduct Straight 4.875 124mm",
+   "section": "Viaducts Double Straights",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     124.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     124.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-544",
+   "name_en": "CS Dbl Trk SupElev Viaduct Curve 16.3,15R 414/381mm 45d",
+   "section": "Viaducts Conc Ties Double Curves",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     269.408,
+     111.592,
+     45.0
+    ],
+    [
+     0.0,
+     -33.0,
+     180.0
+    ],
+    [
+     292.742,
+     88.258,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     381.0,
+     381.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     381.0,
+     414.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-545 Right",
+   "name_en": "CS Dbl Trk SupElev Viaduct Easement Curve (R) Appr 16.3/15R 414/381mm 22.5d",
+   "section": "Viaducts Conc Ties Double Curves",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.431,
+     31.514,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     145.802,
+     62.002,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-545 Left",
+   "name_en": "CS Dbl Trk SupElev Viaduct Easement Curve (L) Appr 16.3/15R 414/381mm 22.5d",
+   "section": "Viaducts Conc Ties Double Curves",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.431,
+     31.514,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     145.802,
+     62.002,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-004",
+   "name_en": "Dbl Trk Conc Ties Straight 9.75 248mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     248.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     248.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-012",
+   "name_en": "Dbl Trk Conc Ties Straight 7 5/16 186mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     186.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     186.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-023",
+   "name_en": "Dbl Trk Conc Ties Straight 4 7/8 124mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     124.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     124.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-042",
+   "name_en": "Dbl Trk Conc Ties Straight 2 7/16 62mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     62.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     62.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20.043",
+   "name_en": "Dbl Trk Conc Ties Feeder Track 62mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     62.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     62.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-051 Left",
+   "name_en": "Dbl Trk Conc Ties Widening Section 310mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     310.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -33.0,
+     180.0
+    ],
+    [
+     310.0,
+     -66.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     310.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     -33.0,
+     24.9,
+     -33.0
+    ],
+    [
+     "A",
+     24.9,
+     -480.0,
+     447.0,
+     90.0,
+     -10.5
+    ],
+    [
+     "S",
+     106.36,
+     -40.485,
+     203.64,
+     -58.515
+    ],
+    [
+     "A",
+     285.1,
+     381.0,
+     447.0,
+     270.0,
+     -10.5
+    ],
+    [
+     "S",
+     285.1,
+     -66.0,
+     310.0,
+     -66.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-052 Right",
+   "name_en": "Dbl Trk Conc Tie Widening Section 310mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     310.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     310.0,
+     66.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     310.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     24.9,
+     33.0
+    ],
+    [
+     "A",
+     24.9,
+     480.0,
+     447.0,
+     280.5,
+     -10.5
+    ],
+    [
+     "S",
+     106.36,
+     40.485,
+     203.64,
+     58.515
+    ],
+    [
+     "A",
+     285.1,
+     -381.0,
+     447.0,
+     100.5,
+     -10.5
+    ],
+    [
+     "S",
+     285.1,
+     66.0,
+     310.0,
+     66.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-181",
+   "name_en": "Dbl Trk Conc Ties SupElev Curve 16.3/15R 414/381mm 45d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     292.742,
+     121.258,
+     45.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     269.408,
+     144.592,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-182 Right",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve (R) Appr 16.3/15R 414/381mm 22.5d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.431,
+     31.514,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     145.802,
+     62.002,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-182 Left",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve (L) Appr 16.3/15R 414/381mm 22.5d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.431,
+     31.514,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     145.802,
+     62.002,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-183",
+   "name_en": "Dbl Trk Conc Ties SupElev Curve 12.375/11R 315/282mm 45d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     222.739,
+     92.261,
+     45.0
+    ],
+    [
+     199.404,
+     115.596,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     315.0,
+     282.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-184 Right",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve 12.375/11R 315/282mm 22.5d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     120.545,
+     23.978,
+     22.5
+    ],
+    [
+     107.917,
+     54.466,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     315.0,
+     282.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-184 Left",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve 12.375/11R 315/282mm 22.5d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     120.545,
+     23.978,
+     22.5
+    ],
+    [
+     107.917,
+     54.466,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     315.0,
+     282.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-185",
+   "name_en": "Dbl Trk Conc Ties SupElev Curve 18.875/17.625R 480/447mm 45d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     339.411,
+     140.589,
+     45.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     316.077,
+     163.923,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     480.0,
+     480.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     480.0,
+     447.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-186 Right",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve (R) Appr 18.875/17.625R 480/447mm 22.5d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     183.688,
+     36.538,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     171.06,
+     67.026,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     480.0,
+     480.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     480.0,
+     447.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-186 Left",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve (L) Appr 18.875/17.625R 480/447mm 22.5d",
+   "section": "Conc Ties SupElev Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     183.688,
+     36.538,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     171.06,
+     67.026,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     480.0,
+     480.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     480.0,
+     447.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-006",
+   "name_en": "Dbl Trk Conc Ties Straight 9.75 248mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     248.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     248.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-014",
+   "name_en": "Dbl Trk Conc Ties Straight 7 5/16 186mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     186.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     186.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-025",
+   "name_en": "Dbl Trk Conc Ties Straight 4 7/8 124mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     124.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     124.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-044",
+   "name_en": "Dbl Trk Conc Ties Straight 2 7/16 62mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     62.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     62.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20.049",
+   "name_en": "Dbl Trk Conc Ties Feeder Track 62mm",
+   "section": "Conc Ties Double Straights",
+   "category_hint": "straight",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     62.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     62.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-187",
+   "name_en": "Dbl Trk Conc Ties SupElev Curve 16.3/15R 414/381mm 45d",
+   "section": "Conc Ties Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     292.742,
+     121.258,
+     45.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     269.408,
+     144.592,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-188 Right",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve (R) Appr 16.3/15R 414/381mm 22.5d",
+   "section": "Conc Ties Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.431,
+     31.514,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     145.802,
+     62.002,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-188 Left",
+   "name_en": "Dbl Trk Conc Ties SupElev Easement Curve (L) Appr 16.3/15R 414/381mm 22.5d",
+   "section": "Conc Ties Double Curves",
+   "category_hint": "curve",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.431,
+     31.514,
+     22.5
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     145.802,
+     62.002,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     414.0,
+     414.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     414.0,
+     381.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-875",
+   "name_en": "PC Ties Straight Trk 9.75 248mm",
+   "section": "Conc Ties Single Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-007",
+   "name_en": "PC Ties Straight Trk 9.75 248mm",
+   "section": "PC Ties Single Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-017",
+   "name_en": "PC Ties Straight Trk 7.312 186mm",
+   "section": "PC Ties Single Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-028",
+   "name_en": "PC Ties Straight Trk 4.875 124mm",
+   "section": "PC Ties Single Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-038",
+   "name_en": "PC Ties Straight Trk 2.5 64mm",
+   "section": "PC Ties Single Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     64.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     64.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-054",
+   "name_en": "PC Ties Straight Trk 2.438 62mm",
+   "section": "PC Ties Single Straight",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-055",
+   "name_en": "PC Ties Feeder Track 62mm",
+   "section": "PC Ties Single Feature",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-066",
+   "name_en": "PC Ties Bumper A 62mm",
+   "section": "PC Ties Single Feature",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-067",
+   "name_en": "PC Ties Bumper B 62mm",
+   "section": "PC Ties Single Feature",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     62.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-058",
+   "name_en": "PC Ties 78-108mm Adjustable",
+   "section": "PC Ties Single Feature",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     78.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     78.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-114",
+   "name_en": "PC Ties Curve 11R 282mm 45d",
+   "section": "PC Ties Single Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     199.404,
+     82.596,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     282.0,
+     282.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-124",
+   "name_en": "PC Ties Curve 12.375R 315mm 45d",
+   "section": "PC Ties Single Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     222.739,
+     92.261,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     315.0,
+     315.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-135",
+   "name_en": "PC Ties Curve 13.7R 348mm 45d",
+   "section": "PC Ties Single Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     246.073,
+     101.927,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     348.0,
+     348.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-152",
+   "name_en": "PC Ties Curve 28.25R 718mm 15d",
+   "section": "PC Ties Single Curved",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     185.832,
+     24.465,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.076,
+     718.0,
+     718.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-214",
+   "name_en": "PC Ties Turnout 6-L",
+   "section": "PC Ties Single Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     186.0,
+     -24.487,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -718.007,
+     718.007,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-215",
+   "name_en": "PC Ties Turnout 6-R",
+   "section": "PC Ties Single Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     186.0,
+     24.487,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     718.007,
+     718.007,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-435/6/7/8/9",
+   "name_en": "Dbl. Track Truss Bridge 9.75 248mm",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     248.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     248.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-430/1/2/3/4",
+   "name_en": "Single Track Truss Bridge 9.75 248mm",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     248.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     248.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-450/1/2/3/4",
+   "name_en": "Single Track Plate Grider Bridge 7 5/16 186mm",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-455/6/7/8",
+   "name_en": "Double Track Plate Grider Bridge 7 5/16 186mm",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     186.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     33.0,
+     180.0
+    ],
+    [
+     186.0,
+     33.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     33.0,
+     186.0,
+     33.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-460/1/2/3/4",
+   "name_en": "Deck Plate Grider Bridge 4 7/8 124mm",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     124.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-465/6/7/8",
+   "name_en": "Curve Deck Plate Grider Bridge 17 5/8 448mm 15d",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     115.951,
+     15.265,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     448.0,
+     448.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-470/1/2/3",
+   "name_en": "Curve Deck Plate Grider Bridge 481mm 15d",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     124.492,
+     16.39,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     481.0,
+     481.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-823",
+   "name_en": "Curve Iron Bridge Set 448mm 60d(Green)",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     387.979,
+     224.0,
+     60.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     448.0,
+     448.0,
+     330.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-824",
+   "name_en": "Curve Iron Bridge Set 481mm 60d(Red)",
+   "section": "Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     416.558,
+     240.5,
+     60.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     481.0,
+     481.0,
+     330.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-240 (3 Stall Round House)",
+   "name_en": "3 Stall Round House",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     -3.768,
+     43.065,
+     190.0
+    ],
+    [
+     -14.956,
+     84.821,
+     200.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     186.0,
+     0.0
+    ],
+    [
+     "S",
+     -3.768,
+     43.065,
+     179.407,
+     75.363
+    ],
+    [
+     "S",
+     -14.956,
+     84.821,
+     159.827,
+     148.437
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-285",
+   "name_en": "139.5mm Straight Extension Line",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     139.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     139.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-286L",
+   "name_en": "Curve (L) Extension Line",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     141.463,
+     10.566,
+     10.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     23.762,
+     0.0
+    ],
+    [
+     "A",
+     23.762,
+     660.4,
+     660.4,
+     280.0,
+     -10.0
+    ],
+    [
+     "S",
+     138.439,
+     10.033,
+     141.463,
+     10.566
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-286R",
+   "name_en": "Curve (R) Extension Line",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     141.463,
+     -10.566,
+     350.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     23.762,
+     0.0
+    ],
+    [
+     "A",
+     23.762,
+     -660.4,
+     660.4,
+     90.0,
+     -10.0
+    ],
+    [
+     "S",
+     138.439,
+     -10.033,
+     141.463,
+     -10.566
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "381-10",
+   "name_en": "Curve 15R 381mm 10d",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     66.16,
+     5.788,
+     10.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     381.0,
+     381.0,
+     280.0,
+     -10.0
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-283A",
+   "name_en": "Track Turntable Section",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     28.5,
+     0.0,
+     0.0
+    ],
+    [
+     -1.215,
+     13.892,
+     190.0
+    ],
+    [
+     26.852,
+     18.841,
+     10.0
+    ],
+    [
+     -4.825,
+     27.362,
+     200.0
+    ],
+    [
+     21.957,
+     37.109,
+     20.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     28.5,
+     0.0
+    ],
+    [
+     "S",
+     -1.215,
+     13.892,
+     26.852,
+     18.841
+    ],
+    [
+     "S",
+     -4.825,
+     27.362,
+     21.957,
+     37.109
+    ]
+   ]
+  },
+  {
+   "source": "simple-track/XTrackCAD",
+   "code": "20-283",
+   "name_en": "160mm Turn Table",
+   "section": "Turntable and Accessories",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     1.215,
+     -13.892,
+     190.0
+    ],
+    [
+     4.825,
+     -27.362,
+     200.0
+    ],
+    [
+     10.718,
+     -40.0,
+     210.0
+    ],
+    [
+     18.716,
+     -51.423,
+     220.0
+    ],
+    [
+     28.577,
+     -61.284,
+     230.0
+    ],
+    [
+     40.0,
+     -69.282,
+     240.0
+    ],
+    [
+     52.638,
+     -75.175,
+     250.0
+    ],
+    [
+     66.108,
+     -78.785,
+     260.0
+    ],
+    [
+     80.0,
+     -80.0,
+     270.0
+    ],
+    [
+     93.892,
+     -78.785,
+     280.0
+    ],
+    [
+     107.362,
+     -75.175,
+     290.0
+    ],
+    [
+     120.0,
+     -69.282,
+     300.0
+    ],
+    [
+     131.423,
+     -61.284,
+     310.0
+    ],
+    [
+     141.284,
+     -51.423,
+     320.0
+    ],
+    [
+     149.282,
+     -40.0,
+     330.0
+    ],
+    [
+     155.175,
+     -27.362,
+     340.0
+    ],
+    [
+     158.785,
+     -13.892,
+     350.0
+    ],
+    [
+     160.0,
+     0.0,
+     0.0
+    ],
+    [
+     158.785,
+     13.892,
+     10.0
+    ],
+    [
+     155.175,
+     27.362,
+     20.0
+    ],
+    [
+     149.282,
+     40.0,
+     30.0
+    ],
+    [
+     141.284,
+     51.423,
+     40.0
+    ],
+    [
+     131.423,
+     61.284,
+     50.0
+    ],
+    [
+     120.0,
+     69.282,
+     60.0
+    ],
+    [
+     107.362,
+     75.175,
+     70.0
+    ],
+    [
+     93.892,
+     78.785,
+     80.0
+    ],
+    [
+     80.0,
+     80.0,
+     90.0
+    ],
+    [
+     66.108,
+     78.785,
+     100.0
+    ],
+    [
+     52.638,
+     75.175,
+     110.0
+    ],
+    [
+     40.0,
+     69.282,
+     120.0
+    ],
+    [
+     28.577,
+     61.284,
+     130.0
+    ],
+    [
+     18.716,
+     51.423,
+     140.0
+    ],
+    [
+     10.718,
+     40.0,
+     150.0
+    ],
+    [
+     4.825,
+     27.362,
+     160.0
+    ],
+    [
+     1.215,
+     13.892,
+     170.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     160.0,
+     0.0
+    ],
+    [
+     "S",
+     1.215,
+     -13.892,
+     158.785,
+     13.892
+    ],
+    [
+     "S",
+     4.825,
+     -27.362,
+     155.175,
+     27.362
+    ],
+    [
+     "S",
+     10.718,
+     -40.0,
+     149.282,
+     40.0
+    ],
+    [
+     "S",
+     18.716,
+     -51.423,
+     141.284,
+     51.423
+    ],
+    [
+     "S",
+     28.577,
+     -61.284,
+     131.423,
+     61.284
+    ],
+    [
+     "S",
+     40.0,
+     -69.282,
+     120.0,
+     69.282
+    ],
+    [
+     "S",
+     52.638,
+     -75.175,
+     107.362,
+     75.175
+    ],
+    [
+     "S",
+     66.108,
+     -78.785,
+     93.892,
+     78.785
+    ],
+    [
+     "S",
+     80.0,
+     -80.0,
+     80.0,
+     80.0
+    ],
+    [
+     "S",
+     93.892,
+     -78.785,
+     66.108,
+     78.785
+    ],
+    [
+     "S",
+     107.362,
+     -75.175,
+     52.638,
+     75.175
+    ],
+    [
+     "S",
+     120.0,
+     -69.282,
+     40.0,
+     69.282
+    ],
+    [
+     "S",
+     131.423,
+     -61.284,
+     28.577,
+     61.284
+    ],
+    [
+     "S",
+     141.284,
+     -51.423,
+     18.716,
+     51.423
+    ],
+    [
+     "S",
+     149.282,
+     -40.0,
+     10.718,
+     40.0
+    ],
+    [
+     "S",
+     155.175,
+     -27.362,
+     4.825,
+     27.362
+    ],
+    [
+     "S",
+     158.785,
+     -13.892,
+     1.215,
+     13.892
+    ]
+   ]
+  }
+ ],
+ "tomix": [
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1021",
+   "name_en": "Straight 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1046/1047",
+   "name_en": "Straight 5.51 140mm (slab type)",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1022",
+   "name_en": "Straight 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1023",
+   "name_en": "Straight 2.85 72.5mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     72.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1024",
+   "name_en": "Straight 2.75 70mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1025",
+   "name_en": "Straight 3.89 99mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     99.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     99.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1026",
+   "name_en": "Straight 6.24 158.5mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     158.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1099A",
+   "name_en": "Straight 0.72 18.5mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     18.424,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     18.424,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1099B",
+   "name_en": "Straight 1.29 33mm",
+   "section": "Tomix N-Scale Fine Track - Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     33.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     33.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1421",
+   "name_en": "Buffer Trk 111mm",
+   "section": "Tomix N-Scale Fine Track - Buffers",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     72.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1422",
+   "name_en": "Buffer Trk(LED) 80mm",
+   "section": "Tomix N-Scale Fine Track - Buffers",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     40.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1423",
+   "name_en": "Buffer Trk(LED2) 49mm",
+   "section": "Tomix N-Scale Fine Track - Buffers",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     33.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1427",
+   "name_en": "Buffer Trk(LED) 80mm",
+   "section": "Tomix N-Scale Fine Track - Buffers",
+   "category_hint": "buffer",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     40.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1111A",
+   "name_en": "Mini Curve 4.05R 103mm 30d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     51.5,
+     13.801,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     103.0,
+     103.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1111B",
+   "name_en": "Mini Curve 4.05R 103mm 60d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     89.201,
+     51.5,
+     60.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     103.0,
+     103.0,
+     330.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1112A",
+   "name_en": "Mini Curve 5.51R 140mm 30d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     18.756,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     140.0,
+     140.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1112B",
+   "name_en": "Mini Curve 5.51R 140mm 60d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     121.244,
+     70.0,
+     60.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     140.0,
+     140.0,
+     330.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1113A",
+   "name_en": "Mini Curve 6.96R 177mm 30d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     88.5,
+     23.714,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     177.0,
+     177.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1113B",
+   "name_en": "Mini Curve 6.96R 177mm 60d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     153.286,
+     88.5,
+     60.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     177.0,
+     177.0,
+     330.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1143",
+   "name_en": "Curve 9.56R 243mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     62.893,
+     8.28,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     243.0,
+     243.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1125",
+   "name_en": "Curve 9.56R 243mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     171.827,
+     71.173,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     243.0,
+     243.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1124",
+   "name_en": "Curve 11.02R 280mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.469,
+     9.541,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1121",
+   "name_en": "Curve 11.02R 280mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     197.99,
+     82.01,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1127",
+   "name_en": "Curve 12.48R 317mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     82.046,
+     10.802,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1122",
+   "name_en": "Curve 12.48R 317mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     224.153,
+     92.847,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1144",
+   "name_en": "Curve 13.93R 354mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     91.622,
+     12.062,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1126",
+   "name_en": "Curve 13.93R 354mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     250.316,
+     103.684,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1145",
+   "name_en": "Curve 15.39R 391mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     101.198,
+     13.323,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     391.0,
+     391.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1128",
+   "name_en": "Curve 15.39R 391mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     276.479,
+     114.521,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     391.0,
+     391.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1123",
+   "name_en": "Curve 21.29R 541mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.021,
+     18.434,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1150",
+   "name_en": "Curve 23.82R 605mm 10d",
+   "section": "Tomix N-Scale Fine Track - Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     105.057,
+     9.191,
+     10.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     605.0,
+     605.0,
+     280.0,
+     -10.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1014",
+   "name_en": "Straight 2.75 70mm",
+   "section": "Tomix N-Scale Fine Track - Straight PC Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1013",
+   "name_en": "Straight 2.85 72.5mm",
+   "section": "Tomix N-Scale Fine Track - Straight PC Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     72.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1015",
+   "name_en": "Straight 3.89 99mm",
+   "section": "Tomix N-Scale Fine Track - Straight PC Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     99.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     99.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1011",
+   "name_en": "Straight 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Straight PC Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1016",
+   "name_en": "Straight 6.24 158.5mm",
+   "section": "Tomix N-Scale Fine Track - Straight PC Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     158.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "Straight 11.02 280mm 1012/1093",
+   "name_en": "Tomix Fine Track PC",
+   "section": "Tomix N-Scale Fine Track - Straight PC Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1194",
+   "name_en": "Curve 11.02R 280mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.469,
+     9.541,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1191",
+   "name_en": "Curve 11.02R 280mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     197.99,
+     82.01,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1195",
+   "name_en": "Curve 9.56R 243mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     171.827,
+     71.173,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     243.0,
+     243.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1192",
+   "name_en": "Curve 12.48R 317mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     224.153,
+     92.847,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1196",
+   "name_en": "Curve 13.93R 354mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     250.316,
+     103.684,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1198",
+   "name_en": "Curve 15.39R 391mm 45d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     276.479,
+     114.521,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     391.0,
+     391.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1193",
+   "name_en": "Curve 21.29R 541mm 15d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.021,
+     18.434,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1190",
+   "name_en": "Curve 23.82R 605mm 10d",
+   "section": "Tomix N-Scale Fine Track - Curved PC Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     105.057,
+     9.191,
+     10.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     605.0,
+     605.0,
+     280.0,
+     -10.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1731/1761",
+   "name_en": "Widetrack PC Straight 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1739/1769",
+   "name_en": "Widetrack PC Straight(branch) 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1730/1732/1762",
+   "name_en": "Widetrack PC Straight 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1733/1763",
+   "name_en": "Widetrack PC Straight 2.85 72.5mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     72.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1734/1764",
+   "name_en": "Widetrack PC Straight 2.75 70mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1735",
+   "name_en": "Widetrack PC Straight 3.89 99mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     99.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     99.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1736",
+   "name_en": "Widetrack PC Straight 6.24 158.5mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     158.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1738A",
+   "name_en": "Widetrack PC Straight 0.72 18.5mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     18.424,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     18.424,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1738B",
+   "name_en": "Widetrack PC Straight 1.29 33mm",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Straight Track",
+   "category_hint": "straight",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     33.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     33.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1751/1781",
+   "name_en": "Widetrack PC Curve 11.02R 280mm 22.5d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     107.151,
+     21.314,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1741/1771",
+   "name_en": "Widetrack PC Curve 11.02R 280mm 45d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     197.99,
+     82.01,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1752/1782",
+   "name_en": "Widetrack PC Curve 12.48R 317mm 22.5d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     121.311,
+     24.13,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1742/1772",
+   "name_en": "Widetrack PC Curve 12.48R 317mm 45d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     224.153,
+     92.847,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1753/1783",
+   "name_en": "Widetrack PC Curve 13.93R 354mm 22.5d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     135.47,
+     26.947,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1743/1773",
+   "name_en": "Widetrack PC Curve 13.93R 354mm 45d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     250.316,
+     103.684,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1754/1784",
+   "name_en": "Widetrack PC Curve 15.39R 391mm 22.5d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     149.629,
+     29.763,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     391.0,
+     391.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1744/1774",
+   "name_en": "Widetrack PC Curve 15.39R 391mm 45d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     276.479,
+     114.521,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     391.0,
+     391.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1740/1770",
+   "name_en": "Widetrack PC Curve 21.29R 541mm 15d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.021,
+     18.434,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1750",
+   "name_en": "Widetrack PC Curve 23.82R 605mm 10d",
+   "section": "Tomix N-Scale Fine Track - Widetrack PC Curved Track",
+   "category_hint": "curve",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     105.057,
+     9.191,
+     10.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     605.0,
+     605.0,
+     280.0,
+     -10.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1075",
+   "name_en": "Viaduct Straight 3.89 99mm",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     99.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     99.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1071",
+   "name_en": "Viaduct Straight 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1076",
+   "name_en": "Viaduct Straight 6.24 158.5mm",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     158.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1072",
+   "name_en": "Viaduct Straight 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1173",
+   "name_en": "Viaduct Curve 9.56R 243mm 45d",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     171.827,
+     71.173,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     243.0,
+     243.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1171",
+   "name_en": "Viaduct Curve 11.02R 280mm 45d",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     197.99,
+     82.01,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1127",
+   "name_en": "Viaduct Curve 12.48R 317mm 45d",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     224.153,
+     92.847,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1174",
+   "name_en": "Viaduct Curve 13.93R 354mm 45d",
+   "section": "Tomix N-Scale Fine Track - Viaduct Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     250.316,
+     103.684,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1825",
+   "name_en": "Overhead PC Straight 3.89 99mm",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     99.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     99.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1821",
+   "name_en": "Overhead PC Straight 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1826",
+   "name_en": "Overhead PC Straight 6.24 158.5mm",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     158.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     158.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1822",
+   "name_en": "Overhead PC Straight 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1873",
+   "name_en": "Overhead PC Curve 9.56R 243mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     171.827,
+     71.173,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     243.0,
+     243.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1871",
+   "name_en": "Overhead PC Curve 11.02R 280mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     197.99,
+     82.01,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1872",
+   "name_en": "Overhead PC Curve 12.48R 317mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     224.153,
+     92.847,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1874",
+   "name_en": "Overhead PC Curve 13.93R 354mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead PC Track",
+   "category_hint": "viaduct",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     250.316,
+     103.684,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     354.0,
+     354.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1061",
+   "name_en": "Overhead Dbl Trk Straight 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Overhead Double Track",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     140.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     140.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1062",
+   "name_en": "Overhead Dbl Trk Straight 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Overhead Double Track",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     280.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     280.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1069",
+   "name_en": "Overhead Dbl Trk Straight 44.09 1120mm",
+   "section": "Tomix N-Scale Fine Track - Overhead Double Track",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     1120.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     1120.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     1120.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     1120.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1161",
+   "name_en": "Overhead Dbl Trk Curve 11.02/12.48R 280/317mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead Double Track",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     224.153,
+     92.847,
+     45.0
+    ],
+    [
+     197.99,
+     119.01,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     317.0,
+     317.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     317.0,
+     280.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1162",
+   "name_en": "Overhead Dbl Trk Curve 13.93/15.39R 354/391mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead Double Track",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     276.479,
+     114.521,
+     45.0
+    ],
+    [
+     250.316,
+     140.684,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     390.949,
+     391.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     390.949,
+     354.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1163",
+   "name_en": "Overhead Dbl Trk Curve 16.85/18.30R 428/465mm 45d",
+   "section": "Tomix N-Scale Fine Track - Overhead Double Track",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     328.805,
+     136.195,
+     45.0
+    ],
+    [
+     302.642,
+     162.358,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     465.0,
+     465.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     465.0,
+     428.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1066",
+   "name_en": "Viaduct Dbl Trk Straight 5.51 140mm (slab type)",
+   "section": "Tomix N-Scale Fine Track - Viaduct Double Track Slab Type",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     140.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     140.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1067",
+   "name_en": "Viaduct Dbl Trk Straight 11.02 280mm (slab type)",
+   "section": "Tomix N-Scale Fine Track - Viaduct Double Track Slab Type",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     280.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     280.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1070",
+   "name_en": "Viaduct Dbl Trk Straight 44.09 1120mm (slab type)",
+   "section": "Tomix N-Scale Fine Track - Viaduct Double Track Slab Type",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     1120.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     1120.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     1120.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     1120.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1168",
+   "name_en": "Viaduct Dbl Trk Curve 16.85/18.30R 428/465mm 45d(slab type)",
+   "section": "Tomix N-Scale Fine Track - Viaduct Double Track Slab Type",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     328.805,
+     136.195,
+     45.0
+    ],
+    [
+     302.642,
+     162.358,
+     45.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     465.0,
+     465.0,
+     315.0,
+     -45.0
+    ],
+    [
+     "A",
+     0.0,
+     465.0,
+     428.0,
+     315.0,
+     -45.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1169",
+   "name_en": "Viaduct Dbl Trk Curve 19.76/21.22R 502/539mm 22.5d(slab type)",
+   "section": "Tomix N-Scale Fine Track - Viaduct Double Track Slab Type",
+   "category_hint": "viaduct",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     206.266,
+     41.029,
+     22.5
+    ],
+    [
+     192.107,
+     75.212,
+     22.5
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     539.0,
+     539.0,
+     292.5,
+     -22.5
+    ],
+    [
+     "A",
+     0.0,
+     539.0,
+     502.0,
+     292.5,
+     -22.5
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1209",
+   "name_en": "Turnout 541mm-R15 (manual)",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.021,
+     18.434,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1210",
+   "name_en": "Turnout 541mm-L15 (manual)",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.021,
+     -18.434,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -541.0,
+     541.0,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1241/81",
+   "name_en": "Turnout 541mm-R15 (elec)",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.021,
+     18.434,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1242/82",
+   "name_en": "Turnout 541mm-L15 (elec)",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.021,
+     -18.434,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -541.0,
+     541.0,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1243",
+   "name_en": "Turnout 280mm-R30 (elec)",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.0,
+     37.513,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1244",
+   "name_en": "Turnout 280mm-L30 (elec)",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.0,
+     -37.513,
+     330.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -280.0,
+     280.0,
+     90.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1231",
+   "name_en": "Mini-Turnout 140mm-R30",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     18.756,
+     30.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     140.0,
+     140.0,
+     300.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1232",
+   "name_en": "Mini-Turnout 140mm-L30",
+   "section": "Tomix N-Scale Fine Track - Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     -18.756,
+     330.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -140.0,
+     140.0,
+     90.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1261",
+   "name_en": "3-Way Turnout 541mm-L15 (elec)",
+   "section": "Tomix N-Scale Fine Track - Wye Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.0,
+     -18.434,
+     345.0
+    ],
+    [
+     140.0,
+     18.434,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ],
+    [
+     "S",
+     140.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     -541.0,
+     541.0,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1262",
+   "name_en": "3-Way Turnout 541mm-R15 (elec)",
+   "section": "Tomix N-Scale Fine Track - Wye Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.021,
+     18.434,
+     15.0
+    ],
+    [
+     140.021,
+     -18.434,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -541.0,
+     541.0,
+     90.0,
+     -15.0
+    ],
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "A",
+     0.0,
+     541.0,
+     541.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1240",
+   "name_en": "Wye Turnout 280mm-15 (elec)",
+   "section": "Tomix N-Scale Fine Track - Wye Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.469,
+     -9.541,
+     345.0
+    ],
+    [
+     72.469,
+     9.541,
+     15.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -280.0,
+     280.0,
+     90.0,
+     -15.0
+    ],
+    [
+     "A",
+     0.0,
+     280.0,
+     280.0,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1248",
+   "name_en": "Turnout 317/280mm Curve-R45 (Obsoltete)",
+   "section": "Tomix N-Scale Fine Track - Curve Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     225.739,
+     -88.921,
+     316.0
+    ],
+    [
+     196.528,
+     -85.453,
+     314.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     8.999,
+     0.0
+    ],
+    [
+     "A",
+     8.999,
+     -247.384,
+     247.384,
+     90.0,
+     -46.0
+    ],
+    [
+     "S",
+     186.952,
+     -75.537,
+     196.528,
+     -85.453
+    ],
+    [
+     "A",
+     14.651,
+     -294.554,
+     294.554,
+     90.0,
+     -44.0
+    ],
+    [
+     "S",
+     219.266,
+     -82.67,
+     225.739,
+     -88.921
+    ],
+    [
+     "S",
+     8.999,
+     0.0,
+     14.651,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1249",
+   "name_en": "Turnout 317/280mm Curve-L45 (Obsoltete)",
+   "section": "Tomix N-Scale Fine Track - Curve Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     225.739,
+     88.921,
+     44.0
+    ],
+    [
+     196.528,
+     85.453,
+     46.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     8.999,
+     0.0
+    ],
+    [
+     "A",
+     8.999,
+     247.384,
+     247.384,
+     316.0,
+     -46.0
+    ],
+    [
+     "S",
+     186.952,
+     75.537,
+     196.528,
+     85.453
+    ],
+    [
+     "A",
+     14.651,
+     294.554,
+     294.554,
+     314.0,
+     -44.0
+    ],
+    [
+     "S",
+     219.266,
+     82.67,
+     225.739,
+     88.921
+    ],
+    [
+     "S",
+     8.999,
+     0.0,
+     14.651,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1278",
+   "name_en": "Turnout 317/280mm Curve-R45 (elec)",
+   "section": "Tomix N-Scale Fine Track - Curve Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     225.739,
+     -88.921,
+     316.0
+    ],
+    [
+     196.528,
+     -85.453,
+     314.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     8.999,
+     0.0
+    ],
+    [
+     "A",
+     8.999,
+     -247.384,
+     247.384,
+     90.0,
+     -46.0
+    ],
+    [
+     "S",
+     186.952,
+     -75.537,
+     196.528,
+     -85.453
+    ],
+    [
+     "A",
+     14.651,
+     -294.554,
+     294.554,
+     90.0,
+     -44.0
+    ],
+    [
+     "S",
+     219.266,
+     -82.67,
+     225.739,
+     -88.921
+    ],
+    [
+     "S",
+     8.999,
+     0.0,
+     14.651,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1279",
+   "name_en": "Turnout 317/280mm Curve-L45 (elec)",
+   "section": "Tomix N-Scale Fine Track - Curve Turnouts",
+   "category_hint": "turnout",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     225.739,
+     88.921,
+     44.0
+    ],
+    [
+     196.528,
+     85.453,
+     46.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     8.999,
+     0.0
+    ],
+    [
+     "A",
+     8.999,
+     247.384,
+     247.384,
+     316.0,
+     -46.0
+    ],
+    [
+     "S",
+     186.952,
+     75.537,
+     196.528,
+     85.453
+    ],
+    [
+     "A",
+     14.651,
+     294.554,
+     294.554,
+     314.0,
+     -44.0
+    ],
+    [
+     "S",
+     219.266,
+     82.67,
+     225.739,
+     88.921
+    ],
+    [
+     "S",
+     8.999,
+     0.0,
+     14.651,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1247",
+   "name_en": "Double Crossover",
+   "section": "Tomix N-Scale Fine Track - Cossover and Slips Turnouts",
+   "category_hint": "turnout",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -37.0,
+     180.0
+    ],
+    [
+     280.0,
+     -37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     15.377,
+     0.0
+    ],
+    [
+     "S",
+     15.377,
+     0.0,
+     264.623,
+     0.0
+    ],
+    [
+     "S",
+     264.623,
+     0.0,
+     280.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     -37.0,
+     15.377,
+     -37.0
+    ],
+    [
+     "S",
+     15.377,
+     -37.0,
+     264.623,
+     -37.0
+    ],
+    [
+     "S",
+     264.623,
+     -37.0,
+     280.0,
+     -37.0
+    ],
+    [
+     "A",
+     15.378,
+     -426.834,
+     426.834,
+     90.0,
+     -15.769
+    ],
+    [
+     "S",
+     131.37,
+     -16.063,
+     148.63,
+     -20.937
+    ],
+    [
+     "A",
+     264.624,
+     389.834,
+     426.834,
+     270.0,
+     -15.769
+    ],
+    [
+     "A",
+     15.375,
+     389.834,
+     426.834,
+     285.769,
+     -15.769
+    ],
+    [
+     "S",
+     131.37,
+     -20.937,
+     148.63,
+     -16.063
+    ],
+    [
+     "A",
+     264.624,
+     -426.834,
+     426.834,
+     105.769,
+     -15.769
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1245",
+   "name_en": "Double Slip 140mm-15R",
+   "section": "Tomix N-Scale Fine Track - Cossover and Slips Turnouts",
+   "category_hint": "turnout",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.0,
+     18.756,
+     15.0
+    ],
+    [
+     0.0,
+     -18.756,
+     195.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     140.0,
+     0.0,
+     122.062,
+     0.0
+    ],
+    [
+     "S",
+     122.062,
+     0.0,
+     17.938,
+     0.0
+    ],
+    [
+     "S",
+     17.938,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     "S",
+     140.0,
+     18.756,
+     120.288,
+     13.475
+    ],
+    [
+     "S",
+     120.288,
+     13.475,
+     19.712,
+     -13.475
+    ],
+    [
+     "S",
+     19.712,
+     -13.475,
+     0.0,
+     -18.756
+    ],
+    [
+     "A",
+     122.062,
+     -395.447,
+     395.447,
+     105.0,
+     -15.0
+    ],
+    [
+     "A",
+     17.938,
+     395.447,
+     395.447,
+     285.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1246",
+   "name_en": "Double Slip 140mm-15L",
+   "section": "Tomix N-Scale Fine Track - Cossover and Slips Turnouts",
+   "category_hint": "turnout",
+   "double": true,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     18.756,
+     165.0
+    ],
+    [
+     140.0,
+     -18.756,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     17.938,
+     0.0
+    ],
+    [
+     "S",
+     17.938,
+     0.0,
+     122.062,
+     0.0
+    ],
+    [
+     "S",
+     122.062,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     18.756,
+     19.712,
+     13.475
+    ],
+    [
+     "S",
+     19.712,
+     13.475,
+     120.288,
+     -13.475
+    ],
+    [
+     "S",
+     120.288,
+     -13.475,
+     140.0,
+     -18.756
+    ],
+    [
+     "A",
+     122.062,
+     395.447,
+     395.447,
+     270.0,
+     -15.0
+    ],
+    [
+     "A",
+     17.938,
+     -395.447,
+     395.447,
+     90.0,
+     -15.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1322",
+   "name_en": "Crossing 15d 140mm(R)",
+   "section": "Tomix N-Scale Fine Track - Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     140.0,
+     18.756,
+     15.0
+    ],
+    [
+     0.0,
+     -18.756,
+     195.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     140.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     "S",
+     140.0,
+     18.756,
+     0.0,
+     -18.756
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1333",
+   "name_en": "Crossing 15d 140mm(L)",
+   "section": "Tomix N-Scale Fine Track - Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     18.756,
+     165.0
+    ],
+    [
+     140.0,
+     -18.756,
+     345.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     18.756,
+     140.0,
+     -18.756
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1321",
+   "name_en": "Crossing 30d 72.5mm",
+   "section": "Tomix N-Scale Fine Track - Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     72.5,
+     0.0,
+     0.0
+    ],
+    [
+     4.857,
+     18.125,
+     150.0
+    ],
+    [
+     67.643,
+     -18.125,
+     330.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     72.5,
+     0.0
+    ],
+    [
+     "S",
+     4.857,
+     18.125,
+     67.643,
+     -18.125
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1324",
+   "name_en": "Crossing 90d",
+   "section": "Tomix N-Scale Fine Track - Crossings",
+   "category_hint": "crossing",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     37.0,
+     0.0,
+     0.0
+    ],
+    [
+     18.5,
+     -18.5,
+     270.0
+    ],
+    [
+     18.5,
+     18.5,
+     90.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     37.0,
+     0.0
+    ],
+    [
+     "S",
+     18.5,
+     -18.5,
+     18.5,
+     18.5
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3030/31/32/33",
+   "name_en": "Thru-Truss Bridge 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3051/52/53/3257",
+   "name_en": "Dbl Trk Thru-Truss Bridge 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     37.0,
+     180.0
+    ],
+    [
+     280.0,
+     37.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ],
+    [
+     "S",
+     0.0,
+     37.0,
+     280.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3029",
+   "name_en": "Plate Grider Bridge 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3266(Red)/3267(Grn)",
+   "name_en": "Iron Truss Deck Girder Bridge 11.02 280mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     280.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     280.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3255(Red)/3256(Grn)",
+   "name_en": "Deck Grider Bridge 5.51 140mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3273(Red)/3274(Grn)",
+   "name_en": "Deck Grider Bridge 2.76 70mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "3264(Red)/3265(Grn)",
+   "name_en": "Girder Bridge 1.38 35mm",
+   "section": "Tomix N-Scale Fine Track - Bridges",
+   "category_hint": "bridge",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     35.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     35.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1631",
+   "name_en": "Turn Table 8.34 212mm",
+   "section": "Tomix N-Scale Fine Track - Turn Table",
+   "category_hint": "accessory",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     3.612,
+     -27.435,
+     195.0
+    ],
+    [
+     14.201,
+     -53.0,
+     210.0
+    ],
+    [
+     31.047,
+     -74.953,
+     225.0
+    ],
+    [
+     53.0,
+     -91.799,
+     240.0
+    ],
+    [
+     78.565,
+     -102.388,
+     255.0
+    ],
+    [
+     106.0,
+     -106.0,
+     270.0
+    ],
+    [
+     133.435,
+     -102.388,
+     285.0
+    ],
+    [
+     159.0,
+     -91.799,
+     300.0
+    ],
+    [
+     180.953,
+     -74.953,
+     315.0
+    ],
+    [
+     197.799,
+     -53.0,
+     330.0
+    ],
+    [
+     208.388,
+     -27.435,
+     345.0
+    ],
+    [
+     212.0,
+     0.0,
+     0.0
+    ],
+    [
+     208.388,
+     27.435,
+     15.0
+    ],
+    [
+     197.799,
+     53.0,
+     30.0
+    ],
+    [
+     180.953,
+     74.953,
+     45.0
+    ],
+    [
+     159.0,
+     91.799,
+     60.0
+    ],
+    [
+     133.435,
+     102.388,
+     75.0
+    ],
+    [
+     106.0,
+     106.0,
+     90.0
+    ],
+    [
+     78.565,
+     102.388,
+     105.0
+    ],
+    [
+     53.0,
+     91.799,
+     120.0
+    ],
+    [
+     31.047,
+     74.953,
+     135.0
+    ],
+    [
+     14.201,
+     53.0,
+     150.0
+    ],
+    [
+     3.612,
+     27.435,
+     165.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     12.624,
+     0.0
+    ],
+    [
+     "S",
+     12.624,
+     0.0,
+     199.376,
+     0.0
+    ],
+    [
+     "S",
+     199.376,
+     0.0,
+     212.0,
+     0.0
+    ],
+    [
+     "S",
+     3.612,
+     -27.435,
+     15.879,
+     -24.148
+    ],
+    [
+     "S",
+     15.879,
+     -24.148,
+     196.121,
+     24.148
+    ],
+    [
+     "S",
+     196.121,
+     24.148,
+     208.388,
+     27.435
+    ],
+    [
+     "S",
+     14.201,
+     -53.0,
+     25.2,
+     -46.65
+    ],
+    [
+     "S",
+     25.2,
+     -46.65,
+     186.8,
+     46.65
+    ],
+    [
+     "S",
+     186.8,
+     46.65,
+     197.799,
+     53.0
+    ],
+    [
+     "S",
+     31.047,
+     -74.953,
+     40.027,
+     -65.973
+    ],
+    [
+     "S",
+     40.027,
+     -65.973,
+     171.973,
+     65.973
+    ],
+    [
+     "S",
+     171.973,
+     65.973,
+     180.953,
+     74.953
+    ],
+    [
+     "S",
+     53.0,
+     -91.799,
+     59.35,
+     -80.8
+    ],
+    [
+     "S",
+     59.35,
+     -80.8,
+     152.65,
+     80.8
+    ],
+    [
+     "S",
+     152.65,
+     80.8,
+     159.0,
+     91.799
+    ],
+    [
+     "S",
+     78.565,
+     -102.388,
+     81.852,
+     -90.121
+    ],
+    [
+     "S",
+     81.852,
+     -90.121,
+     130.148,
+     90.121
+    ],
+    [
+     "S",
+     130.148,
+     90.121,
+     133.435,
+     102.388
+    ],
+    [
+     "S",
+     106.0,
+     -106.0,
+     106.0,
+     -93.376
+    ],
+    [
+     "S",
+     106.0,
+     -93.376,
+     106.0,
+     93.376
+    ],
+    [
+     "S",
+     106.0,
+     93.376,
+     106.0,
+     106.0
+    ],
+    [
+     "S",
+     133.435,
+     -102.388,
+     130.148,
+     -90.121
+    ],
+    [
+     "S",
+     130.148,
+     -90.121,
+     81.852,
+     90.121
+    ],
+    [
+     "S",
+     81.852,
+     90.121,
+     78.565,
+     102.388
+    ],
+    [
+     "S",
+     159.0,
+     -91.799,
+     152.65,
+     -80.8
+    ],
+    [
+     "S",
+     152.65,
+     -80.8,
+     59.35,
+     80.8
+    ],
+    [
+     "S",
+     59.35,
+     80.8,
+     53.0,
+     91.799
+    ],
+    [
+     "S",
+     180.953,
+     -74.953,
+     171.973,
+     -65.973
+    ],
+    [
+     "S",
+     171.973,
+     -65.973,
+     40.027,
+     65.973
+    ],
+    [
+     "S",
+     40.027,
+     65.973,
+     31.047,
+     74.953
+    ],
+    [
+     "S",
+     197.799,
+     -53.0,
+     186.8,
+     -46.65
+    ],
+    [
+     "S",
+     186.8,
+     -46.65,
+     25.2,
+     46.65
+    ],
+    [
+     "S",
+     25.2,
+     46.65,
+     14.201,
+     53.0
+    ],
+    [
+     "S",
+     208.388,
+     -27.435,
+     196.121,
+     -24.148
+    ],
+    [
+     "S",
+     196.121,
+     -24.148,
+     15.879,
+     24.148
+    ],
+    [
+     "S",
+     15.879,
+     24.148,
+     3.612,
+     27.435
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "5560",
+   "name_en": "70mm 5 color",
+   "section": "Tomix N-Scale Fine Track - Signal Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "5561",
+   "name_en": "70mm 4 color(Yel/Grn)",
+   "section": "Tomix N-Scale Fine Track - Signal Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "5562",
+   "name_en": "70mm 4 color(Yel/Yel)",
+   "section": "Tomix N-Scale Fine Track - Signal Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "5564",
+   "name_en": "70mm 3 color",
+   "section": "Tomix N-Scale Fine Track - Signal Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "5565",
+   "name_en": "70mm 2 color",
+   "section": "Tomix N-Scale Fine Track - Signal Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1523",
+   "name_en": "Re-Railer 140mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1524",
+   "name_en": "Re-Railer 140mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1521",
+   "name_en": "Mag Uncoupler 70mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1671",
+   "name_en": "W/Insul. Gap 70mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1522",
+   "name_en": "Adjustable 70-90mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "1526",
+   "name_en": "Adjustable 70-90mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "6414",
+   "name_en": "Wheel Cleaner Rail 140mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "6415",
+   "name_en": "Wheel Cleaner Rail 140mm",
+   "section": "Tomix N-Scale Fine Track - Misc Track",
+   "category_hint": "special",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "S18.5-WT/1798",
+   "name_en": "Wide Tram Straight 18.5mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     18.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     18.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "S37-WT/1798",
+   "name_en": "Wide Tram Straight 37mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     37.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     37.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "S37-WT-SE/5568",
+   "name_en": "Wide Tram Straight(Sensor) 37mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     37.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     37.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "S47.5-WT/1798",
+   "name_en": "Wide Tram Straight 47.5mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     47.5,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     47.5,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "S70-WT/1792/1790",
+   "name_en": "Wide Tram Straight 70mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     70.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "S140-WT/1793/1791",
+   "name_en": "Wide Tram Straight 140mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     140.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     140.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "C103-30-WT/1795",
+   "name_en": "Wide Tram 30d Curve 103mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     51.5,
+     -13.799,
+     330.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -103.0,
+     103.0,
+     90.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "C103-60-WT/1795",
+   "name_en": "Wide Tram 60d Curve 103mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     89.201,
+     -51.5,
+     300.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -103.0,
+     103.0,
+     90.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "C140-30-WT/1796",
+   "name_en": "Wide Tram 30d Curve 140mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     70.0,
+     -18.756,
+     330.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -140.0,
+     140.0,
+     90.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "C140-60-WT/1796",
+   "name_en": "Wide Tram 60d Curve 140mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     121.243,
+     -70.0,
+     300.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -140.0,
+     140.0,
+     90.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "C177-30-WT/1799",
+   "name_en": "Wide Tram 30d Curve 177mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     88.5,
+     -23.713,
+     330.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -177.0,
+     177.0,
+     90.0,
+     -30.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "C177-60-WT/1799",
+   "name_en": "Wide Tram 60d Curve 177mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     153.286,
+     -88.5,
+     300.0
+    ]
+   ],
+   "segments": [
+    [
+     "A",
+     0.0,
+     -177.0,
+     177.0,
+     90.0,
+     -60.0
+    ]
+   ]
+  },
+  {
+   "source": "XTrackCAD N-Tomix Track.xtp",
+   "code": "X37-90-WT/1799",
+   "name_en": "Wide Tram 90d Crossing 37mm",
+   "section": "Tomix N-Scale Fine Track - Wide Tram",
+   "category_hint": "tram",
+   "double": false,
+   "ports": [
+    [
+     0.0,
+     0.0,
+     180.0
+    ],
+    [
+     37.0,
+     0.0,
+     0.0
+    ],
+    [
+     18.5,
+     -18.5,
+     270.0
+    ],
+    [
+     18.5,
+     18.5,
+     90.0
+    ]
+   ],
+   "segments": [
+    [
+     "S",
+     0.0,
+     0.0,
+     37.0,
+     0.0
+    ],
+    [
+     "S",
+     18.5,
+     -18.5,
+     18.5,
+     18.5
+    ]
+   ]
+  }
+ ]
+}
