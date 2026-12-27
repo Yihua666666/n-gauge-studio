@@ -7,7 +7,6 @@
 > © 2026 Yih亦华 · 版权所有：Yih亦华
 
 [![Release](https://img.shields.io/github/v/release/Yihua666666/n-gauge-studio?label=release)](https://github.com/Yihua666666/n-gauge-studio/releases/latest)
-[![CI](https://github.com/Yihua666666/n-gauge-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Yihua666666/n-gauge-studio/actions/workflows/ci.yml)
 [![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%8E%A9-Web%20App-2f6f57)](https://yihua666666.github.io/n-gauge-studio/)
 [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 
@@ -360,7 +359,6 @@ N轨绘/
 │  ├─ screenshots/                  # 界面与导出图
 │  └─ research/                     # 四品牌原始调研报告与 JSON
 ├─ scripts/package.mjs              # Electron 打包脚本
-├─ .github/workflows/ci.yml         # GitHub Actions：内核 + 浏览器 E2E
 ├─ dist/                            # 打包产物与 zip（gitignore；交付时包含）
 ├─ package.json / pnpm-lock.yaml / .npmrc
 ├─ README.md / CHANGELOG.md / LICENSE / THIRD_PARTY_NOTICES.md
