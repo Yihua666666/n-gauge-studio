@@ -43,10 +43,10 @@
 
 | 文件 | 说明 |
 |---|---|
-| **GitHub Releases**：`N轨绘-1.2.1-win32-x64-portable.zip`（本地构建在 `dist/`） | **Windows x64 便携版（推荐）**。解压后双击 `启动N轨绘.bat` 或 `N轨绘.exe`，无需安装。 |
+| **GitHub Releases**：`N-Gauge-Studio-1.2.1-win32-x64-portable.zip`（本地构建：`dist/N轨绘-1.2.1-win32-x64-portable.zip`） | **Windows x64 便携版（推荐）**。解压后双击 `启动N轨绘.bat` 或 `N轨绘.exe`，无需安装。 |
 | `dist/N轨绘-win32-x64/`（本地构建，不入库） | 便携版解压目录（`pnpm package` 生成，可直接复制）。 |
 | `启动N轨绘.bat`（位于压缩包内 exe 旁） | **一键启动/修复入口**：首次会自动安装到 `%LOCALAPPDATA%\Programs\N-Gauge-Studio` 并创建桌面快捷方式；即使压缩包解压在受限工作区也能正常启动。 |
-| **GitHub Releases**：`N轨绘-1.2.1-网页版.zip`（本地构建在 `dist/`） | **浏览器版**（备用）。解压后双击 `index.html`，用 Chrome / Edge 打开，完全离线；也可直接访问[在线试玩](https://yihua666666.github.io/n-gauge-studio/)。 |
+| **GitHub Releases**：`N-Gauge-Studio-1.2.1-web.zip`（本地构建：`dist/N轨绘-1.2.1-网页版.zip`） | **浏览器版**（备用）。解压后双击 `index.html`，用 Chrome / Edge 打开，完全离线；也可直接访问[在线试玩](https://yihua666666.github.io/n-gauge-studio/)。 |
 | `dist/N轨绘-win32-x64/resources/app.asar`（本地构建） | 应用前端代码与数据（Electron 打包）。 |
 | 源码 | 本目录（`index.html`、`styles.css`、`js/`、`electron/`、`tools/`、`tests/`、`docs/`）。 |
 
@@ -59,16 +59,16 @@
 
 ### 首次启动
 
-1. 解压 `N轨绘-1.2.1-win32-x64-portable.zip`（解压到哪里都可以）。
+1. 解压下载的便携版 zip（GitHub 资产名 `N-Gauge-Studio-1.2.1-win32-x64-portable.zip`；本地文件 `N轨绘-1.2.1-win32-x64-portable.zip`），解压到哪里都可以。
 2. **推荐**双击文件夹中的 `启动N轨绘.bat`：首次会安装到本机用户目录并创建桌面「N轨绘」快捷方式，然后自动启动。  
    也可以把 zip 解压到桌面/`D:\` 等普通目录后，直接双击 `N轨绘.exe`。
 3. Windows 可能提示「Windows 已保护你的电脑 / 未知发布者」——这是未签名开源构建的正常现象，点击「更多信息 → 仍要运行」。  
-   如果你所在环境禁用了未签名程序，请使用网页版（`N轨绘-1.2.1-网页版.zip`），功能基本一致。
+   如果你所在环境禁用了未签名程序，请使用网页版（GitHub 资产 `N-Gauge-Studio-1.2.1-web.zip`；本地文件 `N轨绘-1.2.1-网页版.zip`），功能基本一致。
 4. 第一次打开会看到开始页，可以选择示例方案或从空白底板开始。
 
 ### 网页版（备用）
 
-- 解压 `N轨绘-1.2.1-网页版.zip`，双击 `index.html`，推荐使用 Chrome 或 Edge。
+- 解压网页版 zip（`N-Gauge-Studio-1.2.1-web.zip` / 本地 `N轨绘-1.2.1-网页版.zip`），双击 `index.html`，推荐使用 Chrome 或 Edge。
 - 无需联网、无需安装；数据自动保存在浏览器本地。
 - 保存方案 / 导出图片 / 导出 CSV 会触发浏览器下载；打开方案通过文件选择框；打印 / PDF 会打开新窗口并调用系统打印对话框。
 - 桌面版提供原生保存/打开对话框、PDF 直接落盘与更顺滑的本地文件体验，建议优先使用桌面版。
